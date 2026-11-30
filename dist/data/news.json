@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:26:43.686Z",
+  "generatedAt": "2026-11-30T02:03:33.513Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -39,236 +39,105 @@
       "priority": 46
     },
     {
-      "id": "3fa5e3570da023c3",
-      "slug": "beyond-the-market-volatility-why-longbridge-group-ceo-and-co-founder-nowa-zhu-believes-t-775fe1",
-      "title": "Beyond the Market Volatility: Why Longbridge Group CEO and Co-Founder Nowa Zhu Believes the Next Wave of AI Demand Is So Difficult to Predict",
-      "dek": "HONG KONG and SINGAPORE, Nov. 28, 2026 /PRNewswire/ -- Nowa Zhu, Group CEO and Co-Founder of Longbridge, Nowa Zhu, shares his perspective on a turbulent week for AI-related stocks, and why the biggest uncertainty surrounding artificial intelligence may not be its current valuations, but how quickly ",
-      "url": "https://www.itbiznews.com/news/articleView.html?idxno=233075",
-      "source": "It비즈뉴스",
+      "id": "e46b0312b16311a9",
+      "slug": "blockchain-stocks-worth-watching-november-28th-630e22",
+      "title": "Blockchain Stocks Worth Watching – November 28th",
+      "dek": "Core Scientific, Globant, Figure Technology Solutions, Bitdeer Technologies Group, and Perpetuals.com are the five Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies whose businesses are tied to blockchain tech",
+      "url": "https://www.themarketsdaily.com/2026/11/29/blockchain-stocks-worth-watching-november-28th.html",
+      "source": "Markets Daily",
       "sourceType": "external",
-      "image": "https://cdn.itbiznews.com/news/photo/202611/233075_238058_5004.jpg",
-      "publishedAt": "2026-11-28T12:58:00.000Z",
+      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
+      "publishedAt": "2026-11-29T11:13:04.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "AI"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "b17f5e19f1b02d55",
-      "slug": "jpmorgan-citi-seek-investors-for-ai-loan-credit-risk-transfers-38406c",
-      "title": "JPMorgan, Citi Seek Investors for AI Loan Credit-Risk Transfers",
-      "dek": "The banks plan to retain AI-related loans while transferring part of their credit risk as heavy AI-related debt issuance raises concerns about investor capacity.",
-      "url": "https://econotimes.com/JPMorgan-Citi-Seek-Investors-for-AI-Loan-Credit-Risk-Transfers-1781366",
-      "source": "Econotimes",
-      "sourceType": "external",
-      "image": "https://f1.econotimes.com/article-media/articles/25ea041761114b0aeae77c9b05a1b5c143d014cc029531c5c4ed521fd9a28426.webp",
-      "publishedAt": "2026-11-28T12:54:39.000Z",
-      "topic": "Security",
-      "tags": [
-        "synthetic risk transfers",
-        "banking",
-        "citigroup",
-        "ai lending",
-        "jpmorgan chase",
-        "ai revolution series"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "41fc826fae69cfb4",
-      "slug": "oracle-corporation-orcl-position-lifted-by-saba-capital-management-l-p-1e1d42",
-      "title": "Oracle Corporation $ORCL Position Lifted by Saba Capital Management L.P.",
-      "dek": "Saba Capital Management L.P. raised its holdings in Oracle Corporation (NYSE:ORCL - Free Report) by 27.3% in the third quarter, according to the company in its most recent disclosure with the SEC. The firm owned 28,000 shares of the enterprise software provider's stock after acquiring an additional",
-      "url": "https://www.marketbeat.com/instant-alerts/filing-oracle-corporation-orcl-position-lifted-by-saba-capital-management-lp-2026-11-28/",
-      "source": "Market Beat",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/oracle-co-logo-1200x675.png?v=20221020143405",
-      "publishedAt": "2026-11-28T12:25:33.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "sec filing",
-        "instant alerts",
-        "oracle",
-        "nyse:orcl"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "6cc09693599c0c9c",
-      "slug": "iran-renews-threat-against-tech-in-gulf-with-new-video-df9dea",
-      "title": "Iran Renews Threat Against Tech in Gulf with New Video",
-      "dek": "The video posted by Iran’s Mehr News Agency promises revenge for the murder of school children in Minab. On Thursday, November 26, as millions of Americans were partaking in Thanksgiving family gatherings, Iran’s Mehr News Agency posted an AI-generated video of saboteurs and drones destroying the he",
-      "url": "https://thewashingtonstandard.com/iran-renews-threat-against-tech-in-gulf-with-new-video/",
-      "source": "Whatfinger News",
-      "sourceType": "external",
-      "image": "https://thewashingtonstandard.com/wp-content/uploads/2026/11/Fiery-Assault-on-Digital-Infrastructure.jpg",
-      "publishedAt": "2026-11-28T11:39:23.000Z",
-      "topic": "Security",
-      "tags": [
-        "whatfinger breaking news"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "106931968ae920a7",
-      "slug": "top-10-best-e-procurement-platforms-in-india-in-2027-148381",
-      "title": "Top 10 Best E-procurement Platforms In India In 2027",
-      "dek": "Top 10 Best E-procurement Platforms in India in 2027 1. SAP Ariba SAP Ariba is one of the most comprehensive enterprise e-procurement platforms available in India, providing cloud-based solutions for strategic sourcing, supplier management, contract administration, purchasing automation and expendit",
-      "url": "https://www.inventiva.co.in/trends/top-10-best-e-procurement-platforms-in-india-in-2027/",
-      "source": "Inventiva",
-      "sourceType": "external",
-      "image": "https://www.inventiva.co.in/wp-content/uploads/2024/04/Inventiva-23.jpg",
-      "publishedAt": "2026-11-28T10:33:00.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "trends"
+        "stocks",
+        "partner feed articles"
       ],
       "priority": 41
     },
     {
-      "id": "cd7b8e02ddfc8752",
-      "slug": "hackers-breach-us-air-force-flagship-cloud-one-computing-platform-4cf700",
-      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
-      "dek": "WASHINGTON — Hackers have breached the US Air Force’s flagship cloud computing platform, three people familiar with the matter told Reuters, in a development that could jeopardize a vast swathe of sensitive tactical, personnel and logistics data. The post Hackers breach US Air Force flagship Cloud O",
-      "url": "https://www.westhawaiitoday.com/2026/11/28/nation-world-news/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-      "source": "West Hawaii Today",
+      "id": "b8ea4ef04db70c92",
+      "slug": "department-of-finance-in-ajman-showcases-zero-government-bureaucracy-initiatives-and-hon-5e1368",
+      "title": "Department of Finance in Ajman Showcases Zero Government Bureaucracy Initiatives and honours strategic partners",
+      "dek": "ONLY AVAILABLE IN PAID PLANS",
+      "url": "https://www.zawya.com/en/press-release/government-news/department-of-finance-in-ajman-showcases-zero-government-bureaucracy-initiatives-and-honours-strategic-partners-2621170",
+      "source": "Zawya",
       "sourceType": "external",
-      "image": "https://www.westhawaiitoday.com/wp-content/uploads/sites/8/2026/11/web1_2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD.JPG",
-      "publishedAt": "2026-11-28T10:05:00.000Z",
-      "topic": "Security",
+      "image": "https://media.lseg-dw.gcpp.io/prod/images/gm_preview/d79887ecf8aa-img-20261129-wa0027.webp",
+      "publishedAt": "2026-11-29T10:33:26.000Z",
+      "topic": "Oracle Ecosystem",
       "tags": [
-        "nation and world news"
+        "financial services"
       ],
       "priority": 40
     },
     {
-      "id": "9b2d092ae814e1ba",
-      "slug": "major-cyber-breach-hits-u-s-air-force-s-cloud-one-platform-exposing-sensitive-control-sy-e7fc61",
-      "title": "Major Cyber Breach Hits U.S. Air Force’s Cloud One Platform, Exposing Sensitive Control Systems",
-      "dek": "El Ciudadano Original article: Hackeo alcanza núcleo de la fuerza aérea de USA The intruder exploited a software vulnerability to penetrate the «control plane» of Cloud One, the platform that centralizes everything from missile tracking to personnel logistics. The full extent of the data theft remai",
-      "url": "https://www.elciudadano.com/en/major-cyber-breach-hits-u-s-air-forces-cloud-one-platform-exposing-sensitive-control-systems/11/28/",
-      "source": "El Ciudadano",
+      "id": "7456ffc8a53027e6",
+      "slug": "promising-blockchain-stocks-to-watch-today-november-26th-b5d2e8",
+      "title": "Promising Blockchain Stocks To Watch Today – November 26th",
+      "dek": "Core Scientific, Globant, and Figure Technology Solutions are the three Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. Blockchain stocks are shares of publicly traded companies whose businesses are significantly tied to blockchain technology, such as developing bloc",
+      "url": "https://www.americanbankingnews.com/2026/11/29/promising-blockchain-stocks-to-watch-today-november-26th.html",
+      "source": "Americanbankingnews",
       "sourceType": "external",
-      "image": "https://www.elciudadano.com/wp-content/uploads/2026/11/fuerzaaereausa.jpg",
-      "publishedAt": "2026-11-28T09:46:45.000Z",
-      "topic": "Security",
+      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
+      "publishedAt": "2026-11-29T09:12:47.000Z",
+      "topic": "Business & Earnings",
       "tags": [
-        "english edition",
-        "international"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "ad31b58bee3b6749",
-      "slug": "us-air-force-cloud-computing-platform-breached-by-hackers-ac18a5",
-      "title": "US Air Force Cloud Computing Platform Breached by Hackers",
-      "dek": "A breach of the US Air Force's Cloud One platform raises concerns about sensitive data security, following recent similar incidents.",
-      "url": "https://www.indianewsnetwork.com/en/us-air-force-cloud-computing-platform-breached-hackers-20261128",
-      "source": "Indianewsnetwork",
-      "sourceType": "external",
-      "image": "https://npcdn.ratopati.com/media/news/us-cloud_3QWx5FWLH0.webp",
-      "publishedAt": "2026-11-28T07:15:25.000Z",
-      "topic": "Security",
-      "tags": [
-        "Security"
+        "partner feed articles",
+        "market news"
       ],
       "priority": 39
     },
     {
-      "id": "08aff676fdae4941",
-      "slug": "dispute-over-kabul-bank-s-board-of-supervisors-bank-chief-picks-his-own-watchdog-95b07b",
-      "title": "Dispute Over Kabul Bank’s Board of Supervisors: Bank Chief Picks His Own Watchdog",
-      "dek": "The Hasht-e Subh Daily has obtained documents showing that Khyber Omarkhail, Chairman of Kabul Bank’s Management Board, has acted contrary to banking principles and regulations. He has retained Ahmad Shakil Hazem’s membership on the bank’s Board of Supervisors and has refused to accept a replacement",
-      "url": "https://8am.media/eng/kabul-bank-board-supervisors-dispute/",
-      "source": "Hasht-e Subh Daily",
+      "id": "bb9c211604beb981",
+      "slug": "oracle-approves-884m-executive-pay-package-with-larry-ellison-s-38-stake-tipping-the-bal-ba567b",
+      "title": "Oracle approves $884M executive pay package, with Larry Ellison’s 38% stake tipping the balance",
+      "dek": "Oracle shareholders approved the advisory compensation proposal despite 851 million votes against it, representing 36% of votes cast. Ellison’s approximately 1.16 billion shares were enough to determine the outcome.",
+      "url": "https://www.calcalistech.com/ctechnews/article/fuxje2rc6",
+      "source": "Calcalist Tech",
       "sourceType": "external",
-      "image": "https://8am.media/eng/wp-content/uploads/2026/11/Kabul_Bank_Board_Letters.webp",
-      "publishedAt": "2026-11-28T06:19:11.000Z",
+      "image": "https://www.calcalistech.com/ctechnews/images/1280/header/ctech_default_image_new.png",
+      "publishedAt": "2026-11-29T08:37:16.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "taliban",
-        "sameer razavi",
-        "daily reports",
-        "new kabul bank",
-        "khyber omarkhail",
-        "board of supervisors"
+        "larry ellison",
+        "oracle",
+        "ai"
       ],
-      "priority": 38
+      "priority": 39
     },
     {
-      "id": "4561c45e40cecf06",
-      "slug": "htb-intentions-writeup-no-metasploit-98d468",
-      "title": "HTB - Intentions Writeup - no Metasploit",
-      "dek": "Summary SQL Injection — The favorite genres input field (/api/v1/gallery/user/feed) was vulnerable to SQL injection, allowing a UNION-based attack that extracted the admin user's email address and bcrypt password hash. Information Disclosure / Pass-the-Hash — A leftover debug comment in the front-en",
-      "url": "https://dev.to/nekohige/htb-intentions-writeup-no-metasploit-2aj",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8un5p2i6q6owzn9fjcms.png",
-      "publishedAt": "2026-11-28T05:25:46.000Z",
-      "topic": "Security",
-      "tags": [
-        "htb",
-        "security",
-        "hackthebox",
-        "ctf"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "897166d15bcd35d5",
-      "slug": "10m-attacks-stopped-1-got-through-air-force-cloud-breached-98e1c1",
-      "title": "10M attacks stopped, 1 got through: Air Force cloud breached",
-      "dek": "10M attacks stopped, 1 got through: Air Force cloud breached Hackers breached the US Air Force's flagship cloud platform, Cloud One — the same platform whose leadership once claimed a 100% success rate against 10 million attacks a year. The intruders reached the control plane, the layer one source l",
-      "url": "https://dev.to/frankchu/10m-attacks-stopped-1-got-through-air-force-cloud-breached-5dii",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ffrankchu91%2FWhatTechPost%2Fmain%2Fpublished%2F2026-11-27-cloud-one-breach%2Fcover.png",
-      "publishedAt": "2026-11-28T05:22:44.000Z",
-      "topic": "Security",
-      "tags": [
-        "cybersecurity",
-        "programming",
-        "discuss",
-        "cloud"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "36e5355914a6811d",
-      "slug": "how-a-security-engineer-from-gujarat-used-ai-to-exploit-java-in-days-not-weeks-moneycont-64551a",
-      "title": "How a security engineer from Gujarat used AI to exploit Java in days, not weeks - Moneycontrol.com",
-      "dek": "How a security engineer from Gujarat used AI to exploit Java in days, not weeks Moneycontrol.com Java News Roundup: Java4Shell, Oracle CSPUs, OpenJDK, Azul Payara, BellSoft, Helidon, LangChain4j infoq.com California cybersecurity startup identifies major software bug, prompting urgent calls for comp",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOTkyZThZS2YyQ3JUNVZhMWdXQjFNS1pOTVNOZE9naGx2QU5mdEVRS01SWWp0Q21rMHA3V0F1cHhGcUZTNE9DZnpmNW5fZk5rU3BBNWJBS3VTRnFTS04yS1BGT0RSemp3OUgtaEtaN3ZjSy1XLUVNcGlCdkRFa19ibDdELWxDcU9KdjlaNkl3NVZ0eXVJSXZHeVpKM19VTWh4eTRoNVpEVUxxbEJJbXFDTVRHdWNUeEwyOWR5TUZvY01Nc3Z2LWRIV3hzQXREb0dOU21od0NRbnJsazFrSnFrWFlhWUhxUFps?oc=5",
-      "source": "Google News",
+      "id": "2ed605f7a196245c",
+      "slug": "deathwatch-dead-as-a-doornail-d0af8e",
+      "title": "Deathwatch/Dead as a Doornail",
+      "dek": "2026: Added Fediverse Observer and The-Federation.info ← Older revision Revision as of 08:34, 29 November 2026 Line 1: == 2020s == === 2026 === * {{datetime|2026-10-13}}: {{Url|https://fediverse.observer/|Fediverse Observer}} has shut down on or before this date.{{Url|https://lemmy.funami.tech/post/",
+      "url": "https://wiki.archiveteam.org/index.php?diff=65118&oldid=64276&title=Deathwatch%2FDead_as_a_Doornail",
+      "source": "Archiveteam",
       "sourceType": "external",
       "image": "",
-      "publishedAt": "2026-11-28T05:02:11.000Z",
-      "topic": "Security",
-      "tags": [
-        "Java",
-        "OpenJDK",
-        "Security",
-        "AI"
-      ],
-      "priority": 37
+      "publishedAt": "2026-11-29T08:34:58.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
+      "priority": 39
     },
     {
-      "id": "5839d73db7fc28a2",
-      "slug": "java-in-the-age-of-ai-ata-f56c78",
-      "title": "\"Java in the Age of AI\" [AtA]",
-      "dek": "A discussion of Java's expanding support for AI workloads: From its strengths in adding AI features to existing applications to new capabilities for writing Java code that runs on GPUs; from having Java-native models to long-term ideas for becoming better at training models, too. In this \"Ask the Ar",
-      "url": "https://inside.java/podcast/76",
-      "source": "Inside Java",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/insidejava/ijp-76.mp3?dest-id=2318780",
-      "publishedAt": "2026-11-26T10:43:00.000Z",
-      "topic": "Training & Certification",
+      "id": "f931195f1ae253cf",
+      "slug": "when-your-database-client-lies-to-you-patching-workbench-26-for-mariadb-970585",
+      "title": "When Your Database Client Lies to You: Patching Workbench 26 for MariaDB",
+      "dek": "Originally published on my blog — read it there with the full context, code and updates. I run four database servers from one Windows machine: two MySQL 8.4 instances, one local install, and a MariaDB 10.11 box behind CyberPanel on my LAN. Three of them opened fine in the shiny new MySQL Workbench 2",
+      "url": "https://dev.to/hoelee/when-your-database-client-lies-to-you-patching-workbench-26-for-mariadb-1eml",
+      "source": "Dev Community",
+      "sourceType": "external",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblog.hoelee.com%2Fog%2Fpatching-workbench-26-for-mariadb.jpg",
+      "publishedAt": "2026-11-29T04:25:45.000Z",
+      "topic": "AI & Database",
       "tags": [
-        "Java",
-        "AI"
+        "devops",
+        "programming",
+        "tutorial",
+        "showdev"
       ],
-      "priority": 36
+      "priority": 37
     },
     {
       "id": "b56c7ec5fa854b41",
@@ -1988,6 +1857,113 @@
         "OCI",
         "Oracle University"
       ],
+      "priority": 36
+    },
+    {
+      "id": "b45e3d006fc93558",
+      "slug": "encore-episode-oci-ai-services-5e7f50",
+      "title": "Encore Episode: OCI AI Services",
+      "dek": "Listen to Lois Houston and Nikita Abraham, along with Senior Principal Product Manager Wes Prichard, as they explore the five core components of OCI AI services: language, speech, vision, document understanding, and anomaly detection, to help you make better sense of all that unstructured data aroun",
+      "url": "https://oracleuniversitypodcast.libsyn.com/encore-episode-oci-ai-services",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S08_EP6.mp3?dest-id=3870039",
+      "publishedAt": "2024-05-28T14:00:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "OCI",
+        "AI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "57fe9154d1531745",
+      "slug": "encore-episode-generative-ai-and-large-language-models-3144c9",
+      "title": "Encore Episode: Generative AI and Large Language Models",
+      "dek": "In this week's episode, Lois Houston and Nikita Abraham, along with Senior Instructor Himanshu Raj, take you through the extraordinary capabilities of Generative AI, a subset of deep learning that doesn't make predictions but rather creates its own content. They also explore the workings of Large La",
+      "url": "https://oracleuniversitypodcast.libsyn.com/encore-episode-generative-ai-and-large-language-models",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S08_EP4.mp3?dest-id=3870039",
+      "publishedAt": "2024-05-14T14:00:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "AI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "60d141d1ef069450",
+      "slug": "encore-episode-deep-learning-fe981b",
+      "title": "Encore Episode: Deep Learning",
+      "dek": "Did you know that the concept of deep learning goes way back to the 1950s? However, it is only in recent years that this technology has created a tremendous amount of buzz (and for good reason!). A subset of machine learning, deep learning is inspired by the structure of the human brain, making it f",
+      "url": "https://oracleuniversitypodcast.libsyn.com/encore-episode-deep-learning",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S08_EP3.mp3?dest-id=3870039",
+      "publishedAt": "2024-05-07T14:00:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
+      "priority": 36
+    },
+    {
+      "id": "311a8fe7e2892283",
+      "slug": "encore-episode-machine-learning-ee26a4",
+      "title": "Encore Episode: Machine Learning",
+      "dek": "Does machine learning feel like too convoluted a topic? Not anymore! Listen to hosts Lois Houston and Nikita Abraham, along with Senior Principal OCI Instructor Hemant Gahankari, talk about foundational machine learning concepts and dive into how supervised learning, unsupervised learning, and reinf",
+      "url": "https://oracleuniversitypodcast.libsyn.com/encore-episode-machine-learning",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S08_EP2.mp3?dest-id=3870039",
+      "publishedAt": "2024-04-30T14:00:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "OCI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "4589098868999fde",
+      "slug": "encore-episode-introduction-to-artificial-intelligence-ai-9e755a",
+      "title": "Encore Episode: Introduction to Artificial Intelligence (AI)",
+      "dek": "You probably interact with artificial intelligence (AI) more than you realize. So, there's never been a better time to start figuring out how it all works. Join Lois Houston and Nikita Abraham as they decode the fundamentals of AI so that anyone, irrespective of their technical background, can lever",
+      "url": "https://oracleuniversitypodcast.libsyn.com/encore-episode-introduction-to-artificial-intelligence-ai",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S08_EP1.mp3?dest-id=3870039",
+      "publishedAt": "2024-04-23T14:00:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "AI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "ba70f7a05b875a4b",
+      "slug": "using-ords-to-make-your-adb-data-available-in-vbs-061acb",
+      "title": "Using ORDS to Make Your ADB Data Available in VBS",
+      "dek": "Visual Builder Studio requires its data sources to connect to the webpage it produces using REST calls. Therefore, the data source has to provide a REST interface. A simple, easy, secure, and free way to do that is with Oracle REST Data Services (ORDS). In this episode, hosts Lois Houston and Nikita",
+      "url": "https://oracleuniversitypodcast.libsyn.com/using-ords-to-make-your-adb-data-available-in-vbs",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S07_EP5.mp3?dest-id=3870039",
+      "publishedAt": "2024-04-16T14:00:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
+      "priority": 36
+    },
+    {
+      "id": "967d33e1489de57e",
+      "slug": "forgotten-but-not-gone-how-model-based-development-is-still-alive-and-well-today-f03edc",
+      "title": "Forgotten, But Not Gone: How Model-Based Development Is Still Alive and Well Today",
+      "dek": "Computer Aided Software Engineering (CASE) tools, which helped make the analysis, design, and implementation phases of software development better, faster, and cheaper, fell out of favor in the mid-'90s. Yet much of what they have to offer remains and is in active use within different Oracle tools. ",
+      "url": "https://oracleuniversitypodcast.libsyn.com/-forgotten-but-not-gone-how-model-based-development-is-still-alive-and-well-today",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S07_EP4.mp3?dest-id=3870039",
+      "publishedAt": "2024-04-09T14:00:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
       "priority": 36
     }
   ]
