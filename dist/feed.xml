@@ -6,8 +6,44 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:26:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:16:08 GMT</lastBuildDate>
     
+    <item>
+      <title>The Join That Multiplied Everything</title>
+      <link>https://oracle-university.com/stories/the-join-that-multiplied-everything-a197d9/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-join-that-multiplied-everything-a197d9/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:18:03 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>A sales report looks spectacular—until the totals turn out to be ten times higher than reality. In this special Database episode of Oracle Academy Tech Chat, we explore how SQL joins can repeat rows and inflate results when table relationships are misunderstood. Learn why knowing what each row repre</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-join-that-multiplied-everything">Oracle Academy Tech Chat</source>
+    </item>
+    <item>
+      <title>Where Did All the Data Go?</title>
+      <link>https://oracle-university.com/stories/where-did-all-the-data-go-7eb233/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/where-did-all-the-data-go-7eb233/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:11:45 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>An empty report can cause a full-blown panic—but does zero rows really mean the data is gone? In this episode of Oracle Academy Tech Chat&#39;s Day special database series, we investigate how SQL filters, permissions, environments, and joins can make records seem to disappear. Learn how to test assumpti</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/where-did-all-the-data-go">Oracle Academy Tech Chat</source>
+    </item>
+    <item>
+      <title>The Duplicate Customer Mystery</title>
+      <link>https://oracle-university.com/stories/the-duplicate-customer-mystery-202eeb/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-duplicate-customer-mystery-202eeb/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:06:01 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>One customer, three records—and a mystery that reaches far beyond the database. In this episode of Oracle Academy Tech Chat&#39;s Day database series, we explore how duplicate customer records affect service, reporting, and trust. Discover how SQL, data integrity, and careful review help teams spot poss</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-duplicate-customer-mystery">Oracle Academy Tech Chat</source>
+    </item>
+    <item>
+      <title>I Only Meant to Update One Row</title>
+      <link>https://oracle-university.com/stories/i-only-meant-to-update-one-row-73c47e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/i-only-meant-to-update-one-row-73c47e/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:37:42 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>One small database update can have surprisingly big consequences. In this episode of Oracle Academy Tech Chat&#39;s Day podcast, we explore what happens when a simple change affects more rows than intended—and how careful SQL, transaction control, and a few good habits can help prevent a small mistake f</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/i-only-meant-to-update-one-row">Oracle Academy Tech Chat</source>
+    </item>
     <item>
       <title>Oracle Sets the Date for its First Quarter Fiscal Year 2027 Earnings Announcement</title>
       <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-first-quarter-fiscal-year-2027-earnings-announcement-a540e9/</link>
@@ -27,193 +63,148 @@
       <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Fourth-Quarter-Fiscal-Year-2026-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
     </item>
     <item>
-      <title>Why the AI Bubble Will Implode: Credit Plumbing and Junk Bonds</title>
-      <link>https://oracle-university.com/stories/why-the-ai-bubble-will-implode-credit-plumbing-and-junk-bonds-fda1b1/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/why-the-ai-bubble-will-implode-credit-plumbing-and-junk-bonds-fda1b1/</guid>
-      <pubDate>Mon, 30 Nov 2026 20:48:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Market Analysis by Mike (Mish) Shedlock covering: NVIDIA Corporation, Nebius Group NV, CoreWeave Inc. Read Mike (Mish) Shedlock&#39;s Market Analysis on Investing.com UK.</description>
-      <source url="https://uk.investing.com/analysis/why-the-ai-bubble-will-implode-credit-plumbing-and-junk-bonds-200629842">Investing Uk</source>
-    </item>
-    <item>
-      <title>Is Nvidia a Bargain Buy for Less Than $150? Here&#39;s My Honest Take.</title>
-      <link>https://oracle-university.com/stories/is-nvidia-a-bargain-buy-for-less-than-150-here-s-my-honest-take-5aec36/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/is-nvidia-a-bargain-buy-for-less-than-150-here-s-my-honest-take-5aec36/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:33:46 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>ONLY AVAILABLE IN PAID PLANS</description>
-      <source url="https://www.bundle.app/en/finance/is-nvidia-a-bargain-buy-for-less-than-150-heres-my-honest-take-F48D767E-855B-5422-A0E0-12B844F13079">Bundle</source>
-    </item>
-    <item>
-      <title>Reasons Why You Should Learn SQL</title>
-      <link>https://oracle-university.com/stories/reasons-why-you-should-learn-sql-0d98f0/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/reasons-why-you-should-learn-sql-0d98f0/</guid>
-      <pubDate>Mon, 30 Nov 2026 18:31:01 GMT</pubDate>
+      <title>AI-Written SQL (and Stored Procedures) From “Works” to “Trusted”</title>
+      <link>https://oracle-university.com/stories/ai-written-sql-and-stored-procedures-from-works-to-trusted-189e8a/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-written-sql-and-stored-procedures-from-works-to-trusted-189e8a/</guid>
+      <pubDate>Wed, 02 Dec 2026 03:55:19 GMT</pubDate>
       <category>AI &amp; Database</category>
-      <description>SQL is the standard language for working with relational databases. It allows users to retrieve, insert, update, and manage data efficiently. SQL is widely used in software development, data analytics, and business intelligence, making it a valuable skill for technical and non-technical professional</description>
-      <source url="https://www.geeksforgeeks.org/blogs/reasons-why-you-should-learn-sql/">Geeksforgeeks</source>
+      <description>Assetization = auditable + deterministic + verifiable: engineering assets that AI writes and that people can understand and audit AI has made writing cheap; reviewing has not become any cheaper. This piece is not about how to make models write more accurate SQL. It asks a different question: can we </description>
+      <source url="https://dev.to/esproc_spl/ai-written-sql-and-stored-procedures-from-works-to-trusted-30e8">Dev Community</source>
     </item>
     <item>
-      <title>Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107</title>
-      <link>https://oracle-university.com/stories/oracle-s-664-billion-ai-backlog-is-now-double-its-market-cap-why-i-m-buying-the-57-crash-237f8e/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-s-664-billion-ai-backlog-is-now-double-its-market-cap-why-i-m-buying-the-57-crash-237f8e/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:45:48 GMT</pubDate>
-      <category>Security</category>
-      <description>Oracle&#39;s stock has been punished for its spending, debt, and cash burn, yet the operating numbers keep climbing. One ratio between signed customer demand and the company&#39;s market value explains why this writer sees mispricing, and the risk he tracks every quarter.</description>
-      <source url="https://247wallst.com/investing/2026/11/30/oracles-664-billion-ai-backlog-is-now-double-its-market-cap-why-im-buying-the-57-crash-at-107/">24/7 Wall St</source>
+      <title>Artificial Intelligence (AI) in Precision Medicine Market Size, Analytical Overview, Growth Factors, Demand, Trends and Forecast By 2032</title>
+      <link>https://oracle-university.com/stories/artificial-intelligence-ai-in-precision-medicine-market-size-analytical-overview-growth--cb6a11/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/artificial-intelligence-ai-in-precision-medicine-market-size-analytical-overview-growth--cb6a11/</guid>
+      <pubDate>Wed, 02 Dec 2026 03:16:25 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Reports and Markets delivers well-researched industry-wide information on the Artificial Intelligence (AI) in Precision Medicine Market. It provides information on the market’s essential aspects such as top participants, factors driving Data Projection Systems market growth, precise estimation of th</description>
+      <source url="http://prsync.com/datalibraryresearch/artificial-intelligence-ai-in-precision-medicine-market-size-analytical-overview-growth-factors-demand-trends-and-forecast-by--5210081/">Pr Sync</source>
     </item>
     <item>
-      <title>Dr. David Feinberg steps back as Oracle Health chairman</title>
-      <link>https://oracle-university.com/stories/dr-david-feinberg-steps-back-as-oracle-health-chairman-6641c2/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/dr-david-feinberg-steps-back-as-oracle-health-chairman-6641c2/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:19:25 GMT</pubDate>
+      <title>From A Failing Textile Mill To A $1 Trillion Empire: How Warren Buffett Built Berkshire Hathaway</title>
+      <link>https://oracle-university.com/stories/from-a-failing-textile-mill-to-a-1-trillion-empire-how-warren-buffett-built-berkshire-ha-479a00/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/from-a-failing-textile-mill-to-a-1-trillion-empire-how-warren-buffett-built-berkshire-ha-479a00/</guid>
+      <pubDate>Wed, 02 Dec 2026 02:40:06 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>When Warren Buffett began acquiring shares in Berkshire Hathaway in the early 1960s, the company was a struggling New England textile manufacturer facing declining profitability.</description>
+      <source url="https://www.news18.com/business/markets/from-a-failing-textile-mill-to-a-1-trillion-empire-how-warren-buffett-built-berkshire-hathaway-10449038.html">News 18</source>
+    </item>
+    <item>
+      <title>Warren Buffett&#39;s Children Given 8 Years To Donate His Remaining Fortune; Here&#39;s Where The Money Could Go</title>
+      <link>https://oracle-university.com/stories/warren-buffett-s-children-given-8-years-to-donate-his-remaining-fortune-here-s-where-the-ad8f3b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/warren-buffett-s-children-given-8-years-to-donate-his-remaining-fortune-here-s-where-the-ad8f3b/</guid>
+      <pubDate>Wed, 02 Dec 2026 01:41:24 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Warren Buffett&#39;s three children, Susie, Howard and Peter, have until the end of 2034 to distribute their father&#39;s remaining fortune through a charitable trust. Having already donated over $15 billion, the siblings must unanimously decide how to allocate the money, with their existing foundations off</description>
+      <source url="https://www.freepressjournal.in/business/warren-buffetts-children-given-8-years-to-donate-his-remaining-fortune-heres-where-the-money-could-go">The Free Press Journal</source>
+    </item>
+    <item>
+      <title>Selling AI chips did not constrain Google in AI race, infrastructure chief says</title>
+      <link>https://oracle-university.com/stories/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says-b040cd/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says-b040cd/</guid>
+      <pubDate>Wed, 02 Dec 2026 01:24:42 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>NEW YORK — The infrastructure chief for Alphabet’s Google on Tuesday dismissed the idea that the company’s decision…</description>
+      <source url="https://bworldonline.com/technology/2026/12/02/798077/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says/">Businessworld Online</source>
+    </item>
+    <item>
+      <title>NetApp Q2 Earnings Call Highlights</title>
+      <link>https://oracle-university.com/stories/netapp-q2-earnings-call-highlights-fe1692/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/netapp-q2-earnings-call-highlights-fe1692/</guid>
+      <pubDate>Wed, 02 Dec 2026 01:14:42 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>NetApp (NASDAQ:NTAP) raised its fiscal 2027 revenue and earnings forecasts after reporting record second-quarter results, citing demand for storage infrastructure as customers modernize systems and invest in artificial intelligence. Revenue rose 35% year over year to $2.30 billion, exceeding the hig</description>
+      <source url="https://www.tickerreport.com/banking-finance/13681034/netapp-q2-earnings-call-highlights.html">Ticker Report</source>
+    </item>
+    <item>
+      <title>10 Stocks Making Double-Digit Gains Look Easy</title>
+      <link>https://oracle-university.com/stories/10-stocks-making-double-digit-gains-look-easy-8d9589/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/10-stocks-making-double-digit-gains-look-easy-8d9589/</guid>
+      <pubDate>Wed, 02 Dec 2026 01:13:04 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Ten stocks stood firmer on Tuesday, clocking effortless double-digit gains, thanks to a flurry of company-specific catalysts supported by renewed AI optimism. The stocks—mainly dominated by companies riding the AI wave—mirrored the broader rally on Wall Street, with the Nasdaq leading the charge by </description>
+      <source url="https://www.insidermonkey.com/news/10-stocks-making-double-digit-gains-look-easy-1872916/">Insider Trading</source>
+    </item>
+    <item>
+      <title>Warren Buffett&#39;s portfolio: From Apple, Coca-Cola to Alphabet, these businesses made him a billionaire</title>
+      <link>https://oracle-university.com/stories/warren-buffett-s-portfolio-from-apple-coca-cola-to-alphabet-these-businesses-made-him-a--00fe77/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/warren-buffett-s-portfolio-from-apple-coca-cola-to-alphabet-these-businesses-made-him-a--00fe77/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:49:33 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Warren Buffett built his investing legacy by backing businesses with strong brands, loyal customers, durable competitive advantages and consistent cash flows, rather than chasing market trends or short-term gains. His portfolio reflected this philosophy through long-term investments in companies suc</description>
+      <source url="https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-portfolio-from-apple-coca-cola-to-alphabet-these-businesses-made-him-a-billionaire/articleshow/136361861.cms">The Economic Times</source>
+    </item>
+    <item>
+      <title>The Sandbox’s free tool turns AI prototypes into games</title>
+      <link>https://oracle-university.com/stories/the-sandbox-s-free-tool-turns-ai-prototypes-into-games-59db4d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-sandbox-s-free-tool-turns-ai-prototypes-into-games-59db4d/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:14:04 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>The Sandbox said more than 100 creators tested the service over five months before launch.</description>
+      <source url="https://www.techinasia.com/sg-cloud-startup-ortcloud-raises-1-7m-pre-seed">Tech In Asia</source>
+    </item>
+    <item>
+      <title>NetApp Q2 FY27 slides: record revenue and EPS as AI demand surges</title>
+      <link>https://oracle-university.com/stories/netapp-q2-fy27-slides-record-revenue-and-eps-as-ai-demand-surges-575c98/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/netapp-q2-fy27-slides-record-revenue-and-eps-as-ai-demand-surges-575c98/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:02:13 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>NetApp Q2 FY27 slides: record revenue and EPS as AI demand surges</description>
+      <source url="https://za.investing.com/news/stock-market-news/netapp-q2-fy27-slides-record-revenue-and-eps-as-ai-demand-surges-93CH-4604899">Investing South Africa</source>
+    </item>
+    <item>
+      <title>Computers, Vol. 15, Pages 904: Analysis of Post-Processing for Kazakh Speech Recognition: Morphology-Aware Correction (MAPP) and Confidence-Guarded ROVER-CRF Multi-System Selection</title>
+      <link>https://oracle-university.com/stories/computers-vol-15-pages-904-analysis-of-post-processing-for-kazakh-speech-recognition-mor-5a10c2/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/computers-vol-15-pages-904-analysis-of-post-processing-for-kazakh-speech-recognition-mor-5a10c2/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Automatic speech recognition (ASR) for Kazakh, a low-resource agglutinative Turkic language, remains error-prone on spontaneous speech. We study two post-processing methods. The first, MAPP (Morphology-Aware Post-Processing), corrects a single ASR output in three variants: a lexical corrector with m</description>
+      <source url="https://www.mdpi.com/2073-431X/15/12/904">Multidisciplinary Digital Publishing Institute</source>
+    </item>
+    <item>
+      <title>Information, Vol. 17, Pages 1236: Partial-Revelation Panel Forecasting: Predictive Information Gain, Allocation, and Coarsening-Consistent Operators</title>
+      <link>https://oracle-university.com/stories/information-vol-17-pages-1236-partial-revelation-panel-forecasting-predictive-informatio-82ebef/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/information-vol-17-pages-1236-partial-revelation-panel-forecasting-predictive-informatio-82ebef/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Subjective labels are produced by panels of annotators, but annotation is often collected without measuring the information supplied by each additional response. We study partial-revelation panel forecasting: given the votes of k of n annotators on the previous dialogue turn, predict the full count </description>
+      <source url="https://www.mdpi.com/2078-2489/17/12/1236">Multidisciplinary Digital Publishing Institute</source>
+    </item>
+    <item>
+      <title>Resource-efficient quantum contrastive learning</title>
+      <link>https://oracle-university.com/stories/resource-efficient-quantum-contrastive-learning-2b3515/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/resource-efficient-quantum-contrastive-learning-2b3515/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Efficient similarity estimation between quantum states remains a key bottleneck in quantum machine learning. While quantum fidelity provides a natural similarity measure, its evaluation typically relies on pairwise Swap Test circuits, leading to quadratic scaling with batch size. We propose Resource</description>
+      <source url="https://link.springer.com/article/10.1140/epjqt/s40507-026-00565-0">Springer</source>
+    </item>
+    <item>
+      <title>DBmarlin 6.10 adds an MCP server for AI assistants and SQL Server backup monitoring</title>
+      <link>https://oracle-university.com/stories/dbmarlin-6-10-adds-an-mcp-server-for-ai-assistants-and-sql-server-backup-monitoring-f86288/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/dbmarlin-6-10-adds-an-mcp-server-for-ai-assistants-and-sql-server-backup-monitoring-f86288/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:58:10 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>DBmarlin 6.10 is out. This release adds an MCP server for AI assistants and SQL Server backup monitoring, and it adds support for Oracle multitenant databases. The new MCP server is an optional add-on. It lets an AI assistant query DBmarlin in plain language and answer from your actual monitoring da</description>
+      <source url="https://dev.to/dbmarlin/dbmarlin-610-adds-an-mcp-server-for-ai-assistants-and-sql-server-backup-monitoring-fn7">Dev Community</source>
+    </item>
+    <item>
+      <title>Companies are paying for AI compute they don&#39;t use. Their next capacity renewal could change where AI runs</title>
+      <link>https://oracle-university.com/stories/companies-are-paying-for-ai-compute-they-don-t-use-their-next-capacity-renewal-could-cha-0eb03c/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/companies-are-paying-for-ai-compute-they-don-t-use-their-next-capacity-renewal-could-cha-0eb03c/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:37:48 GMT</pubDate>
       <category>Applications &amp; NetSuite</category>
-      <description>David Feinberg, MD, is transitioning from his role as chairman of Oracle Health and Life Sciences to an advisory role at the company, he announced in a Nov. 30 LinkedIn post. The leadership change comes after five years with Cerner and Oracle. Dr. Feinberg previously served as president and CEO of C</description>
-      <source url="https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/dr-david-feinberg-steps-back-as-oracle-health-chairman/">Becker&#39;s Hospital Review</source>
+      <description>The next consequential AI infrastructure decision for the enterprise may come when it renews its capacity commitment. Before buying more of the same, IT leaders have good reason to reconsider where the work should run and which processors should run it.</description>
+      <source url="https://venturebeat.com/infrastructure/companies-are-paying-for-ai-compute-they-dont-use-their-next-capacity-renewal-could-change-where-ai-runs">Venturebeat</source>
     </item>
     <item>
-      <title>The five checks that show what your AI agent carries into its next session</title>
-      <link>https://oracle-university.com/stories/the-five-checks-that-show-what-your-ai-agent-carries-into-its-next-session-e3c11c/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-five-checks-that-show-what-your-ai-agent-carries-into-its-next-session-e3c11c/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>When you build memory for an agent, useful instructions need to survive without carrying every past exchange into the next The post The five checks that show what your AI agent carries into its next session appeared first on The New Stack.</description>
-      <source url="https://thenewstack.io/five-ai-agent-memory-checks/">The New Stack</source>
-    </item>
-    <item>
-      <title>Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J</title>
-      <link>https://oracle-university.com/stories/java-news-roundup-quarkus-4-0-hibernate-reactive-5-apache-juneau-10-vector-api-lottie4j-9b11b5/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/java-news-roundup-quarkus-4-0-hibernate-reactive-5-apache-juneau-10-vector-api-lottie4j-9b11b5/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>This week&#39;s Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich</description>
-      <source url="https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/">Information Queue</source>
-    </item>
-    <item>
-      <title>Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First</title>
-      <link>https://oracle-university.com/stories/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first-6b3055/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first-6b3055/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:43:11 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>The investor who made his name shorting subprime is sitting mostly in stocks, yet he told followers to read one essay before Monday&#39;s open. Its signal comes from the credit market, and it points at two AI darlings.</description>
-      <source url="https://247wallst.com/investing/2026/11/30/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first/">24/7 Wall St</source>
-    </item>
-    <item>
-      <title>Mastering Oracle Database Sharding Architecture</title>
-      <link>https://oracle-university.com/stories/mastering-oracle-database-sharding-architecture-1fdaf4/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/mastering-oracle-database-sharding-architecture-1fdaf4/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:40:34 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Unlock extreme scalability with Oracle Sharding. Learn how to distribute data, ensure high availability, and achieve NoSQL-like scale with SQL. The post Mastering Oracle Database Sharding Architecture appeared first on SourceTrail.</description>
-      <source url="https://www.sourcetrail.com/sql/oracle-sql/mastering-oracle-database-sharding-architecture/">Sourcetrail</source>
-    </item>
-    <item>
-      <title>Digital Logistics Market - Global Forecast 2026-2032 | AI, Cloud Platforms, and Automation Drive 18.83% CAGR as Market Reaches USD 165.22 Billion</title>
-      <link>https://oracle-university.com/stories/digital-logistics-market-global-forecast-2026-2032-ai-cloud-platforms-and-automation-dri-5818c5/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/digital-logistics-market-global-forecast-2026-2032-ai-cloud-platforms-and-automation-dri-5818c5/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:21:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Maximize logistics ROI by integrating data before automating, deploying governed AI, strengthening resilience, and aligning technology with regional needs.</description>
-      <source url="https://www.globenewswire.com/fr/news-release/2026/11/30/3412160/28124/en/digital-logistics-market-global-forecast-2026-2032-ai-cloud-platforms-and-automation-drive-18-83-cagr-as-market-reaches-usd-165-22-billion.html">Globenewswire_fr</source>
-    </item>
-    <item>
-      <title>US Air Force cloud computing platform reportedly hacked in worrying cyberattack</title>
-      <link>https://oracle-university.com/stories/us-air-force-cloud-computing-platform-reportedly-hacked-in-worrying-cyberattack-61f800/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/us-air-force-cloud-computing-platform-reportedly-hacked-in-worrying-cyberattack-61f800/</guid>
-      <pubDate>Mon, 30 Nov 2026 14:25:21 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Hack spotted during an attempt to upgrade USAF systems, causing multiple disruptions.</description>
-      <source url="https://www.techradar.com/pro/security/us-air-force-cloud-computing-platform-reportedly-hacked-in-worrying-cyberattack">Techradar Au</source>
-    </item>
-    <item>
-      <title>What Is Going on With Oracle Stock on Monday?</title>
-      <link>https://oracle-university.com/stories/what-is-going-on-with-oracle-stock-on-monday-5dd610/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/what-is-going-on-with-oracle-stock-on-monday-5dd610/</guid>
-      <pubDate>Mon, 30 Nov 2026 14:08:38 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle stock gained more than 2% in Monday premarket trading as tech shares rebounded and Ariel Investments&#39; Charlie Bobrinskoy called its valuation compelling after a steep drop. See what Wall Street’s forecasts and debt concerns mean for ORCL.</description>
-      <source url="https://www.benzinga.com/markets/tech/26/11/63698688/what-is-going-on-with-oracle-stock-on-monday-2">Benzinga</source>
-    </item>
-    <item>
-      <title>Brand Engagement Network’s Cataneo MYDAS Platform Now Available on Oracle Cloud Marketplace</title>
-      <link>https://oracle-university.com/stories/brand-engagement-network-s-cataneo-mydas-platform-now-available-on-oracle-cloud-marketpl-456ef1/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/brand-engagement-network-s-cataneo-mydas-platform-now-available-on-oracle-cloud-marketpl-456ef1/</guid>
-      <pubDate>Mon, 30 Nov 2026 14:04:07 GMT</pubDate>
+      <title>SpaceX&#39;s AI Plans Could Be Worth Nearly 7 Times Bloom Energy&#39;s 2025 Revenue</title>
+      <link>https://oracle-university.com/stories/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue-9a5a8b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue-9a5a8b/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:36:01 GMT</pubDate>
       <category>Oracle Cloud</category>
-      <description>AI-enhanced advertising sales and revenue optimization platform expands global reach and unlocks new commercial opportunities for media organizations. Brand Engagement Network, Inc. announced that MYDAS, the advertising sales, scheduling, traffic, and order-management platform of its media subsidiar</description>
-      <source url="https://martechseries.com/sales-marketing/programmatic-buying/brand-engagement-networks-cataneo-mydas-platform-now-available-on-oracle-cloud-marketplace/">Marketing Technology Series</source>
-    </item>
-    <item>
-      <title>Why bigger CPU cache beats higher clock speeds for database workloads</title>
-      <link>https://oracle-university.com/stories/why-bigger-cpu-cache-beats-higher-clock-speeds-for-database-workloads-00ecd6/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/why-bigger-cpu-cache-beats-higher-clock-speeds-for-database-workloads-00ecd6/</guid>
-      <pubDate>Mon, 30 Nov 2026 13:58:14 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>CPU cache is a set of small, high-speed memory banks inside the processor, holding the data and instructions the cores are most likely to need next. A cache lookup happens in nanoseconds, while the same fetch from the computer’s main memory (RAM) takes much longer. So, the processor works from the n</description>
-      <source url="https://www.spiceworks.com/it-hardware/why-bigger-cpu-cache-beats-higher-clock-speeds-for-database-workloads/">Spiceworks Inc</source>
-    </item>
-    <item>
-      <title>US Air Force Cloud One Hacked: What We Know About the Breach</title>
-      <link>https://oracle-university.com/stories/us-air-force-cloud-one-hacked-what-we-know-about-the-breach-075a5b/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/us-air-force-cloud-one-hacked-what-we-know-about-the-breach-075a5b/</guid>
-      <pubDate>Mon, 30 Nov 2026 13:52:23 GMT</pubDate>
-      <category>Security</category>
-      <description>Reuters reports a breach of the US Air Force’s Cloud One platform. See what remains unconfirmed and what security teams can do to protect cloud admin access.</description>
-      <source url="https://www.esecurityplanet.com/threats/news-us-air-force-cloud-one-breach/">Esecurity Planet</source>
-    </item>
-    <item>
-      <title>Transportation Analytics Market: Transforming Smart Mobility Through AI-Driven Data and Predictive Insights</title>
-      <link>https://oracle-university.com/stories/transportation-analytics-market-transforming-smart-mobility-through-ai-driven-data-and-p-497aaa/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/transportation-analytics-market-transforming-smart-mobility-through-ai-driven-data-and-p-497aaa/</guid>
-      <pubDate>Mon, 30 Nov 2026 13:13:31 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>The Transportation Analytics Market is part of a wider industry environment shaped by business activity, customer requirements, and changes in product or service demand. Polaris [read full press release...]</description>
-      <source url="https://express-press-release.net/news/2026/11/30/1788940">Express-press-release</source>
-    </item>
-    <item>
-      <title>5 Stocks to Watch in December: AI Bargains and a Defensive Play for 2027</title>
-      <link>https://oracle-university.com/stories/5-stocks-to-watch-in-december-ai-bargains-and-a-defensive-play-for-2027-6dcc00/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/5-stocks-to-watch-in-december-ai-bargains-and-a-defensive-play-for-2027-6dcc00/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:55:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Amid an AI stock sell-off, NVIDIA, Oracle, Astera Labs, and Bloom Energy trade at low valuations, while PepsiCo offers a defensive, high-yield alternative for investors.</description>
-      <source url="https://www.marketbeat.com/articles/5-stocks-to-watch-in-december-ai-bargains-and-a-defensive-play-for-2027/">Market Beat</source>
-    </item>
-    <item>
-      <title>500 Blog Posts To Learn About Cryptocurrency</title>
-      <link>https://oracle-university.com/stories/500-blog-posts-to-learn-about-cryptocurrency-ba13cc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/500-blog-posts-to-learn-about-cryptocurrency-ba13cc/</guid>
-      <pubDate>Mon, 30 Nov 2026 11:36:20 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>ONLY AVAILABLE IN PAID PLANS</description>
-      <source url="https://www.bundle.app/en/technology/500-blog-posts-to-learn-about-cryptocurrency-2A49D320-A2E5-5661-A8F3-FD204A7C8D34">Bundle</source>
-    </item>
-    <item>
-      <title>Pharmacovigilance and Drug Safety Software Market (2033): FDA E2B(R3) Reporting Mandate, AI-Powered Safety Automation &amp; Global Pharmaceutical Compliance Growth</title>
-      <link>https://oracle-university.com/stories/pharmacovigilance-and-drug-safety-software-market-2033-fda-e2b-r3-reporting-mandate-ai-p-493e65/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/pharmacovigilance-and-drug-safety-software-market-2033-fda-e2b-r3-reporting-mandate-ai-p-493e65/</guid>
-      <pubDate>Mon, 30 Nov 2026 11:26:50 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>The Global Pharmacovigilance and Drug Safety Software Market was valued at US$7.56 billion in 2025 and is projected to reach US$14.98 billion by 2033, growing at a CAGR of 10.8% during 2026-2033. Market growth is driven by the increasing incidence</description>
-      <source url="https://www.openpr.com/news/4703335/pharmacovigilance-and-drug-safety-software-market-2033-fda">Openpr.com</source>
-    </item>
-    <item>
-      <title>AWS’s Sivasubramanian expects Quick Docs to ‘take off in a big way’</title>
-      <link>https://oracle-university.com/stories/aws-s-sivasubramanian-expects-quick-docs-to-take-off-in-a-big-way-ec9c31/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/aws-s-sivasubramanian-expects-quick-docs-to-take-off-in-a-big-way-ec9c31/</guid>
-      <pubDate>Mon, 30 Nov 2026 11:25:21 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>ONLY AVAILABLE IN PAID PLANS</description>
-      <source url="https://www.bundle.app/en/technology/awss-sivasubramanian-expects-quick-docs-to-take-off-in-a-big-way-1587339D-276D-55FD-8F3F-296D9547DCC0">Bundle</source>
-    </item>
-    <item>
-      <title>AWS launches Quick Docs, Sheets and Slides to rival Microsoft and Google</title>
-      <link>https://oracle-university.com/stories/aws-launches-quick-docs-sheets-and-slides-to-rival-microsoft-and-google-1a539a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/aws-launches-quick-docs-sheets-and-slides-to-rival-microsoft-and-google-1a539a/</guid>
-      <pubDate>Mon, 30 Nov 2026 11:25:21 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Amazon Web Services is launching its own documents, spreadsheets and presentations to take on Microsoft 365 and Google Workspace. Quick Docs, Quick Sheets and Quick Slides sit inside AWS Quick, its AI assistant for work. People and AI agents edit the same file, Amazon announced on Monday, ahead of i</description>
-      <source url="https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace">Tnw</source>
+      <description>A single data center project from Elon Musk could represent an enormous sales windfall for the fuel cell specialist.</description>
+      <source url="https://www.fool.com/investing/2026/12/01/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue/">Fool</source>
     </item>
     <item>
       <title>The Button that did Absolutely Nothing</title>
@@ -457,6 +448,15 @@
       <category>Applications &amp; NetSuite</category>
       <description>In this Episode Orlaith Lawton speaks with Oracle ACE Roberto Capancioni about the importance of APEX and why it is the world&#39;s most popular low-code application platform. ------------------------------------------------------ Episode Transcript: 00:00:00:00 - 00:00:35:14 Unknown Welcome to the Orac</description>
       <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-transformative-power-of-low-code-development">Oracle Academy Tech Chat</source>
+    </item>
+    <item>
+      <title>Understanding Security Risks and Threats in the Cloud - Part 1</title>
+      <link>https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</guid>
+      <pubDate>Tue, 18 Nov 2025 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>This week, Lois Houston and Nikita Abraham are joined by Principal OCI Instructor Orlando Gentil to explore what truly keeps data safe, and what puts it at risk. They discuss the CIA triad, dive into hashing and encryption, and shed light on how cyber threats like malware, phishing, and ransomware t</description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/understanding-security-risks-and-threats-in-the-cloud-part-1">Oracle University Podcast</source>
     </item>
   </channel>
 </rss>
