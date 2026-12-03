@@ -6,8 +6,26 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:16:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:36:17 GMT</lastBuildDate>
     
+    <item>
+      <title>Oracle Sets the Date for its First Quarter Fiscal Year 2027 Earnings Announcement</title>
+      <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-first-quarter-fiscal-year-2027-earnings-announcement-a540e9/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-sets-the-date-for-its-first-quarter-fiscal-year-2027-earnings-announcement-a540e9/</guid>
+      <pubDate>Wed, 02 Sep 2026 20:00:00 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description></description>
+      <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-First-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
+    </item>
+    <item>
+      <title>Oracle Sets the Date for its Fourth Quarter Fiscal Year 2026 Earnings Announcement</title>
+      <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-fourth-quarter-fiscal-year-2026-earnings-announcement-3a2dd3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-sets-the-date-for-its-fourth-quarter-fiscal-year-2026-earnings-announcement-3a2dd3/</guid>
+      <pubDate>Mon, 01 Jun 2026 20:01:00 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description></description>
+      <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Fourth-Quarter-Fiscal-Year-2026-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
+    </item>
     <item>
       <title>The Join That Multiplied Everything</title>
       <link>https://oracle-university.com/stories/the-join-that-multiplied-everything-a197d9/</link>
@@ -45,166 +63,166 @@
       <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/i-only-meant-to-update-one-row">Oracle Academy Tech Chat</source>
     </item>
     <item>
-      <title>Oracle Sets the Date for its First Quarter Fiscal Year 2027 Earnings Announcement</title>
-      <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-first-quarter-fiscal-year-2027-earnings-announcement-a540e9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-sets-the-date-for-its-first-quarter-fiscal-year-2027-earnings-announcement-a540e9/</guid>
-      <pubDate>Wed, 02 Sep 2026 20:00:00 GMT</pubDate>
+      <title>Blue Cloud Softech Gains 14% Despite IT Sell-Off; Infosys, TCS, Wipro, HCL Tech Fall as AI Order Sparks Rally</title>
+      <link>https://oracle-university.com/stories/blue-cloud-softech-gains-14-despite-it-sell-off-infosys-tcs-wipro-hcl-tech-fall-as-ai-or-ebeee6/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/blue-cloud-softech-gains-14-despite-it-sell-off-infosys-tcs-wipro-hcl-tech-fall-as-ai-or-ebeee6/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:15:28 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description></description>
-      <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-First-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
+      <description>Blue Cloud Softech Solutions shares rallied sharply on Thursday, December 3, after the company announced a State Government order for three artificial intelligence-led software platforms. The stock attracted buying interest even as the broader IT sector traded under pressure, with the Nifty IT index</description>
+      <source url="https://www.goodreturns.in/news/infosys-tcs-wipro-hcl-tech-fall-as-ai-order-sparks-blue-cloud-softech-gains-14-despite-it-sell-off-1551201.html">Goodreturns</source>
     </item>
     <item>
-      <title>Oracle Sets the Date for its Fourth Quarter Fiscal Year 2026 Earnings Announcement</title>
-      <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-fourth-quarter-fiscal-year-2026-earnings-announcement-3a2dd3/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-sets-the-date-for-its-fourth-quarter-fiscal-year-2026-earnings-announcement-3a2dd3/</guid>
-      <pubDate>Mon, 01 Jun 2026 20:01:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description></description>
-      <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Fourth-Quarter-Fiscal-Year-2026-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
-    </item>
-    <item>
-      <title>AI-Written SQL (and Stored Procedures) From “Works” to “Trusted”</title>
-      <link>https://oracle-university.com/stories/ai-written-sql-and-stored-procedures-from-works-to-trusted-189e8a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/ai-written-sql-and-stored-procedures-from-works-to-trusted-189e8a/</guid>
-      <pubDate>Wed, 02 Dec 2026 03:55:19 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Assetization = auditable + deterministic + verifiable: engineering assets that AI writes and that people can understand and audit AI has made writing cheap; reviewing has not become any cheaper. This piece is not about how to make models write more accurate SQL. It asks a different question: can we </description>
-      <source url="https://dev.to/esproc_spl/ai-written-sql-and-stored-procedures-from-works-to-trusted-30e8">Dev Community</source>
-    </item>
-    <item>
-      <title>Artificial Intelligence (AI) in Precision Medicine Market Size, Analytical Overview, Growth Factors, Demand, Trends and Forecast By 2032</title>
-      <link>https://oracle-university.com/stories/artificial-intelligence-ai-in-precision-medicine-market-size-analytical-overview-growth--cb6a11/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/artificial-intelligence-ai-in-precision-medicine-market-size-analytical-overview-growth--cb6a11/</guid>
-      <pubDate>Wed, 02 Dec 2026 03:16:25 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Reports and Markets delivers well-researched industry-wide information on the Artificial Intelligence (AI) in Precision Medicine Market. It provides information on the market’s essential aspects such as top participants, factors driving Data Projection Systems market growth, precise estimation of th</description>
-      <source url="http://prsync.com/datalibraryresearch/artificial-intelligence-ai-in-precision-medicine-market-size-analytical-overview-growth-factors-demand-trends-and-forecast-by--5210081/">Pr Sync</source>
-    </item>
-    <item>
-      <title>From A Failing Textile Mill To A $1 Trillion Empire: How Warren Buffett Built Berkshire Hathaway</title>
-      <link>https://oracle-university.com/stories/from-a-failing-textile-mill-to-a-1-trillion-empire-how-warren-buffett-built-berkshire-ha-479a00/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/from-a-failing-textile-mill-to-a-1-trillion-empire-how-warren-buffett-built-berkshire-ha-479a00/</guid>
-      <pubDate>Wed, 02 Dec 2026 02:40:06 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>When Warren Buffett began acquiring shares in Berkshire Hathaway in the early 1960s, the company was a struggling New England textile manufacturer facing declining profitability.</description>
-      <source url="https://www.news18.com/business/markets/from-a-failing-textile-mill-to-a-1-trillion-empire-how-warren-buffett-built-berkshire-hathaway-10449038.html">News 18</source>
-    </item>
-    <item>
-      <title>Warren Buffett&#39;s Children Given 8 Years To Donate His Remaining Fortune; Here&#39;s Where The Money Could Go</title>
-      <link>https://oracle-university.com/stories/warren-buffett-s-children-given-8-years-to-donate-his-remaining-fortune-here-s-where-the-ad8f3b/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/warren-buffett-s-children-given-8-years-to-donate-his-remaining-fortune-here-s-where-the-ad8f3b/</guid>
-      <pubDate>Wed, 02 Dec 2026 01:41:24 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Warren Buffett&#39;s three children, Susie, Howard and Peter, have until the end of 2034 to distribute their father&#39;s remaining fortune through a charitable trust. Having already donated over $15 billion, the siblings must unanimously decide how to allocate the money, with their existing foundations off</description>
-      <source url="https://www.freepressjournal.in/business/warren-buffetts-children-given-8-years-to-donate-his-remaining-fortune-heres-where-the-money-could-go">The Free Press Journal</source>
-    </item>
-    <item>
-      <title>Selling AI chips did not constrain Google in AI race, infrastructure chief says</title>
-      <link>https://oracle-university.com/stories/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says-b040cd/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says-b040cd/</guid>
-      <pubDate>Wed, 02 Dec 2026 01:24:42 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>NEW YORK — The infrastructure chief for Alphabet’s Google on Tuesday dismissed the idea that the company’s decision…</description>
-      <source url="https://bworldonline.com/technology/2026/12/02/798077/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says/">Businessworld Online</source>
-    </item>
-    <item>
-      <title>NetApp Q2 Earnings Call Highlights</title>
-      <link>https://oracle-university.com/stories/netapp-q2-earnings-call-highlights-fe1692/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/netapp-q2-earnings-call-highlights-fe1692/</guid>
-      <pubDate>Wed, 02 Dec 2026 01:14:42 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>NetApp (NASDAQ:NTAP) raised its fiscal 2027 revenue and earnings forecasts after reporting record second-quarter results, citing demand for storage infrastructure as customers modernize systems and invest in artificial intelligence. Revenue rose 35% year over year to $2.30 billion, exceeding the hig</description>
-      <source url="https://www.tickerreport.com/banking-finance/13681034/netapp-q2-earnings-call-highlights.html">Ticker Report</source>
-    </item>
-    <item>
-      <title>10 Stocks Making Double-Digit Gains Look Easy</title>
-      <link>https://oracle-university.com/stories/10-stocks-making-double-digit-gains-look-easy-8d9589/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/10-stocks-making-double-digit-gains-look-easy-8d9589/</guid>
-      <pubDate>Wed, 02 Dec 2026 01:13:04 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Ten stocks stood firmer on Tuesday, clocking effortless double-digit gains, thanks to a flurry of company-specific catalysts supported by renewed AI optimism. The stocks—mainly dominated by companies riding the AI wave—mirrored the broader rally on Wall Street, with the Nasdaq leading the charge by </description>
-      <source url="https://www.insidermonkey.com/news/10-stocks-making-double-digit-gains-look-easy-1872916/">Insider Trading</source>
-    </item>
-    <item>
-      <title>Warren Buffett&#39;s portfolio: From Apple, Coca-Cola to Alphabet, these businesses made him a billionaire</title>
-      <link>https://oracle-university.com/stories/warren-buffett-s-portfolio-from-apple-coca-cola-to-alphabet-these-businesses-made-him-a--00fe77/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/warren-buffett-s-portfolio-from-apple-coca-cola-to-alphabet-these-businesses-made-him-a--00fe77/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:49:33 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Warren Buffett built his investing legacy by backing businesses with strong brands, loyal customers, durable competitive advantages and consistent cash flows, rather than chasing market trends or short-term gains. His portfolio reflected this philosophy through long-term investments in companies suc</description>
-      <source url="https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-portfolio-from-apple-coca-cola-to-alphabet-these-businesses-made-him-a-billionaire/articleshow/136361861.cms">The Economic Times</source>
-    </item>
-    <item>
-      <title>The Sandbox’s free tool turns AI prototypes into games</title>
-      <link>https://oracle-university.com/stories/the-sandbox-s-free-tool-turns-ai-prototypes-into-games-59db4d/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-sandbox-s-free-tool-turns-ai-prototypes-into-games-59db4d/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:14:04 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>The Sandbox said more than 100 creators tested the service over five months before launch.</description>
-      <source url="https://www.techinasia.com/sg-cloud-startup-ortcloud-raises-1-7m-pre-seed">Tech In Asia</source>
-    </item>
-    <item>
-      <title>NetApp Q2 FY27 slides: record revenue and EPS as AI demand surges</title>
-      <link>https://oracle-university.com/stories/netapp-q2-fy27-slides-record-revenue-and-eps-as-ai-demand-surges-575c98/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/netapp-q2-fy27-slides-record-revenue-and-eps-as-ai-demand-surges-575c98/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:02:13 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>NetApp Q2 FY27 slides: record revenue and EPS as AI demand surges</description>
-      <source url="https://za.investing.com/news/stock-market-news/netapp-q2-fy27-slides-record-revenue-and-eps-as-ai-demand-surges-93CH-4604899">Investing South Africa</source>
-    </item>
-    <item>
-      <title>Computers, Vol. 15, Pages 904: Analysis of Post-Processing for Kazakh Speech Recognition: Morphology-Aware Correction (MAPP) and Confidence-Guarded ROVER-CRF Multi-System Selection</title>
-      <link>https://oracle-university.com/stories/computers-vol-15-pages-904-analysis-of-post-processing-for-kazakh-speech-recognition-mor-5a10c2/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/computers-vol-15-pages-904-analysis-of-post-processing-for-kazakh-speech-recognition-mor-5a10c2/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Automatic speech recognition (ASR) for Kazakh, a low-resource agglutinative Turkic language, remains error-prone on spontaneous speech. We study two post-processing methods. The first, MAPP (Morphology-Aware Post-Processing), corrects a single ASR output in three variants: a lexical corrector with m</description>
-      <source url="https://www.mdpi.com/2073-431X/15/12/904">Multidisciplinary Digital Publishing Institute</source>
-    </item>
-    <item>
-      <title>Information, Vol. 17, Pages 1236: Partial-Revelation Panel Forecasting: Predictive Information Gain, Allocation, and Coarsening-Consistent Operators</title>
-      <link>https://oracle-university.com/stories/information-vol-17-pages-1236-partial-revelation-panel-forecasting-predictive-informatio-82ebef/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/information-vol-17-pages-1236-partial-revelation-panel-forecasting-predictive-informatio-82ebef/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Subjective labels are produced by panels of annotators, but annotation is often collected without measuring the information supplied by each additional response. We study partial-revelation panel forecasting: given the votes of k of n annotators on the previous dialogue turn, predict the full count </description>
-      <source url="https://www.mdpi.com/2078-2489/17/12/1236">Multidisciplinary Digital Publishing Institute</source>
-    </item>
-    <item>
-      <title>Resource-efficient quantum contrastive learning</title>
-      <link>https://oracle-university.com/stories/resource-efficient-quantum-contrastive-learning-2b3515/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/resource-efficient-quantum-contrastive-learning-2b3515/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Efficient similarity estimation between quantum states remains a key bottleneck in quantum machine learning. While quantum fidelity provides a natural similarity measure, its evaluation typically relies on pairwise Swap Test circuits, leading to quadratic scaling with batch size. We propose Resource</description>
-      <source url="https://link.springer.com/article/10.1140/epjqt/s40507-026-00565-0">Springer</source>
-    </item>
-    <item>
-      <title>DBmarlin 6.10 adds an MCP server for AI assistants and SQL Server backup monitoring</title>
-      <link>https://oracle-university.com/stories/dbmarlin-6-10-adds-an-mcp-server-for-ai-assistants-and-sql-server-backup-monitoring-f86288/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/dbmarlin-6-10-adds-an-mcp-server-for-ai-assistants-and-sql-server-backup-monitoring-f86288/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:58:10 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>DBmarlin 6.10 is out. This release adds an MCP server for AI assistants and SQL Server backup monitoring, and it adds support for Oracle multitenant databases. The new MCP server is an optional add-on. It lets an AI assistant query DBmarlin in plain language and answer from your actual monitoring da</description>
-      <source url="https://dev.to/dbmarlin/dbmarlin-610-adds-an-mcp-server-for-ai-assistants-and-sql-server-backup-monitoring-fn7">Dev Community</source>
-    </item>
-    <item>
-      <title>Companies are paying for AI compute they don&#39;t use. Their next capacity renewal could change where AI runs</title>
-      <link>https://oracle-university.com/stories/companies-are-paying-for-ai-compute-they-don-t-use-their-next-capacity-renewal-could-cha-0eb03c/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/companies-are-paying-for-ai-compute-they-don-t-use-their-next-capacity-renewal-could-cha-0eb03c/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:37:48 GMT</pubDate>
+      <title>From AI Experimentation to Responsible Production: Sanjay Mishra on Enterprise Guardrails and the GenAI Divide</title>
+      <link>https://oracle-university.com/stories/from-ai-experimentation-to-responsible-production-sanjay-mishra-on-enterprise-guardrails-ae179e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/from-ai-experimentation-to-responsible-production-sanjay-mishra-on-enterprise-guardrails-ae179e/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:59:56 GMT</pubDate>
       <category>Applications &amp; NetSuite</category>
-      <description>The next consequential AI infrastructure decision for the enterprise may come when it renews its capacity commitment. Before buying more of the same, IT leaders have good reason to reconsider where the work should run and which processors should run it.</description>
-      <source url="https://venturebeat.com/infrastructure/companies-are-paying-for-ai-compute-they-dont-use-their-next-capacity-renewal-could-change-where-ai-runs">Venturebeat</source>
+      <description>Fidelity Investments&#39; Sanjay Mishra discusses enterprise AI guardrails, responsible AI adoption, AI agent governance and bridging the GenAI divide.</description>
+      <source url="https://www.analyticsinsight.net/interview/from-ai-experimentation-to-responsible-production-sanjay-mishra-on-enterprise-guardrails-and-the-genai-divide">Analytics And Insight</source>
     </item>
     <item>
-      <title>SpaceX&#39;s AI Plans Could Be Worth Nearly 7 Times Bloom Energy&#39;s 2025 Revenue</title>
-      <link>https://oracle-university.com/stories/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue-9a5a8b/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue-9a5a8b/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:36:01 GMT</pubDate>
+      <title>Celonis Unveils Enterprise AI Platform for Reinventing Business Operations</title>
+      <link>https://oracle-university.com/stories/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations-ce71b1/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations-ce71b1/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:35:29 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>Celonis, the Enterprise AI company that specializes in reinventing business operations, announced at its annual Celosphere conference the new Enterprise AI Platform. This Platform builds on Celonis’ history of helping companies understand and transform their business operations with groundbreaking n</description>
+      <source url="https://aithority.com/it-and-devops/data-management/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations/">Aithority</source>
+    </item>
+    <item>
+      <title>U.S. says AI discoveries affect cryptography in use. Is bitcoin&#39;s math at risk</title>
+      <link>https://oracle-university.com/stories/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk-9c9a4d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk-9c9a4d/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:28:07 GMT</pubDate>
+      <category>Security</category>
+      <description>U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here&#39;s what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks.</description>
+      <source url="https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk">Coindesk Indonesia</source>
+    </item>
+    <item>
+      <title>The Digital Healthcare Supply Chain Management Market is Projected to Reach $6.94 Billion by 2030</title>
+      <link>https://oracle-university.com/stories/the-digital-healthcare-supply-chain-management-market-is-projected-to-reach-6-94-billion-36ab75/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-digital-healthcare-supply-chain-management-market-is-projected-to-reach-6-94-billion-36ab75/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:25:16 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>The healthcare industry is undergoing a significant transformation with the integration of digital technologies in supply chain management. This shift is enhancing efficiency, transparency, and responsiveness in managing healthcare supplies. Understanding the current market size, key players, emergi</description>
+      <source url="https://www.openpr.com/news/4706580/the-digital-healthcare-supply-chain-management-market">Openpr.com</source>
+    </item>
+    <item>
+      <title>THE FINANCE 100 – India’s Leading Finance Minds in DeepTech, AI and Venture Capital</title>
+      <link>https://oracle-university.com/stories/the-finance-100-india-s-leading-finance-minds-in-deeptech-ai-and-venture-capital-8eea04/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-finance-100-india-s-leading-finance-minds-in-deeptech-ai-and-venture-capital-8eea04/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:13:58 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Introduction India’s DeepTech, Artificial Intelligence and venture capital ecosystem is growing rapidly, with innovation, investment and technology shaping the next phase of business growth. Behind this progress are finance leaders who play a crucial role in managing capital, strengthening financial</description>
+      <source url="https://www.indianstartuptimes.com/awards/the-finance-100-indias-leading-finance-minds-in-deeptech-ai-and-venture-capital/">Indian Startup Times</source>
+    </item>
+    <item>
+      <title>Why Did ASX 200&#39;s Megaport (ASX:MP1) Slide as Wall Street Rotated Out of Chips? - Kalkine Media</title>
+      <link>https://oracle-university.com/stories/why-did-asx-200-s-megaport-asx-mp1-slide-as-wall-street-rotated-out-of-chips-kalkine-med-3cdbe4/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/why-did-asx-200-s-megaport-asx-mp1-slide-as-wall-street-rotated-out-of-chips-kalkine-med-3cdbe4/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:29:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Megaport fell sharply as Wall Street rotated out of AI stocks. We look at what drove the move, its business and the key risks ahead.</description>
+      <source url="https://kalkinemedia.com/au/stocks/artificial-intelligence/why-did-asx-200s-megaport-asxmp1-slide-as-wall-street-rotated-out-of-chips">Kalkine Media</source>
+    </item>
+    <item>
+      <title>Insights into the Cloud-Based Rare Disease Family Registry Market Emphasizing Key Segments and Regional Expansion</title>
+      <link>https://oracle-university.com/stories/insights-into-the-cloud-based-rare-disease-family-registry-market-emphasizing-key-segmen-48b91f/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/insights-into-the-cloud-based-rare-disease-family-registry-market-emphasizing-key-segmen-48b91f/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:19:24 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>The cloud-based rare disease family registry market is rapidly evolving as advancements in technology and growing research initiatives transform how patient data is managed and utilized. This market is gaining increasing attention due to its potential to streamline data sharing</description>
+      <source url="https://www.openpr.com/news/4706460/insights-into-the-cloud-based-rare-disease-family-registry">Openpr.com</source>
+    </item>
+    <item>
+      <title>AI in Environmental Sustainability Market: How Intelligent Technologies Are Accelerating Climate Action and Resource Efficiency</title>
+      <link>https://oracle-university.com/stories/ai-in-environmental-sustainability-market-how-intelligent-technologies-are-accelerating--47af84/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-in-environmental-sustainability-market-how-intelligent-technologies-are-accelerating--47af84/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:16:59 GMT</pubDate>
       <category>Oracle Cloud</category>
-      <description>A single data center project from Elon Musk could represent an enormous sales windfall for the fuel cell specialist.</description>
-      <source url="https://www.fool.com/investing/2026/12/01/spacex-s-ai-plans-could-be-worth-nearly-7-times-bloom-energy-s-2025-revenue/">Fool</source>
+      <description>The AI in Environmental Sustainability Market has been developing alongside changes within the industries and user categories associated with it. The market covers various spheres, [read full press release...]</description>
+      <source url="https://express-press-release.net/news/2026/12/03/1790328">Express-press-release</source>
+    </item>
+    <item>
+      <title>U.S. Digital Rights Management Market: How Streaming and AI Are Reshaping Digital Content Protection</title>
+      <link>https://oracle-university.com/stories/u-s-digital-rights-management-market-how-streaming-and-ai-are-reshaping-digital-content--ea19a8/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/u-s-digital-rights-management-market-how-streaming-and-ai-are-reshaping-digital-content--ea19a8/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:45:40 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>The U.S. Digital Rights Management Market has been developing alongside changes within the industries and user categories associated with it. The market covers various spheres, [read full press release...]</description>
+      <source url="https://express-press-release.net/news/2026/12/03/1790229">Express-press-release</source>
+    </item>
+    <item>
+      <title>U.S. Risk Management Market: How AI-Powered Analytics Are Transforming Enterprise Risk Strategies</title>
+      <link>https://oracle-university.com/stories/u-s-risk-management-market-how-ai-powered-analytics-are-transforming-enterprise-risk-str-70ef1a/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/u-s-risk-management-market-how-ai-powered-analytics-are-transforming-enterprise-risk-str-70ef1a/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:32:52 GMT</pubDate>
+      <category>Security</category>
+      <description>The U.S. Risk Management Market has been developing alongside changes within the industries and user categories associated with it. The market covers various spheres, each [read full press release...]</description>
+      <source url="https://express-press-release.net/news/2026/12/03/1790212">Express-press-release</source>
+    </item>
+    <item>
+      <title>10 Best Dow Jones Stocks To Buy Right Now</title>
+      <link>https://oracle-university.com/stories/10-best-dow-jones-stocks-to-buy-right-now-d38716/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/10-best-dow-jones-stocks-to-buy-right-now-d38716/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:44:19 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The rally since then has been based on broad runs across healthcare, industrials, consumer, and financials. One can certainly not ignor</description>
+      <source url="https://www.insidermonkey.com/news/10-best-dow-jones-stocks-to-buy-right-now-1873341/">Insider Trading</source>
+    </item>
+    <item>
+      <title>Electronics, Vol. 15, Pages 5667: Privacy-Preserving Three-Factor Batch Authentication and Key Agreement for the Internet of Things</title>
+      <link>https://oracle-university.com/stories/electronics-vol-15-pages-5667-privacy-preserving-three-factor-batch-authentication-and-k-17d307/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/electronics-vol-15-pages-5667-privacy-preserving-three-factor-batch-authentication-and-k-17d307/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>With the rapid development of the Internet of Things (IoT), users increasingly need to access multiple interconnected devices simultaneously. However, resource-constrained endpoints and open communication channels pose challenges to authentication efficiency, user privacy, and device security. To ad</description>
+      <source url="https://www.mdpi.com/2079-9292/15/23/5667">Multidisciplinary Digital Publishing Institute</source>
+    </item>
+    <item>
+      <title>The Global Paleomagnetic Database</title>
+      <link>https://oracle-university.com/stories/the-global-paleomagnetic-database-f573e7/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-global-paleomagnetic-database-f573e7/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Document Syntax Xl I. DATABASE DESIGN 1. Relational Databases 317 2. Choice of Database Management System 318 3. Design of the Global Paleomagnetic Database 319 3. 1. ORACLE Design 319 3. 2. Compact Database - ABASE 321 4. Aspects of Data Entry 326 II. ORACLE HARDWARE AND SOFTWARE 1. Sytem Hardware </description>
+      <source url="https://link.springer.com/book/10.1007/978-94-011-3566-5">Springer</source>
+    </item>
+    <item>
+      <title>500 Blog Posts To Learn About Decentralized Finance</title>
+      <link>https://oracle-university.com/stories/500-blog-posts-to-learn-about-decentralized-finance-8d0872/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/500-blog-posts-to-learn-about-decentralized-finance-8d0872/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:07:33 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>ONLY AVAILABLE IN PAID PLANS</description>
+      <source url="https://www.bundle.app/en/technology/500-blog-posts-to-learn-about-decentralized-finance-534E3848-3461-56EE-A73E-DAE6D202D59D">Bundle</source>
+    </item>
+    <item>
+      <title>Oracle breakdown of VA EHRM contract increase released by House panel</title>
+      <link>https://oracle-university.com/stories/oracle-breakdown-of-va-ehrm-contract-increase-released-by-house-panel-64ad77/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-breakdown-of-va-ehrm-contract-increase-released-by-house-panel-64ad77/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:05:46 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>A slide deck shows that of the nearly $17 billion increase, approximately $6 billion is for deployment and $4 billion for sustainment. The post Oracle breakdown of VA EHRM contract increase released by House panel appeared first on FedScoop.</description>
+      <source url="https://fedscoop.com/oracle-breakdown-of-va-ehrm-contract-increase-released-by-house-panel/">Federal Scoop</source>
+    </item>
+    <item>
+      <title>RIA Advisory Named 2026 Oracle Partner Award Global Winner in Financial Services</title>
+      <link>https://oracle-university.com/stories/ria-advisory-named-2026-oracle-partner-award-global-winner-in-financial-services-c49f7c/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ria-advisory-named-2026-oracle-partner-award-global-winner-in-financial-services-c49f7c/</guid>
+      <pubDate>Wed, 02 Dec 2026 22:34:00 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>This global recognition highlights RIA Advisory’s expertise in revenue transformation and its AI-first approach to solving complex industry challenges.</description>
+      <source url="https://www.globenewswire.com/fr/news-release/2026/12/02/3414400/0/en/ria-advisory-named-2026-oracle-partner-award-global-winner-in-financial-services.html">Globenewswire_fr</source>
+    </item>
+    <item>
+      <title>Snowflake (SNOW) Q3 earnings report 2027</title>
+      <link>https://oracle-university.com/stories/snowflake-snow-q3-earnings-report-2027-edbe16/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/snowflake-snow-q3-earnings-report-2027-edbe16/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:29:32 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Snowflake is expanding in artificial intelligence, and it&#39;s bringing its software to the Oracle cloud next.</description>
+      <source url="https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html">CNBC</source>
     </item>
     <item>
       <title>The Button that did Absolutely Nothing</title>
@@ -439,24 +457,6 @@
       <category>AI &amp; Database</category>
       <description>Join hosts Lois Houston and Nikita Abraham as they explore the world of MySQL 8.4. Together with Perside Foster, a MySQL Principal Solution Engineer, they break down the fundamentals of MySQL, its wide range of applications, and why it&#39;s so popular among developers and database administrators. This </description>
       <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-introduction-to-mysql">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>The Transformative Power of Low Code Development</title>
-      <link>https://oracle-university.com/stories/the-transformative-power-of-low-code-development-d12adc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-transformative-power-of-low-code-development-d12adc/</guid>
-      <pubDate>Tue, 25 Nov 2025 13:00:00 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>In this Episode Orlaith Lawton speaks with Oracle ACE Roberto Capancioni about the importance of APEX and why it is the world&#39;s most popular low-code application platform. ------------------------------------------------------ Episode Transcript: 00:00:00:00 - 00:00:35:14 Unknown Welcome to the Orac</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-transformative-power-of-low-code-development">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>Understanding Security Risks and Threats in the Cloud - Part 1</title>
-      <link>https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</guid>
-      <pubDate>Tue, 18 Nov 2025 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>This week, Lois Houston and Nikita Abraham are joined by Principal OCI Instructor Orlando Gentil to explore what truly keeps data safe, and what puts it at risk. They discuss the CIA triad, dive into hashing and encryption, and shed light on how cyber threats like malware, phishing, and ransomware t</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/understanding-security-risks-and-threats-in-the-cloud-part-1">Oracle University Podcast</source>
     </item>
   </channel>
 </rss>
