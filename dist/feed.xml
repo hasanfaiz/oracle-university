@@ -6,7 +6,7 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:48:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:57:32 GMT</lastBuildDate>
     
     <item>
       <title>Oracle Sets the Date for its First Quarter Fiscal Year 2027 Earnings Announcement</title>
@@ -27,76 +27,85 @@
       <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Fourth-Quarter-Fiscal-Year-2026-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
     </item>
     <item>
-      <title>Innovative Food Q3 Earnings Call Highlights</title>
-      <link>https://oracle-university.com/stories/innovative-food-q3-earnings-call-highlights-fdf83b/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/innovative-food-q3-earnings-call-highlights-fdf83b/</guid>
-      <pubDate>Sat, 05 Dec 2026 12:12:43 GMT</pubDate>
+      <title>NetApp Raises Revenue Outlook by $950 Million as AI and Storage Demand Surge</title>
+      <link>https://oracle-university.com/stories/netapp-raises-revenue-outlook-by-950-million-as-ai-and-storage-demand-surge-2397d4/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/netapp-raises-revenue-outlook-by-950-million-as-ai-and-storage-demand-surge-2397d4/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:12:42 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Innovative Food (OTCMKTS:IVFH) reported a third-quarter loss as revenue fell nearly 24% from a year earlier, with weakness at its largest digital partner and lower airline catering business weighing on results. The specialty food distributor reported revenue of $11.95 million for the third quarter o</description>
-      <source url="https://www.watchlistnews.com/innovative-food-q3-earnings-call-highlights/11334420.html">Watch List News</source>
+      <description>NetApp (NASDAQ:NTAP) raised its fiscal-year revenue outlook by $950 million after reporting a record second quarter, with Chief Financial Officer Wissam Jabre citing broad-based demand for storage, increased AI spending and higher prices. Speaking at the UBS Global Tech conference, Jabre said revenu</description>
+      <source url="https://www.dailypolitical.com/2026/12/06/netapp-raises-revenue-outlook-by-950-million-as-ai-and-storage-demand-surge.html">Daily Political</source>
     </item>
     <item>
-      <title>The ghost of Enron haunts data center financing</title>
-      <link>https://oracle-university.com/stories/the-ghost-of-enron-haunts-data-center-financing-825105/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-ghost-of-enron-haunts-data-center-financing-825105/</guid>
-      <pubDate>Sat, 05 Dec 2026 11:58:00 GMT</pubDate>
+      <title>Anthropic and OpenAI Accelerate AI Security Safeguards, Target Post-Quantum Cryptography Migration by 2027</title>
+      <link>https://oracle-university.com/stories/anthropic-and-openai-accelerate-ai-security-safeguards-target-post-quantum-cryptography--120523/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/anthropic-and-openai-accelerate-ai-security-safeguards-target-post-quantum-cryptography--120523/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:12:34 GMT</pubDate>
       <category>Security</category>
-      <description>Years after Enron’s collapse, reforms meant to drag off-sheet debt into the light have become a blueprint for financing the AI boom. Can investors be protected when the risk sits in plain sight?</description>
-      <source url="https://www.dallasnews.com/the-texas-lawbook/article/enron-debt-financing-data-centers-ai-22564698.php">Dallas News</source>
+      <description>Anthropic and OpenAI are accelerating security upgrades across their artificial intelligence systems after discovering weaknesses in cryptographic technologies that protect internet communications, financial transactions and sensitive digital information. The two AI companies said on Saturday they w</description>
+      <source url="https://www.tekedia.com/anthropic-and-openai-accelerate-ai-security-safeguards-target-post-quantum-cryptography-migration-by-2027/">Tekedia</source>
     </item>
     <item>
-      <title>&quot;Everything Great in JDK 28&quot; [IJN]</title>
-      <link>https://oracle-university.com/stories/everything-great-in-jdk-28-ijn-e146bf/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/everything-great-in-jdk-28-ijn-e146bf/</guid>
-      <pubDate>Sat, 05 Dec 2026 11:26:00 GMT</pubDate>
-      <category>Java &amp; MySQL</category>
-      <description>JDK entered ramp-down phase 1 a few days ago, which means its feature set is now frozen. Time to go over all improvments: the finalization of the PEM and structured concurrency APIs, major ZGC improvements, and AOT code compilation; the previews for value classes, strict field initialization, and la</description>
-      <source url="https://inside.java/newscast/118">Inside Java</source>
-    </item>
-    <item>
-      <title>Inside the ‘horrible game of telephone’ that set off panic on AI encryption</title>
-      <link>https://oracle-university.com/stories/inside-the-horrible-game-of-telephone-that-set-off-panic-on-ai-encryption-665487/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/inside-the-horrible-game-of-telephone-that-set-off-panic-on-ai-encryption-665487/</guid>
-      <pubDate>Sat, 05 Dec 2026 11:00:16 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>By Allison Morrow, CNN New York (CNN) — Last month, as 20 or so of the world’s leading cryptography experts prepared to gather at MIT for a two-day workshop, a bombshell landed in the group’s Slack channel. An Anthropic employee who’d been invited but declined to attend the event, casually dropped a</description>
-      <source url="https://abc17news.com/money/cnn-business-consumer/2026/12/05/inside-the-horrible-game-of-telephone-that-set-off-panic-on-ai-encryption/">Abc 17 News</source>
-    </item>
-    <item>
-      <title>Inside the ‘horrible game of telephone’ that set off panic on AI and encryption</title>
-      <link>https://oracle-university.com/stories/inside-the-horrible-game-of-telephone-that-set-off-panic-on-ai-and-encryption-74aea7/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/inside-the-horrible-game-of-telephone-that-set-off-panic-on-ai-and-encryption-74aea7/</guid>
-      <pubDate>Sat, 05 Dec 2026 11:00:16 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>By Allison Morrow, CNN New York (CNN) — Last month, as 20 or so of the world’s leading cryptography experts prepared to gather at MIT for a two-day workshop, a bombshell landed in the group’s Slack channel. An Anthropic employee who’d been invited but declined to attend the event, casually dropped a</description>
-      <source url="https://kesq.com/money/cnn-business-consumer/2026/12/05/inside-the-horrible-game-of-telephone-that-set-off-panic-on-ai-encryption/">Kesq</source>
-    </item>
-    <item>
-      <title>Top 10 Best ERP Companies In India In 2027</title>
-      <link>https://oracle-university.com/stories/top-10-best-erp-companies-in-india-in-2027-29d817/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/top-10-best-erp-companies-in-india-in-2027-29d817/</guid>
-      <pubDate>Sat, 05 Dec 2026 10:30:55 GMT</pubDate>
+      <title>Larry Ellison and other Oracle leaders face $2 billion lawsuit over AI data centre spending; investor claims they hyped up expansion while ...</title>
+      <link>https://oracle-university.com/stories/larry-ellison-and-other-oracle-leaders-face-2-billion-lawsuit-over-ai-data-centre-spendi-13b6db/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/larry-ellison-and-other-oracle-leaders-face-2-billion-lawsuit-over-ai-data-centre-spendi-13b6db/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:04:48 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Top 10 Best ERP Companies in India in 2027 1. SAP India SAP India is a leading enterprise resource planning solutions provider, offering comprehensive business management technologies to large corporations, manufacturing enterprises, financial institutions, retail businesses and growing organisation</description>
-      <source url="https://www.inventiva.co.in/trends/top-10-best-erp-companies-in-india-in-2027/">Inventiva</source>
+      <description>Larry Ellison and Oracle executives face a significant lawsuit from investors concerning inflated stock sales. The lawsuit claims these leaders provided overly optimistic projections regarding AI infrastructure growth while selling shares. Former CEO Safra Catz is particularly highlighted for substa</description>
+      <source url="https://timesofindia.indiatimes.com/technology/tech-news/larry-ellison-and-other-oracle-leaders-face-2-billion-lawsuit-over-ai-data-centre-spending-investor-claims-they-hyped-up-expansion-while-/articleshow/136497523.cms">The Times Of India</source>
     </item>
     <item>
-      <title>A DeFi in pure SQL: PostgreSQL replays the math, not the guarantee</title>
-      <link>https://oracle-university.com/stories/a-defi-in-pure-sql-postgresql-replays-the-math-not-the-guarantee-34e3b9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/a-defi-in-pure-sql-postgresql-replays-the-math-not-the-guarantee-34e3b9/</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:01 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>I was reading Building Full Stack DeFi Applications (Samuel Zhou, Packt, 2024). The book builds a decentralized finance application, or DeFi. These are programs, the contracts, that swap and lend tokens (digital currencies) with no bank. These programs live on a blockchain such as Ethereum, a public</description>
-      <source url="https://dev.to/ohugonnot/a-defi-in-pure-sql-postgresql-replays-the-math-not-the-guarantee-3g2j">Dev Community</source>
-    </item>
-    <item>
-      <title>Chinese team factors RSA-260 on general-purpose CPU cluster, sharpening focus on post-quantum chips</title>
-      <link>https://oracle-university.com/stories/chinese-team-factors-rsa-260-on-general-purpose-cpu-cluster-sharpening-focus-on-post-qua-737518/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/chinese-team-factors-rsa-260-on-general-purpose-cpu-cluster-sharpening-focus-on-post-qua-737518/</guid>
-      <pubDate>Sat, 05 Dec 2026 08:44:03 GMT</pubDate>
+      <title>Quiet coffee grinder / M+ Museum / Who owns the word</title>
+      <link>https://oracle-university.com/stories/quiet-coffee-grinder-m-museum-who-owns-the-word-d1ddf5/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/quiet-coffee-grinder-m-museum-who-owns-the-word-d1ddf5/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:38 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>Hong Kong, China - December 5, 2026 - Using mathematical optimization across roughly 15,000 standard CPU cores rather than top-end GPUs, researchers in Shanghai matched a U.S. cryptographic benchmark at half the search complexity as Western regulators accelerate post-quantum migration</description>
-      <source url="https://www.openpr.com/news/4708480/chinese-team-factors-rsa-260-on-general-purpose-cpu-cluster">Openpr.com</source>
+      <description>ONLY AVAILABLE IN PAID PLANS</description>
+      <source url="https://www.recomendo.com/p/quiet-coffee-grinder-m-museum-who">Recomendo Newsletter</source>
+    </item>
+    <item>
+      <title>Veeam named leader in 2026 IDC MarketScape for container data management</title>
+      <link>https://oracle-university.com/stories/veeam-named-leader-in-2026-idc-marketscape-for-container-data-management-342f94/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/veeam-named-leader-in-2026-idc-marketscape-for-container-data-management-342f94/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:30:01 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>Veeam Software has been named a leader in the 2026 IDC MarketScape assessment of worldwide container data and infrastructure management software, as enterprises increasingly deploy Kubernetes to run business-critical applications and artificial intelligence workloads. The recognition was announced b</description>
+      <source url="https://etedge-insights.com/technology/veeam-named-leader-in-2026-idc-marketscape-for-container-data-management/">Et Edge Insights - The New Paradigm Of Business In</source>
+    </item>
+    <item>
+      <title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</title>
+      <link>https://oracle-university.com/stories/microsoft-makes-foundry-local-and-github-enterprise-local-generally-available-on-azure-l-810095/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/microsoft-makes-foundry-local-and-github-enterprise-local-generally-available-on-azure-l-810095/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:30:00 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. M</description>
+      <source url="https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/">Information Queue</source>
+    </item>
+    <item>
+      <title>This Week in Explainers: Inside Jensen Huang’s public US Senate hearing</title>
+      <link>https://oracle-university.com/stories/this-week-in-explainers-inside-jensen-huang-s-public-us-senate-hearing-9b801a/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/this-week-in-explainers-inside-jensen-huang-s-public-us-senate-hearing-9b801a/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:54:43 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>This week, US Congress members grilled Jensen Huang about his extramarital affair with Alice Huang, suspected to be a Chinese spy, and Nvidia’s chips allegedly being smuggled to China. We discuss this and more in our weekly wrap of the news</description>
+      <source url="https://www.firstpost.com/explainers/this-week-in-explainers-inside-jensen-huangs-public-us-senate-hearing-14064367.html">Firstpost</source>
+    </item>
+    <item>
+      <title>Oracle: The OpenAI Panic Is A Huge Opportunity</title>
+      <link>https://oracle-university.com/stories/oracle-the-openai-panic-is-a-huge-opportunity-ab9186/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-the-openai-panic-is-a-huge-opportunity-ab9186/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:15:33 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>The bull case for Oracle: resilient AI cloud demand and backlog growth support 8.8x forward earnings; analysts expect $1.89 non-GAAP EPS on Dec.</description>
+      <source url="https://seekingalpha.com/article/4975149-oracle-the-openai-panic-is-a-huge-opportunity">Seeking Alpha</source>
+    </item>
+    <item>
+      <title>234 Blog Posts To Learn About Ethereum Blockchain</title>
+      <link>https://oracle-university.com/stories/234-blog-posts-to-learn-about-ethereum-blockchain-b6e29c/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/234-blog-posts-to-learn-about-ethereum-blockchain-b6e29c/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:01:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Learn everything you need to know about Ethereum Blockchain via these 234 free HackerNoon blog posts.</description>
+      <source url="https://hackernoon.com/234-blog-posts-to-learn-about-ethereum-blockchain">Hackernoon</source>
     </item>
     <item>
       <title>The Join That Multiplied Everything</title>
@@ -448,15 +457,6 @@
       <category>AI &amp; Database</category>
       <description>AI is driving a remarkable transformation throughout the industry, delivering unprecedented productivity gains and enabling rapid insights from vast amounts of data. In this two-episode season premiere, Tirthankar Lahiri, SVP of Mission-Critical Data and AI Engines, discusses how Oracle AI Vector an</description>
       <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/ai-for-data-when-data-meet-intelligence">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>Part II of AI for Data: When Data meets Intelligence</title>
-      <link>https://oracle-university.com/stories/part-ii-of-ai-for-data-when-data-meets-intelligence-bb6874/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/part-ii-of-ai-for-data-when-data-meets-intelligence-bb6874/</guid>
-      <pubDate>Tue, 07 Oct 2025 12:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>AI is driving a remarkable transformation throughout the industry, delivering unprecedented productivity gains and enabling rapid insights from vast amounts of data. In the second of a two-episode season premiere, Tirthankar Lahiri, SVP of Mission-Critical Data and AI Engines, discusses how Oracle A</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/part-ii-of-data-for-ai-when-data-meets-intelligence">Oracle Academy Tech Chat</source>
     </item>
   </channel>
 </rss>
