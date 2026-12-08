@@ -6,8 +6,17 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:57:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:47:37 GMT</lastBuildDate>
     
+    <item>
+      <title>Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement</title>
+      <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-34e49b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-34e49b/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description></description>
+      <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
+    </item>
     <item>
       <title>Oracle Sets the Date for its First Quarter Fiscal Year 2027 Earnings Announcement</title>
       <link>https://oracle-university.com/stories/oracle-sets-the-date-for-its-first-quarter-fiscal-year-2027-earnings-announcement-a540e9/</link>
@@ -27,85 +36,364 @@
       <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Fourth-Quarter-Fiscal-Year-2026-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
     </item>
     <item>
-      <title>NetApp Raises Revenue Outlook by $950 Million as AI and Storage Demand Surge</title>
-      <link>https://oracle-university.com/stories/netapp-raises-revenue-outlook-by-950-million-as-ai-and-storage-demand-surge-2397d4/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/netapp-raises-revenue-outlook-by-950-million-as-ai-and-storage-demand-surge-2397d4/</guid>
-      <pubDate>Sun, 06 Dec 2026 12:12:42 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>NetApp (NASDAQ:NTAP) raised its fiscal-year revenue outlook by $950 million after reporting a record second quarter, with Chief Financial Officer Wissam Jabre citing broad-based demand for storage, increased AI spending and higher prices. Speaking at the UBS Global Tech conference, Jabre said revenu</description>
-      <source url="https://www.dailypolitical.com/2026/12/06/netapp-raises-revenue-outlook-by-950-million-as-ai-and-storage-demand-surge.html">Daily Political</source>
+      <title>Introduction to Java</title>
+      <link>https://oracle-university.com/stories/introduction-to-java-db7b87/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/introduction-to-java-db7b87/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:31:04 GMT</pubDate>
+      <category>Java &amp; MySQL</category>
+      <description>Java is a high-level, class-based, object-oriented programming language developed by Sun Microsystems in 1995 and now maintained by Oracle. Java source code is compiled into bytecode, which is executed by the Java Virtual Machine (JVM).Java is a general-purpose language used for developing applicati</description>
+      <source url="https://www.geeksforgeeks.org/java/introduction-to-java/">Geeksforgeeks</source>
     </item>
     <item>
-      <title>Anthropic and OpenAI Accelerate AI Security Safeguards, Target Post-Quantum Cryptography Migration by 2027</title>
-      <link>https://oracle-university.com/stories/anthropic-and-openai-accelerate-ai-security-safeguards-target-post-quantum-cryptography--120523/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/anthropic-and-openai-accelerate-ai-security-safeguards-target-post-quantum-cryptography--120523/</guid>
-      <pubDate>Sun, 06 Dec 2026 12:12:34 GMT</pubDate>
+      <title>Saudi Arabia’s energy advantage could make Riyadh a global AI powerhouse</title>
+      <link>https://oracle-university.com/stories/saudi-arabia-s-energy-advantage-could-make-riyadh-a-global-ai-powerhouse-673bf9/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/saudi-arabia-s-energy-advantage-could-make-riyadh-a-global-ai-powerhouse-673bf9/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:05:23 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>The global race for artificial intelligence (AI) is entering a new phase, and the decisive advantage may no longer belong exclusively to countries that manufacture the most advanced microchips. Instead, the ability to generate, transmit and reliably supply enormous quantities of electricity is emerg</description>
+      <source url="https://weeklyblitz.net/2026/12/08/saudi-arabias-energy-advantage-could-make-riyadh-a-global-ai-powerhouse/">Blitz</source>
+    </item>
+    <item>
+      <title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
+      <link>https://oracle-university.com/stories/ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets-fc183d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets-fc183d/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:50:04 GMT</pubDate>
       <category>Security</category>
-      <description>Anthropic and OpenAI are accelerating security upgrades across their artificial intelligence systems after discovering weaknesses in cryptographic technologies that protect internet communications, financial transactions and sensitive digital information. The two AI companies said on Saturday they w</description>
-      <source url="https://www.tekedia.com/anthropic-and-openai-accelerate-ai-security-safeguards-target-post-quantum-cryptography-migration-by-2027/">Tekedia</source>
+      <description>An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &quot;faster and more technically complex than the last.&quot; According to CrowdStrike Counter Adversary Operations (CAO), the &quot;human guided agentic attack&quot;</description>
+      <source url="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">The Hacker News</source>
     </item>
     <item>
-      <title>Larry Ellison and other Oracle leaders face $2 billion lawsuit over AI data centre spending; investor claims they hyped up expansion while ...</title>
-      <link>https://oracle-university.com/stories/larry-ellison-and-other-oracle-leaders-face-2-billion-lawsuit-over-ai-data-centre-spendi-13b6db/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/larry-ellison-and-other-oracle-leaders-face-2-billion-lawsuit-over-ai-data-centre-spendi-13b6db/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:04:48 GMT</pubDate>
+      <title>Oracle vs. Palo Alto Networks: Which Tech Stock Is a Better Buy?</title>
+      <link>https://oracle-university.com/stories/oracle-vs-palo-alto-networks-which-tech-stock-is-a-better-buy-eb6dd8/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-vs-palo-alto-networks-which-tech-stock-is-a-better-buy-eb6dd8/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:48:41 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Oracle&#39;s cloud and database push goes head-to-head with Palo Alto Networks&#39; platform strategy, but the valuation gap is hard to ignore.</description>
+      <source url="https://www.fool.com/coverage/better-buy/2026/12/07/oracle-vs-palo-alto-networks-which-tech-stock-is-a-better-buy/">Fool</source>
+    </item>
+    <item>
+      <title>Oracle Stock Falls Below $100: Is It Too Cheap to Pass Up?</title>
+      <link>https://oracle-university.com/stories/oracle-stock-falls-below-100-is-it-too-cheap-to-pass-up-505505/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-falls-below-100-is-it-too-cheap-to-pass-up-505505/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:39:41 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Database giant Oracle (NYSE:ORCL) has seen its valuation get crushed this year. Down more than 50% since January, Oracle&#39;s stock isn&#39;t only trading at a 52-week low, but it&#39;s now at levels it hasn&#39;t been at in more than three years. The sell-off has been extreme, with concerns about its debt load…</description>
+      <source url="https://biztoc.com/x/1f3633f6720bc0b9">Biztoc</source>
+    </item>
+    <item>
+      <title>Promising Blockchain Stocks To Watch Today – December 7th</title>
+      <link>https://oracle-university.com/stories/promising-blockchain-stocks-to-watch-today-december-7th-922a11/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/promising-blockchain-stocks-to-watch-today-december-7th-922a11/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:12:43 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Larry Ellison and Oracle executives face a significant lawsuit from investors concerning inflated stock sales. The lawsuit claims these leaders provided overly optimistic projections regarding AI infrastructure growth while selling shares. Former CEO Safra Catz is particularly highlighted for substa</description>
-      <source url="https://timesofindia.indiatimes.com/technology/tech-news/larry-ellison-and-other-oracle-leaders-face-2-billion-lawsuit-over-ai-data-centre-spending-investor-claims-they-hyped-up-expansion-while-/articleshow/136497523.cms">The Times Of India</source>
+      <description>Core Scientific, Figure Technology Solutions, Bitdeer Technologies Group, BTQ Technologies, and Globant are the five Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies whose businesses involve developing, using</description>
+      <source url="https://www.themarketsdaily.com/2026/12/07/promising-blockchain-stocks-to-watch-today-december-7th.html">Markets Daily</source>
     </item>
     <item>
-      <title>Quiet coffee grinder / M+ Museum / Who owns the word</title>
-      <link>https://oracle-university.com/stories/quiet-coffee-grinder-m-museum-who-owns-the-word-d1ddf5/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/quiet-coffee-grinder-m-museum-who-owns-the-word-d1ddf5/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:38 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
+      <title>Data Center Busway Market to Reach US$5.76 Billion by 2035 as 2,000A Power Distribution and High-Density AI Racks Reshape Supplier Qualification</title>
+      <link>https://oracle-university.com/stories/data-center-busway-market-to-reach-us-5-76-billion-by-2035-as-2-000a-power-distribution--f46375/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/data-center-busway-market-to-reach-us-5-76-billion-by-2035-as-2-000a-power-distribution--f46375/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:09:46 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>December 2026: The rapid transition toward high-density AI computing is forcing data center operators to reconsider how electricity is distributed from facility-level infrastructure to individual server racks. Conventional cable-based distribution and lower-capacity busways are facing increasing pre</description>
+      <source url="https://www.openpr.com/news/4709700/data-center-busway-market-to-reach-us-5-76-billion-by-2035-as">Openpr.com</source>
+    </item>
+    <item>
+      <title>Oracle Stock Falls Below $100: Is It Too Cheap to Pass Up?</title>
+      <link>https://oracle-university.com/stories/oracle-stock-falls-below-100-is-it-too-cheap-to-pass-up-435ae3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-falls-below-100-is-it-too-cheap-to-pass-up-435ae3/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:02:02 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
       <description>ONLY AVAILABLE IN PAID PLANS</description>
-      <source url="https://www.recomendo.com/p/quiet-coffee-grinder-m-museum-who">Recomendo Newsletter</source>
+      <source url="https://www.fool.com/investing/2026/12/07/oracle-stock-falls-below-100-is-it-too-cheap-to-pass-up/">Fool</source>
     </item>
     <item>
-      <title>Veeam named leader in 2026 IDC MarketScape for container data management</title>
-      <link>https://oracle-university.com/stories/veeam-named-leader-in-2026-idc-marketscape-for-container-data-management-342f94/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/veeam-named-leader-in-2026-idc-marketscape-for-container-data-management-342f94/</guid>
-      <pubDate>Sun, 06 Dec 2026 05:30:01 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>Veeam Software has been named a leader in the 2026 IDC MarketScape assessment of worldwide container data and infrastructure management software, as enterprises increasingly deploy Kubernetes to run business-critical applications and artificial intelligence workloads. The recognition was announced b</description>
-      <source url="https://etedge-insights.com/technology/veeam-named-leader-in-2026-idc-marketscape-for-container-data-management/">Et Edge Insights - The New Paradigm Of Business In</source>
-    </item>
-    <item>
-      <title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</title>
-      <link>https://oracle-university.com/stories/microsoft-makes-foundry-local-and-github-enterprise-local-generally-available-on-azure-l-810095/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/microsoft-makes-foundry-local-and-github-enterprise-local-generally-available-on-azure-l-810095/</guid>
-      <pubDate>Sun, 06 Dec 2026 05:30:00 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. M</description>
-      <source url="https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/">Information Queue</source>
-    </item>
-    <item>
-      <title>This Week in Explainers: Inside Jensen Huang’s public US Senate hearing</title>
-      <link>https://oracle-university.com/stories/this-week-in-explainers-inside-jensen-huang-s-public-us-senate-hearing-9b801a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/this-week-in-explainers-inside-jensen-huang-s-public-us-senate-hearing-9b801a/</guid>
-      <pubDate>Sun, 06 Dec 2026 03:54:43 GMT</pubDate>
+      <title>SVG Summit 2026 Preview: AI Innovation Lab Workshop Places Artificial Intelligence Under the Microscope, Contemplates Next Steps</title>
+      <link>https://oracle-university.com/stories/svg-summit-2026-preview-ai-innovation-lab-workshop-places-artificial-intelligence-under--adfdd0/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/svg-summit-2026-preview-ai-innovation-lab-workshop-places-artificial-intelligence-under--adfdd0/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>This week, US Congress members grilled Jensen Huang about his extramarital affair with Alice Huang, suspected to be a Chinese spy, and Nvidia’s chips allegedly being smuggled to China. We discuss this and more in our weekly wrap of the news</description>
-      <source url="https://www.firstpost.com/explainers/this-week-in-explainers-inside-jensen-huangs-public-us-senate-hearing-14064367.html">Firstpost</source>
+      <description>The 2026 SVG Summit is fast approaching, and on Day 1 (Dec. 14 at the New York Hilton), the AI Innovation Lab Workshop will put the hottest artificial intelligence-related topics on […]</description>
+      <source url="https://www.sportsvideo.org/2026/12/07/svg-summit-2026-preview-ai-innovation-lab-workshop-places-artificial-intelligence-under-the-microscope-contemplates-next-steps/">Sports Video Group</source>
     </item>
     <item>
-      <title>Oracle: The OpenAI Panic Is A Huge Opportunity</title>
-      <link>https://oracle-university.com/stories/oracle-the-openai-panic-is-a-huge-opportunity-ab9186/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-the-openai-panic-is-a-huge-opportunity-ab9186/</guid>
-      <pubDate>Sun, 06 Dec 2026 03:15:33 GMT</pubDate>
+      <title>Oracle Stock Dips: What&#39;s Going On?</title>
+      <link>https://oracle-university.com/stories/oracle-stock-dips-what-s-going-on-1021cd/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-dips-what-s-going-on-1021cd/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:13:08 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>The bull case for Oracle: resilient AI cloud demand and backlog growth support 8.8x forward earnings; analysts expect $1.89 non-GAAP EPS on Dec.</description>
-      <source url="https://seekingalpha.com/article/4975149-oracle-the-openai-panic-is-a-huge-opportunity">Seeking Alpha</source>
+      <description>Oracle shares are falling Monday, hitting a new 52-week low amid worries over AI spending, as Cantor Fitzgerald lowers its price target.</description>
+      <source url="https://www.benzinga.com/trading-ideas/movers/26/12/63920999/oracle-stock-dips-whats-going-on">Benzinga</source>
     </item>
     <item>
-      <title>234 Blog Posts To Learn About Ethereum Blockchain</title>
-      <link>https://oracle-university.com/stories/234-blog-posts-to-learn-about-ethereum-blockchain-b6e29c/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/234-blog-posts-to-learn-about-ethereum-blockchain-b6e29c/</guid>
-      <pubDate>Sun, 06 Dec 2026 03:01:00 GMT</pubDate>
+      <title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
+      <link>https://oracle-university.com/stories/recap-exchange-0-day-iphone-exploit-kits-ai-powered-attacks-fake-mcp-servers-and-more-a4f560/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/recap-exchange-0-day-iphone-exploit-kits-ai-powered-attacks-fake-mcp-servers-and-more-a4f560/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:12:42 GMT</pubDate>
+      <category>Security</category>
+      <description>How much can go wrong while you&#39;re doing everything you&#39;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&#39;s security news. What&#39;s worth paying atten</description>
+      <source url="https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html">The Hacker News</source>
+    </item>
+    <item>
+      <title>Vulnerabilities in P-256 elliptic curve encryption</title>
+      <link>https://oracle-university.com/stories/vulnerabilities-in-p-256-elliptic-curve-encryption-b7a4c5/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/vulnerabilities-in-p-256-elliptic-curve-encryption-b7a4c5/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:46:26 GMT</pubDate>
+      <category>Security</category>
+      <description>What the NSA, OpenAI, Anthropic, Google, and Mozilla have said; which algorithms are under suspicion; and what both users and companies should do.</description>
+      <source url="https://www.kaspersky.co.in/blog/ai-cryptanalysis-p256-2026/31916/">Kaspersky</source>
+    </item>
+    <item>
+      <title>Why Time to Patch and Time to Recover are the new cyber resilience metrics</title>
+      <link>https://oracle-university.com/stories/why-time-to-patch-and-time-to-recover-are-the-new-cyber-resilience-metrics-51c2de/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/why-time-to-patch-and-time-to-recover-are-the-new-cyber-resilience-metrics-51c2de/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:45:30 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>Learn everything you need to know about Ethereum Blockchain via these 234 free HackerNoon blog posts.</description>
-      <source url="https://hackernoon.com/234-blog-posts-to-learn-about-ethereum-blockchain">Hackernoon</source>
+      <description>AI is shrinking the window to protect your data. Are businesses ready?</description>
+      <source url="https://www.techradar.com/pro/why-time-to-patch-and-time-to-recover-are-the-new-cyber-resilience-metrics">Techradar Au</source>
+    </item>
+    <item>
+      <title>A $17B grilling, a chairman exit and 2 county defections: 12 Oracle Health updates in 30 days</title>
+      <link>https://oracle-university.com/stories/a-17b-grilling-a-chairman-exit-and-2-county-defections-12-oracle-health-updates-in-30-da-b52a7a/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/a-17b-grilling-a-chairman-exit-and-2-county-defections-12-oracle-health-updates-in-30-da-b52a7a/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:38:48 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>Oracle Health spent much of the past month answering to Congress over the roughly $17 billion increase to its VA EHR contract. Meanwhile, two of the country’s largest public health systems chose Epic over their Oracle Health EHRs, and former Cerner CEO David Feinberg, MD, stepped back from his chair</description>
+      <source url="https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/a-17b-grilling-a-chairman-exit-and-2-county-defections-12-oracle-health-updates-in-30-days/">Becker&#39;s Hospital Review</source>
+    </item>
+    <item>
+      <title>Artificial Intelligence as a Service (AIaaS) Market Forecast to Grow from $19.93 Billion (2025) to $102.69 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, Oracle &amp; 17 Other Key Players</title>
+      <link>https://oracle-university.com/stories/artificial-intelligence-as-a-service-aiaas-market-forecast-to-grow-from-19-93-billion-20-a56c5e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/artificial-intelligence-as-a-service-aiaas-market-forecast-to-grow-from-19-93-billion-20-a56c5e/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:18:00 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Enterprise AI adoption, generative and conversational AI, predictive analytics and demand from small and medium-sized businesses for cloud-based AI without heavy infrastructure investment are driving growth.</description>
+      <source url="https://www.globenewswire.com/fr/news-release/2026/12/07/3416547/28124/en/artificial-intelligence-as-a-service-aiaas-market-forecast-to-grow-from-19-93-billion-2025-to-102-69-billion-by-2030-profiling-microsoft-google-aws-ibm-oracle-17-other-key-players.html">Globenewswire_fr</source>
+    </item>
+    <item>
+      <title>Larry Ellison’s 8 principles for taking on Epic</title>
+      <link>https://oracle-university.com/stories/larry-ellison-s-8-principles-for-taking-on-epic-25161f/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/larry-ellison-s-8-principles-for-taking-on-epic-25161f/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:07:26 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Larry Ellison has spent four years telling health systems how he would rebuild the EHR. Since Oracle acquired Cerner for $28.4 billion in June 2022, the Oracle co-founder, executive chair and chief technology officer has returned to the same ideas on earnings calls, at summits and onstage: AI as the</description>
+      <source url="https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/larry-ellisons-8-principles-for-taking-on-epic/">Becker&#39;s Hospital Review</source>
+    </item>
+    <item>
+      <title>AI, Software Connectivity Enhance ERP Platforms, ISG says</title>
+      <link>https://oracle-university.com/stories/ai-software-connectivity-enhance-erp-platforms-isg-says-273b45/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-software-connectivity-enhance-erp-platforms-isg-says-273b45/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>AI is accelerating the evolution of enterprise resource planning (ERP) platforms, adding even greater performance and usability to an already deep set of functionality developed over decades, according to new research from global AI-centered technology research and advisory firm Information Services</description>
+      <source url="https://www.financialcontent.com/article/bizwire-2026-12-7-ai-software-connectivity-enhance-erp-platforms-isg-says">Financialcontent</source>
+    </item>
+    <item>
+      <title>2027 Stock Market Outlook: How to Position Your Portfolio As Stock Selection Gets Trickier</title>
+      <link>https://oracle-university.com/stories/2027-stock-market-outlook-how-to-position-your-portfolio-as-stock-selection-gets-trickie-1ab800/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/2027-stock-market-outlook-how-to-position-your-portfolio-as-stock-selection-gets-trickie-1ab800/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:28:20 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Market undervaluation is increasingly dependent on seven AI stocks. The coming year looks to be when the AI thesis will make it or break it.</description>
+      <source url="https://www.morningstar.com/markets/2027-stock-market-outlook-how-position-your-portfolio-stock-selection-gets-trickier">Morningstar</source>
+    </item>
+    <item>
+      <title>QIZ Security Raises Series A Led by Team8, Bringing Total Funding to $36M to Deliver Crypto Agility for the AI and Quantum Era</title>
+      <link>https://oracle-university.com/stories/qiz-security-raises-series-a-led-by-team8-bringing-total-funding-to-36m-to-deliver-crypt-03984d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/qiz-security-raises-series-a-led-by-team8-bringing-total-funding-to-36m-to-deliver-crypt-03984d/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:05 GMT</pubDate>
+      <category>Security</category>
+      <description>Funding follows NSA’s call for an immediate move to post-quantum cryptography and a joint statement from eight of the world’s largest technology and AI companies; QIZ’s Cryptographic Posture Management platform gives enterprises the inventory, context and remediation path to reach full crypto agilit</description>
+      <source url="https://aithority.com/news/qiz-security-raises-series-a-led-by-team8-bringing-total-funding-to-36m-to-deliver-crypto-agility-for-the-ai-and-quantum-era/">Aithority</source>
+    </item>
+    <item>
+      <title>Data Security Spotlight: The Woolworths Breach Puts Nuix (ASX:NXL) in Focus - Kalkine Media</title>
+      <link>https://oracle-university.com/stories/data-security-spotlight-the-woolworths-breach-puts-nuix-asx-nxl-in-focus-kalkine-media-8400fc/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/data-security-spotlight-the-woolworths-breach-puts-nuix-asx-nxl-in-focus-kalkine-media-8400fc/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:11:00 GMT</pubDate>
+      <category>Security</category>
+      <description>A major Woolworths breach puts data security in focus. We look at what it means for investigation software maker Nuix.</description>
+      <source url="https://kalkinemedia.com/au/stocks/technology/data-security-spotlight-the-woolworths-breach-puts-nuix-asxnxl-in-focus">Kalkine Media</source>
+    </item>
+    <item>
+      <title>NVIDIA expands infrastructure and security for AI agents</title>
+      <link>https://oracle-university.com/stories/nvidia-expands-infrastructure-and-security-for-ai-agents-9d147b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/nvidia-expands-infrastructure-and-security-for-ai-agents-9d147b/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:08:31 GMT</pubDate>
+      <category>Security</category>
+      <description>Vera RTX PRO Servers deliver up to 200x faster performance for CUDA-X applications than x86 CPU-only servers. The post NVIDIA expands infrastructure and security for AI agents appeared first on Engineering.com.</description>
+      <source url="https://www.engineering.com/nvidia-expands-infrastructure-and-security-for-ai-agents/">Engineering.com</source>
+    </item>
+    <item>
+      <title>ASX 200&#39;s Advanced Braking Technology (ASX:ABV) Moves Into Mine Vehicle Safety Tech After a Record Year - Kalkine Media</title>
+      <link>https://oracle-university.com/stories/asx-200-s-advanced-braking-technology-asx-abv-moves-into-mine-vehicle-safety-tech-after--5aab39/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/asx-200-s-advanced-braking-technology-asx-abv-moves-into-mine-vehicle-safety-tech-after--5aab39/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:04:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>ABV is moving into mine safety tech after a record year. Here is the detail on its new products and strategy.</description>
+      <source url="https://kalkinemedia.com/au/stocks/industrial/asx-200s-advanced-braking-technology-asxabv-moves-into-mine-vehicle-safety-tech-after-a-record-year">Kalkine Media</source>
+    </item>
+    <item>
+      <title>Defenders brace for final Patch Tuesday of 2026</title>
+      <link>https://oracle-university.com/stories/defenders-brace-for-final-patch-tuesday-of-2026-506095/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/defenders-brace-for-final-patch-tuesday-of-2026-506095/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:58:00 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>Defenders face another late night on the last Patch Tuesday of 2026. Are updates containing over 1,000 flaws now just par for the course?</description>
+      <source url="https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026">Computerweekly News</source>
+    </item>
+    <item>
+      <title>Oracle stock is in a strong freefall: will it rebound ahead of earnings next week?</title>
+      <link>https://oracle-university.com/stories/oracle-stock-is-in-a-strong-freefall-will-it-rebound-ahead-of-earnings-next-week-b9ff7e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-is-in-a-strong-freefall-will-it-rebound-ahead-of-earnings-next-week-b9ff7e/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:48:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Oracle stock started the week on the defensive as investors remained concerned about the AI sector amid rising risks at Nvidia. ORCL dropped to $97.5, its lowest level since May 2023 and far below its all-time high of $345. It is now in its third consecutive week of losses, and its upcoming earnings</description>
+      <source url="https://invezz.com/news/2026/12/07/oracle-stock-is-in-a-strong-freefall-will-it-rebound-ahead-of-earnings-next-week/">Invezz</source>
+    </item>
+    <item>
+      <title>Healthcare Supply Chain Management Market Growth Factors: The Expanding Pharmaceutical Sector Is Anticipated To Propel The Development Of The Healthcare Supply Chain Management Market</title>
+      <link>https://oracle-university.com/stories/healthcare-supply-chain-management-market-growth-factors-the-expanding-pharmaceutical-se-8b9d64/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/healthcare-supply-chain-management-market-growth-factors-the-expanding-pharmaceutical-se-8b9d64/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:44:39 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>The healthcare supply chain management sector is undergoing significant transformation, driven by technological advancements and increasing demands for efficiency within the healthcare industry. This overview explores the market&#39;s current valuation, growth projections, major players, emerging trends</description>
+      <source url="https://www.openpr.com/news/4709438/healthcare-supply-chain-management-market-growth-factors">Openpr.com</source>
+    </item>
+    <item>
+      <title>Healthcare Learning Management System Market Overview Emphasizes Primary Growth Factors Through 2030</title>
+      <link>https://oracle-university.com/stories/healthcare-learning-management-system-market-overview-emphasizes-primary-growth-factors--cd4384/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/healthcare-learning-management-system-market-overview-emphasizes-primary-growth-factors--cd4384/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:42:07 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>The healthcare learning management system sector has seen remarkable expansion recently, reflecting the growing need for effective training solutions in the medical field. This market&#39;s evolution is being shaped by technological advancements and rising demands for standardized education among health</description>
+      <source url="https://www.openpr.com/news/4709431/healthcare-learning-management-system-market-overview">Openpr.com</source>
+    </item>
+    <item>
+      <title>Healthcare ERP Consulting Services Market Trends and Growth Projections Through 2030</title>
+      <link>https://oracle-university.com/stories/healthcare-erp-consulting-services-market-trends-and-growth-projections-through-2030-b0c2f5/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/healthcare-erp-consulting-services-market-trends-and-growth-projections-through-2030-b0c2f5/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:40:29 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>The healthcare ERP consulting services sector is experiencing swift growth, driven by the evolving demands of the healthcare industry. As healthcare providers seek to improve operational efficiency and patient outcomes, the need for customized ERP solutions tailored to healthcare settings</description>
+      <source url="https://www.openpr.com/news/4709429/healthcare-erp-consulting-services-market-trends-and-growth">Openpr.com</source>
+    </item>
+    <item>
+      <title>Growth in the Healthcare Business Intelligence Market Fueled by Emerging Technologies and Increasing Demand</title>
+      <link>https://oracle-university.com/stories/growth-in-the-healthcare-business-intelligence-market-fueled-by-emerging-technologies-an-408d1c/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/growth-in-the-healthcare-business-intelligence-market-fueled-by-emerging-technologies-an-408d1c/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:36:21 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>The healthcare business intelligence sector is rapidly evolving as data-driven decision-making becomes crucial in improving patient outcomes and operational efficiencies. Advancements in technology and growing healthcare data availability are propelling this market forward, with significant investme</description>
+      <source url="https://www.openpr.com/news/4709423/growth-in-the-healthcare-business-intelligence-market-fueled">Openpr.com</source>
+    </item>
+    <item>
+      <title>Dow Jones Index outlook: top stock market news for this week</title>
+      <link>https://oracle-university.com/stories/dow-jones-index-outlook-top-stock-market-news-for-this-week-8a32d2/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/dow-jones-index-outlook-top-stock-market-news-for-this-week-8a32d2/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:35:00 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Dow Jones futures retreated for the second consecutive day as investors remained concerned about the artificial intelligence (AI) industry. They are specifically worried about Nvidia, its second-biggest constituent that has found itself in a legal peril. This article explains the top catalysts that </description>
+      <source url="https://invezz.com/news/2026/12/07/dow-jones-index-outlook-top-stock-market-news-for-this-week/">Invezz</source>
+    </item>
+    <item>
+      <title>NSA Warns Quantum and AI Will Outrun Encryption</title>
+      <link>https://oracle-university.com/stories/nsa-warns-quantum-and-ai-will-outrun-encryption-a15632/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/nsa-warns-quantum-and-ai-will-outrun-encryption-a15632/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:30:59 GMT</pubDate>
+      <category>Security</category>
+      <description>Federal officials say there’s no immediate, widespread threat to encryption, but the NSA wants national security systems to move faster.</description>
+      <source url="https://news.clearancejobs.com/2026/12/07/nsa-warns-quantum-and-ai-will-outrun-encryption/">Clearancejobs</source>
+    </item>
+    <item>
+      <title>FBI warns of pressing AI cybersecurity threats</title>
+      <link>https://oracle-university.com/stories/fbi-warns-of-pressing-ai-cybersecurity-threats-08c139/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/fbi-warns-of-pressing-ai-cybersecurity-threats-08c139/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:22:12 GMT</pubDate>
+      <category>Security</category>
+      <description>Warning comes after more hypothetical PQC alarms raised this month</description>
+      <source url="https://www.sdxcentral.com/news/fbi-warns-of-pressing-ai-cybersecurity-threats/">Sdxcentral</source>
+    </item>
+    <item>
+      <title>Baron Opportunity Fund Q3 2026 Commentary</title>
+      <link>https://oracle-university.com/stories/baron-opportunity-fund-q3-2026-commentary-28bd5f/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/baron-opportunity-fund-q3-2026-commentary-28bd5f/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:20:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Baron Opportunity Fund rose 0.77% in Q3 2026, outperforming its benchmark as AI demand surged. Read the full Q3 commentary and portfolio update.</description>
+      <source url="https://seekingalpha.com/article/4975375-baron-opportunity-fund-q3-2026-commentary">Seeking Alpha</source>
+    </item>
+    <item>
+      <title>Dubai Internet City showcases its ecosystem innovation driving next phase of digital economy at GITEX GLOBAL 2026</title>
+      <link>https://oracle-university.com/stories/dubai-internet-city-showcases-its-ecosystem-innovation-driving-next-phase-of-digital-eco-9d8ed5/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/dubai-internet-city-showcases-its-ecosystem-innovation-driving-next-phase-of-digital-eco-9d8ed5/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:10:52 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>The region’s leading technology hub is the Knowledge Partner at the world’s largest tech and AI event</description>
+      <source url="https://www.zawya.com/en/press-release/companies-news/dubai-internet-city-showcases-its-ecosystem-innovation-driving-next-phase-of-digital-economy-at-gitex-global-2026-2835570">Zawya</source>
+    </item>
+    <item>
+      <title>Why Is the Agentic AI Market Becoming a High-Growth Investment Opportunity Amid Rising Demand for Autonomous Enterprise Automation and Intelligent AI Agents</title>
+      <link>https://oracle-university.com/stories/why-is-the-agentic-ai-market-becoming-a-high-growth-investment-opportunity-amid-rising-d-63c01b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/why-is-the-agentic-ai-market-becoming-a-high-growth-investment-opportunity-amid-rising-d-63c01b/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:04:53 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>According to DataM Intelligence (DMI) analysis, the Global Agentic AI Market was valued at US$ 4.54 billion in 2025 and is expected to reach US$ 98.26 billion by 2033, growing at a CAGR of 46.87% during the forecast period (2026-2033). Market</description>
+      <source url="https://www.openpr.com/news/4709175/why-is-the-agentic-ai-market-becoming-a-high-growth-investment">Openpr.com</source>
+    </item>
+    <item>
+      <title>Managed databases on AWS as Blesta packages: MySQL to SQL Server</title>
+      <link>https://oracle-university.com/stories/managed-databases-on-aws-as-blesta-packages-mysql-to-sql-server-78af90/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/managed-databases-on-aws-as-blesta-packages-mysql-to-sql-server-78af90/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>A managed database is one of the easiest things a hosting company can add to its catalogue, and one of the easiest to lose money on. AWS does the hard part: it installs the engine, patches it and backs it up. What it doesn&#39;t do is stop charging you when a client stops paying, or tidy up after a canc</description>
+      <source url="https://dev.to/pdmodules/managed-databases-on-aws-as-blesta-packages-mysql-to-sql-server-4fnj">Dev Community</source>
+    </item>
+    <item>
+      <title>AIoT Internet of Things Platform Market 2026-2032 : Smart Manufacturing, Smart Cities and Connected Vehicles Expand Demand</title>
+      <link>https://oracle-university.com/stories/aiot-internet-of-things-platform-market-2026-2032-smart-manufacturing-smart-cities-and-c-435a3e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/aiot-internet-of-things-platform-market-2026-2032-smart-manufacturing-smart-cities-and-c-435a3e/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:56:55 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>According to the latest research report, &quot;Global AIoT Internet of Things Platform Market Insights, Competitive Landscape and Forecast 2026-2032,&quot; published by QY Research, the global AIoT Internet of Things Platform market was valued at US$ Value million in 2025 and</description>
+      <source url="https://www.openpr.com/news/4709156/aiot-internet-of-things-platform-market-2026-2032-smart">Openpr.com</source>
+    </item>
+    <item>
+      <title>Autonomous Data Platform Market to Reach US$ 16.16 Billion by 2033 as Snowflake and OpenAI Announce USD 200 Million AI Partnership</title>
+      <link>https://oracle-university.com/stories/autonomous-data-platform-market-to-reach-us-16-16-billion-by-2033-as-snowflake-and-opena-7a2260/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/autonomous-data-platform-market-to-reach-us-16-16-billion-by-2033-as-snowflake-and-opena-7a2260/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:11 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>The autonomous data platform market is gaining momentum as enterprises accelerate investments in AI-powered data management and autonomous business operations. In February 2026, Snowflake and OpenAI announced a multi-year USD 200 million strategic partnership to integrate advanced AI models into</description>
+      <source url="https://www.openpr.com/news/4709146/autonomous-data-platform-market-to-reach-us-16-16-billion">Openpr.com</source>
+    </item>
+    <item>
+      <title>Living Nostradamus says world will plunge into darkness in 2027</title>
+      <link>https://oracle-university.com/stories/living-nostradamus-says-world-will-plunge-into-darkness-in-2027-2d32b1/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/living-nostradamus-says-world-will-plunge-into-darkness-in-2027-2d32b1/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:08:42 GMT</pubDate>
+      <category>Security</category>
+      <description>Living Nostradamus predictions for 2027: Athos Salomé has warned of AI-linked cyberattacks which will affect widespread systems. He has predicted the world will go dark for several hours. There could also be a threat from a new disease.</description>
+      <source url="https://www.wionews.com/trending/living-nostradamus-says-world-will-plunge-into-darkness-for-72-hours-in-2027-1796633761176">Wion</source>
+    </item>
+    <item>
+      <title>Sovereign AI Cloud Market to Reach USD 1,567 Billion by 2035 as National Control of GPUs, Foundation Models and Data Centers Redefines the Global Cloud Competitive Landscape</title>
+      <link>https://oracle-university.com/stories/sovereign-ai-cloud-market-to-reach-usd-1-567-billion-by-2035-as-national-control-of-gpus-a910a3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/sovereign-ai-cloud-market-to-reach-usd-1-567-billion-by-2035-as-national-control-of-gpus-a910a3/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:48:02 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>The global sovereign AI cloud market is entering a significant investment phase as governments and technology companies prioritize domestic AI computing infrastructure. In July 2026, HCLTech announced a planned investment of INR 14,257 crore (approximately USD 1.48 billion) to establish</description>
+      <source url="https://www.openpr.com/news/4709010/sovereign-ai-cloud-market-to-reach-usd-1-567-billion-by-2035-as">Openpr.com</source>
+    </item>
+    <item>
+      <title>Celonis Unveils Enterprise AI Platform for Reinventing Business Operations</title>
+      <link>https://oracle-university.com/stories/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations-3f8f4d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations-3f8f4d/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:18:24 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>Celonis, the Enterprise AI company that specializes in reinventing business operations, announced today at its annual Celosphere conference the new Enterprise AI Platform. This Platform builds on Celonis’ history of… The post Celonis Unveils Enterprise AI Platform for Reinventing Business Operations</description>
+      <source url="https://www.cioandleader.com/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations/">Cio&amp;leader</source>
     </item>
     <item>
       <title>The Join That Multiplied Everything</title>
@@ -169,294 +457,6 @@
       <category>Security</category>
       <description>How do all your devices connect and stay safe in the cloud? In this episode, Lois Houston and Nikita Abraham talk with OCI instructors about the basics of how networks work and the simple steps that help protect them. You&#39;ll learn how information gets from one place to another, why tools like switch</description>
       <source url="https://oracleuniversitypodcast.libsyn.com/encore-networking-security-essentials">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Encore: Inside Cloud Networking</title>
-      <link>https://oracle-university.com/stories/encore-inside-cloud-networking-bdb221/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/encore-inside-cloud-networking-bdb221/</guid>
-      <pubDate>Tue, 26 May 2026 11:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>In this episode, hosts Lois Houston and Nikita Abraham unpack the basics of cloud networking and the Domain Name System (DNS). You&#39;ll learn how local and virtual networks connect our devices, and how DNS seamlessly translates familiar names like oracle.com into addresses computers understand. Cloud </description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/encore-inside-cloud-networking">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Vector AI Supporting Features: What&#39;s New in Oracle Exadata and GoldenGate</title>
-      <link>https://oracle-university.com/stories/vector-ai-supporting-features-what-s-new-in-oracle-exadata-and-goldengate-c72e11/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/vector-ai-supporting-features-what-s-new-in-oracle-exadata-and-goldengate-c72e11/</guid>
-      <pubDate>Wed, 22 Apr 2026 16:29:45 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Hosts Lois Houston and Nikita Abraham are joined by Brent Dayley, Senior Principal APEX and Apps Dev Instructor, to explore the latest vector AI supporting features in Oracle Exadata and GoldenGate 23ai. The conversation begins with an overview of Exadata&#39;s capabilities and then shifts to how Golden</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/vector-ai-supporting-features-whats-new-in-oracle-exadata-and-goldengate">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>RAG with Oracle AI Vector Search and OCI Generative AI: Python and PL/SQL Approaches</title>
-      <link>https://oracle-university.com/stories/rag-with-oracle-ai-vector-search-and-oci-generative-ai-python-and-pl-sql-approaches-ff14f5/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/rag-with-oracle-ai-vector-search-and-oci-generative-ai-python-and-pl-sql-approaches-ff14f5/</guid>
-      <pubDate>Tue, 14 Apr 2026 11:00:00 GMT</pubDate>
-      <category>Training &amp; Certification</category>
-      <description>In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham are joined by Brent Dayley, Senior Principal APEX &amp; Apps Dev Instructor. Together, they explore how to implement Retrieval Augmented Generation (RAG) using Oracle AI Vector Search and OCI Generative AI. Brent wal</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/rag-with-oracle-ai-vector-search-and-oci-generative-ai-python-and-plsql-approaches">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Retrieval Augmented Generation (RAG)</title>
-      <link>https://oracle-university.com/stories/retrieval-augmented-generation-rag-ebb55a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/retrieval-augmented-generation-rag-ebb55a/</guid>
-      <pubDate>Tue, 07 Apr 2026 11:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Join hosts Lois Houston and Nikita Abraham as they explore one of the most exciting innovations in enterprise AI: Retrieval Augmented Generation (RAG) powered by Oracle AI Vector Search. In this episode, Senior Principal APEX &amp; Apps Dev Instructor Brent Dayley walks through the fundamentals of RAG, </description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/retrieval-augmented-generation-rag">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Inside Oracle AI Vector Search: Indexes, Metrics, and Best Practices</title>
-      <link>https://oracle-university.com/stories/inside-oracle-ai-vector-search-indexes-metrics-and-best-practices-a2db71/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/inside-oracle-ai-vector-search-indexes-metrics-and-best-practices-a2db71/</guid>
-      <pubDate>Tue, 31 Mar 2026 11:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Go deeper into Oracle AI Vector Search as hosts Lois Houston and Nikita Abraham, along with Senior Principal APEX &amp; Apps Dev Instructor Brent Dayley, break down how vector indexes, memory requirements, and similarity metrics make fast, powerful semantic search possible in Oracle Database 23ai. Learn</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/inside-oracle-ai-vector-search-indexes-metrics-and-best-practices">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Introduction to Oracle AI Vector Search</title>
-      <link>https://oracle-university.com/stories/introduction-to-oracle-ai-vector-search-6c4903/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/introduction-to-oracle-ai-vector-search-6c4903/</guid>
-      <pubDate>Tue, 24 Mar 2026 11:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Explore Oracle AI Vector Search and learn how to find data by meaning, not just keywords, using powerful vector embeddings within Oracle Database 23ai. In this episode, hosts Lois Houston and Nikita Abraham, along with Senior Principal APEX &amp; Apps Dev Instructor Brent Dayley, break down how similari</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/introduction-to-oracle-ai-vector-search">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Exploring the Oracle Analytics AI Assistant</title>
-      <link>https://oracle-university.com/stories/exploring-the-oracle-analytics-ai-assistant-7af5f6/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/exploring-the-oracle-analytics-ai-assistant-7af5f6/</guid>
-      <pubDate>Tue, 17 Mar 2026 16:37:04 GMT</pubDate>
-      <category>Training &amp; Certification</category>
-      <description>Join hosts Lois Houston and Nikita Abraham for a special episode of the Oracle University Podcast as they explore the Oracle Analytics AI Assistant. In this episode, you&#39;ll discover how Oracle&#39;s AI-powered conversational tool empowers users of all backgrounds to interact with business data using sim</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/exploring-the-oracle-analytics-ai-assistant">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Oracle Database@AWS: Monitoring, Logging, and Best Practices</title>
-      <link>https://oracle-university.com/stories/oracle-database-aws-monitoring-logging-and-best-practices-276d93/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-database-aws-monitoring-logging-and-best-practices-276d93/</guid>
-      <pubDate>Tue, 10 Mar 2026 11:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Running Oracle Database@AWS is most effective when you have full visibility and control over your environment. In this episode, hosts Lois Houston and Nikita Abraham are joined by Rashmi Panda, who explains how to monitor performance, track key metrics, and catch issues before they become problems. </description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/oracle-databaseaws-monitoring-logging-and-best-practices">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>How Oracle Database@AWS Stays Secure and Available</title>
-      <link>https://oracle-university.com/stories/how-oracle-database-aws-stays-secure-and-available-5e2d3c/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/how-oracle-database-aws-stays-secure-and-available-5e2d3c/</guid>
-      <pubDate>Tue, 03 Mar 2026 12:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>When your business runs on data, even a few seconds of downtime can hurt. That&#39;s why this episode focuses on what keeps Oracle Database@AWS running when real-world problems strike. Hosts Lois Houston and Nikita Abraham are joined by Senior Principal Database Instructor Rashmi Panda, who takes us ins</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/how-oracle-databaseaws-stays-secure-and-available">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Security and Migration with Oracle Database@AWS</title>
-      <link>https://oracle-university.com/stories/security-and-migration-with-oracle-database-aws-7d3c25/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/security-and-migration-with-oracle-database-aws-7d3c25/</guid>
-      <pubDate>Tue, 24 Feb 2026 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>In this episode, hosts Lois Houston and Nikita Abraham are joined by special guests Samvit Mishra and Rashmi Panda for an in-depth discussion on security and migration with Oracle Database@AWS. Samvit shares essential security best practices, compliance guidance, and data protection mechanisms to sa</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/security-and-migration-with-oracle-databaseaws">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Getting Started with Oracle Database@AWS</title>
-      <link>https://oracle-university.com/stories/getting-started-with-oracle-database-aws-b1d4e8/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/getting-started-with-oracle-database-aws-b1d4e8/</guid>
-      <pubDate>Tue, 17 Feb 2026 12:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>If you&#39;ve ever wondered how Oracle Database really works inside AWS, this episode will finally turn the lights on. Join Senior Principal OCI Instructor Susan Jang as she explains the two database services available (Exadata Database Service and Autonomous Database), how Oracle and AWS share responsi</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/getting-started-with-oracle-databaseaws">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>What is Oracle Database@AWS?</title>
-      <link>https://oracle-university.com/stories/what-is-oracle-database-aws-fc2509/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/what-is-oracle-database-aws-fc2509/</guid>
-      <pubDate>Tue, 10 Feb 2026 12:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>In this episode, hosts Lois Houston and Nikita Abraham take you inside how Oracle brings its industry-leading database technology directly to AWS customers. Senior Principal OCI Instructor Susan Jang unpacks what the OCI child site is, how Exadata hardware is deployed inside AWS data centers, and ho</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/what-is-oracle-databaseaws">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Oracle Multicloud Made Easy</title>
-      <link>https://oracle-university.com/stories/oracle-multicloud-made-easy-be0bfd/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-multicloud-made-easy-be0bfd/</guid>
-      <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>Multicloud is changing the way modern teams run their workloads: with real choice and real control. In this episode, hosts Lois Houston and Nikita Abraham welcome Senior Principal OCI Instructor Sergio Castro, who explains how Oracle has partnered with Microsoft Azure, Google Cloud, and AWS to bring</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/oracle-multicloud-made-easy">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Part II Transforming Database Operations: MCP Server + OCI Generative AI in Action</title>
-      <link>https://oracle-university.com/stories/part-ii-transforming-database-operations-mcp-server-oci-generative-ai-in-action-639847/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/part-ii-transforming-database-operations-mcp-server-oci-generative-ai-in-action-639847/</guid>
-      <pubDate>Tue, 27 Jan 2026 13:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>In Part II of this episode we explore how Oracle&#39;s latest AI-driven database tools are revolutionizing teaching and learning in higher education. Tailored for global faculty and students, the episode demonstrates how artificial intelligence makes database operations more accessible, intuitive, and r</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/part-ii-transforming-database-operations-mcp-server-oci-generative-ai-in-action">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>From Curiosity to Career Growth: An Oracle AI Certification Journey</title>
-      <link>https://oracle-university.com/stories/from-curiosity-to-career-growth-an-oracle-ai-certification-journey-bd5794/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/from-curiosity-to-career-growth-an-oracle-ai-certification-journey-bd5794/</guid>
-      <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
-      <category>Training &amp; Certification</category>
-      <description>Join us for an inspiring conversation with private equity advisor Jeffrey Malcolm as he shares how Oracle AI certification has transformed his career, family, and approach to business. Discover the real-world impact and opportunities that come from upskilling with Oracle&#39;s leading AI training progra</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/from-curiosity-to-career-growth-an-oracle-ai-certification-journey">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Transforming Database Operations: MCP Server + OCI Generative AI in Action</title>
-      <link>https://oracle-university.com/stories/transforming-database-operations-mcp-server-oci-generative-ai-in-action-6ad8a3/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/transforming-database-operations-mcp-server-oci-generative-ai-in-action-6ad8a3/</guid>
-      <pubDate>Tue, 20 Jan 2026 13:00:00 GMT</pubDate>
-      <category>Training &amp; Certification</category>
-      <description>Part I In this episode of the Oracle Academy Tech Chat Podcast we explore how Oracle&#39;s latest AI-driven database tools are revolutionizing teaching and learning in higher education. Tailored for global faculty and students, the episode demonstrates how artificial intelligence makes database operatio</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/transforming-database-operations-mcp-server-oci-generative-ai-in-action">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>Driving Business Value with OCI – Part 2</title>
-      <link>https://oracle-university.com/stories/driving-business-value-with-oci-part-2-11d505/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/driving-business-value-with-oci-part-2-11d505/</guid>
-      <pubDate>Tue, 20 Jan 2026 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Security, compliance, and resilience are the cornerstones of trust. In this episode, Lois Houston and Nikita Abraham continue their conversation with David Mills and Tijo Thomas, exploring how Oracle Cloud Infrastructure empowers organizations to protect data, stay compliant, and scale with confiden</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/driving-business-value-with-oci-part-2">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Driving Business Value with OCI–Part 1</title>
-      <link>https://oracle-university.com/stories/driving-business-value-with-oci-part-1-8444fa/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/driving-business-value-with-oci-part-1-8444fa/</guid>
-      <pubDate>Wed, 14 Jan 2026 23:18:23 GMT</pubDate>
-      <category>Security</category>
-      <description>Understanding cloud costs can be challenging, but it&#39;s essential for maximizing value. In this episode, hosts Lois Houston and Nikita Abraham speak with Oracle Cloud experts David Mills and Tijo Thomas about how Oracle Cloud Infrastructure offers predictable pricing, robust security, and high perfor</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/driving-business-value-with-ocipart-1">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Getting to Know Oracle Cloud Infrastructure</title>
-      <link>https://oracle-university.com/stories/getting-to-know-oracle-cloud-infrastructure-b4f7ca/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/getting-to-know-oracle-cloud-infrastructure-b4f7ca/</guid>
-      <pubDate>Tue, 06 Jan 2026 17:15:25 GMT</pubDate>
-      <category>Security</category>
-      <description>Every system depends on reliable infrastructure behind the scenes. Oracle Cloud Infrastructure (OCI) delivers that reliability with speed, flexibility, and built-in security. Join Lois Houston and Nikita Abraham as they speak with Oracle Cloud experts David Mills and Tijo Thomas about what makes OCI</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/getting-to-know-oracle-cloud-infrastructure">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Best of 2025: Unlocking the Power of Oracle APEX and AI</title>
-      <link>https://oracle-university.com/stories/best-of-2025-unlocking-the-power-of-oracle-apex-and-ai-6aff1f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/best-of-2025-unlocking-the-power-of-oracle-apex-and-ai-6aff1f/</guid>
-      <pubDate>Tue, 23 Dec 2025 12:00:00 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>Lois Houston and Nikita Abraham explore how Oracle APEX integrates with AI to build smarter low-code applications. They are joined by Chaitanya Koratamaddi, Director of Product Management at Oracle, who explains the basics of Oracle APEX, its global adoption, and the challenges it addresses for busi</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-unlocking-the-power-of-oracle-apex-and-ai">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Bringing the Cloud to You: Security and Control with Exadata</title>
-      <link>https://oracle-university.com/stories/bringing-the-cloud-to-you-security-and-control-with-exadata-e7accc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/bringing-the-cloud-to-you-security-and-control-with-exadata-e7accc/</guid>
-      <pubDate>Tue, 16 Dec 2025 13:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>In this episode, we&#39;ll talk about Security and Control with Exadata We&#39;ll explore how organizations can benefit from cloud innovation while keeping full control over their data — a critical challenge in today&#39;s digital world. ---------------------------------------------------- Episode Transcript: 0</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/bringing-the-cloud-to-you-security-and-control-with-exadata">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>Best of 2025: Oracle Fusion Cloud Applications Foundations Training &amp; Certifications</title>
-      <link>https://oracle-university.com/stories/best-of-2025-oracle-fusion-cloud-applications-foundations-training-certifications-6881a0/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/best-of-2025-oracle-fusion-cloud-applications-foundations-training-certifications-6881a0/</guid>
-      <pubDate>Tue, 16 Dec 2025 12:00:00 GMT</pubDate>
-      <category>Training &amp; Certification</category>
-      <description>In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham dive into Oracle Fusion Cloud Applications and the new courses and certifications on offer. They are joined by Oracle Fusion Apps experts Patrick McBride and Bill Lawson who introduce the concept of Oracle Modern</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-oracle-fusion-cloud-applications-foundations-training-certifications">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Best of 2025: Introduction to MySQL</title>
-      <link>https://oracle-university.com/stories/best-of-2025-introduction-to-mysql-2273ef/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/best-of-2025-introduction-to-mysql-2273ef/</guid>
-      <pubDate>Tue, 02 Dec 2025 05:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Join hosts Lois Houston and Nikita Abraham as they explore the world of MySQL 8.4. Together with Perside Foster, a MySQL Principal Solution Engineer, they break down the fundamentals of MySQL, its wide range of applications, and why it&#39;s so popular among developers and database administrators. This </description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-introduction-to-mysql">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>The Transformative Power of Low Code Development</title>
-      <link>https://oracle-university.com/stories/the-transformative-power-of-low-code-development-d12adc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-transformative-power-of-low-code-development-d12adc/</guid>
-      <pubDate>Tue, 25 Nov 2025 13:00:00 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>In this Episode Orlaith Lawton speaks with Oracle ACE Roberto Capancioni about the importance of APEX and why it is the world&#39;s most popular low-code application platform. ------------------------------------------------------ Episode Transcript: 00:00:00:00 - 00:00:35:14 Unknown Welcome to the Orac</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-transformative-power-of-low-code-development">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>Understanding Security Risks and Threats in the Cloud - Part 1</title>
-      <link>https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</guid>
-      <pubDate>Tue, 18 Nov 2025 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>This week, Lois Houston and Nikita Abraham are joined by Principal OCI Instructor Orlando Gentil to explore what truly keeps data safe, and what puts it at risk. They discuss the CIA triad, dive into hashing and encryption, and shed light on how cyber threats like malware, phishing, and ransomware t</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/understanding-security-risks-and-threats-in-the-cloud-part-1">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Networking &amp; Security Essentials</title>
-      <link>https://oracle-university.com/stories/networking-security-essentials-113af4/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/networking-security-essentials-113af4/</guid>
-      <pubDate>Tue, 11 Nov 2025 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>How do all your devices connect and stay safe in the cloud? In this episode, Lois Houston and Nikita Abraham talk with OCI instructors Sergio Castro and Orlando Gentil about the basics of how networks work and the simple steps that help protect them. You&#39;ll learn how information gets from one place </description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/networking-security-essentials">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Inside Cloud Networking</title>
-      <link>https://oracle-university.com/stories/inside-cloud-networking-90fb7c/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/inside-cloud-networking-90fb7c/</guid>
-      <pubDate>Tue, 04 Nov 2025 12:00:00 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>In this episode, hosts Lois Houston and Nikita Abraham team up with Senior Principal OCI Instructor Sergio Castro to unpack the basics of cloud networking and the Domain Name System (DNS). You&#39;ll learn how local and virtual networks connect devices, and how DNS seamlessly translates familiar names l</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/inside-cloud-networking">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Cloud Data Centers: Core Concepts - Part 4</title>
-      <link>https://oracle-university.com/stories/cloud-data-centers-core-concepts-part-4-e48202/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/cloud-data-centers-core-concepts-part-4-e48202/</guid>
-      <pubDate>Tue, 28 Oct 2025 11:00:00 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>In this episode, hosts Lois Houston and Nikita Abraham, along with Principal OCI Instructor Orlando Gentil, break down the differences between Infrastructure-as-a-Service, Platform-as-a-Service, and Software-as-a-Service. The conversation explores how each framework influences control, cost efficien</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/cloud-data-centers-core-concepts-part-4">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Cloud Data Centers: Core Concepts - Part 3</title>
-      <link>https://oracle-university.com/stories/cloud-data-centers-core-concepts-part-3-5caa7a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/cloud-data-centers-core-concepts-part-3-5caa7a/</guid>
-      <pubDate>Tue, 21 Oct 2025 11:00:00 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>Have you ever considered how a single server can support countless applications and workloads at once? In this episode, hosts Lois Houston and Nikita Abraham, together with Principal OCI Instructor Orlando Gentil, explore the sophisticated technologies that make this possible in modern cloud data ce</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/cloud-data-centers-core-concepts-part-3">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>AI and Security</title>
-      <link>https://oracle-university.com/stories/ai-and-security-7b0e26/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/ai-and-security-7b0e26/</guid>
-      <pubDate>Tue, 14 Oct 2025 15:58:49 GMT</pubDate>
-      <category>Security</category>
-      <description>In this episode host Oracle Academy Program Manager Benelux &amp; DACH Rik Bleeker speaks with Oracle expert Thomas Minne on the crucial intersection of Artificial Intelligence and data security, explaining why the Oracle Database is foundational to both. Drawing on his 15 years as a DBA and current rol</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/ai-and-security">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>Cloud Data Centers: Core Concepts - Part 2</title>
-      <link>https://oracle-university.com/stories/cloud-data-centers-core-concepts-part-2-9a562f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/cloud-data-centers-core-concepts-part-2-9a562f/</guid>
-      <pubDate>Tue, 14 Oct 2025 06:44:39 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>Have you ever wondered where all your digital memories, work projects, or favorite photos actually live in the cloud? In this episode, Lois Houston and Nikita Abraham are joined by Principal OCI Instructor Orlando Gentil to discuss cloud storage. They explore how data is carefully organized, the dif</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/cloud-data-centers-core-concepts-part-2">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>AI for Data: When Data meets Intelligence</title>
-      <link>https://oracle-university.com/stories/ai-for-data-when-data-meets-intelligence-f7601f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/ai-for-data-when-data-meets-intelligence-f7601f/</guid>
-      <pubDate>Tue, 07 Oct 2025 12:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>AI is driving a remarkable transformation throughout the industry, delivering unprecedented productivity gains and enabling rapid insights from vast amounts of data. In this two-episode season premiere, Tirthankar Lahiri, SVP of Mission-Critical Data and AI Engines, discusses how Oracle AI Vector an</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/ai-for-data-when-data-meet-intelligence">Oracle Academy Tech Chat</source>
     </item>
   </channel>
 </rss>
