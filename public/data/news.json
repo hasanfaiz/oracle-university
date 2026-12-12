@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:27:16.137Z",
+  "generatedAt": "2026-12-12T10:38:40.980Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -20,7 +20,7 @@
       "tags": [
         "Earnings"
       ],
-      "priority": 48
+      "priority": 46
     },
     {
       "id": "a6ea65aeb044c987",
@@ -55,102 +55,400 @@
       "priority": 46
     },
     {
-      "id": "a6b71354cc153fd5",
-      "slug": "2-900-login-attempts-a-minute-what-artex-shows-about-ai-driven-hacking-5d00de",
-      "title": "2,900 login attempts a minute: what ARTEX shows about AI-driven hacking",
-      "dek": "ARTEX automates hacking with AI agents, but the flaws it exploits are old ones; agency warnings and basic defenses explained",
-      "url": "https://qz.com/things-to-know-about-artex-ai-hacking-tool",
-      "source": "Quartz",
+      "id": "ab8cce89dd0acc91",
+      "slug": "wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week-f21edb",
+      "title": "Wall St Week Ahead-Investors seek balm in tech earnings after bruising week",
+      "dek": "With the US stock market stumbling investors seeking firmer footing ahead of year end will turn next week to earnings from high-profile technology companies Oracle and Micron Technology and economic reports on retail sales producer inflation and manufacturing activity Congressional testimony from US",
+      "url": "https://www.devdiscourse.com/article/international/4020284-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week",
+      "source": "Devdiscourse",
       "sourceType": "external",
-      "image": "https://qz.com/cdn-cgi/image/width=600,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2309209893.jpg",
-      "publishedAt": "2026-12-10T21:31:20.000Z",
-      "topic": "Oracle Ecosystem",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_11_59_5183121.jpg&amp;width=920",
+      "publishedAt": "2026-12-11T21:30:12.000Z",
+      "topic": "Business & Earnings",
       "tags": [
-        "general trivia",
-        "lifestyle"
+        "Earnings"
       ],
       "priority": 42
     },
     {
-      "id": "f8fb21554ac425ca",
-      "slug": "cloud-virtual-machine-pricing-compared-2026-what-a-4-vcpu-16-gb-vm-costs-on-aws-azure-go-fb94f6",
-      "title": "Cloud Virtual Machine Pricing Compared (2026): What a 4 vCPU, 16 GB VM Costs on AWS, Azure, Google Cloud, Oracle and Others",
-      "dek": "The price of a cloud virtual machine depends on the provider, shape, pricing model, and charges outside the VM price. This page prices one 4 vCPU, 16 GB Linux VM on eight providers using their own price lists and explains the documented pricing rules. Control Plane runs container and VM workloads an",
-      "url": "https://dev.to/noahcontrolplane/cloud-virtual-machine-pricing-compared-2026-what-a-4-vcpu-16-gb-vm-costs-on-aws-azure-google-5eja",
-      "source": "Dev Community",
+      "id": "2c617d407f95bfc6",
+      "slug": "investors-seek-balm-in-tech-earnings-after-bruising-week-3f7426",
+      "title": "Investors seek balm in tech earnings after bruising week",
+      "dek": "By Lewis Krauskopf NEW YORK, Dec 11 (Reuters) - With the US stock market stumbling, investors seeking firmer footing ahead of year end will turn next week to earnings from high-profile technology",
+      "url": "https://lufkindailynews.com/news_reuters/business/investors-seek-balm-in-tech-earnings-after-bruising-week/article_3816017d-9e60-56b2-b10a-425c193eb56a.html",
+      "source": "Lufkindailynews",
       "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyh5gfegtt7wtcz2w9lmi.png",
-      "publishedAt": "2026-12-10T21:22:08.000Z",
-      "topic": "Oracle Ecosystem",
+      "image": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/8/b7/8b773d33-e776-565a-bcd8-893c7076f39f/6b1bce757cd68.image.jpg?resize=300%2C200",
+      "publishedAt": "2026-12-11T21:29:55.000Z",
+      "topic": "Business & Earnings",
       "tags": [
-        "aws",
-        "azure",
-        "devops",
-        "cloud"
+        "business"
       ],
       "priority": 42
     },
     {
-      "id": "86ea9d7a1120fd5c",
-      "slug": "senators-press-davies-on-cyber-staffing-spending-amid-ai-concerns-207a18",
-      "title": "Senators press Davies on cyber staffing, spending amid AI concerns",
-      "dek": "The national cyber director nominee faced questions about AI, cuts to federal cyber staff, her decision to pause CMMC and conflict of interest concerns.",
-      "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/senators-press-davies-on-cyber-staffing-spending-amid-ai-concerns/",
+      "id": "4962bce4b44e0efe",
+      "slug": "nvidia-tightens-overseas-chip-controls-after-scrutiny-by-lawmakers-75bf24",
+      "title": "Nvidia tightens overseas chip controls after scrutiny by lawmakers",
+      "dek": "Nvidia plans to retain ownership of AI systems used by regional overseas cloud providers and inspect their facilities more often to prevent chip smuggling.",
+      "url": "https://econotimes.com/Nvidia-tightens-overseas-chip-controls-after-scrutiny-by-lawmakers-1785812",
+      "source": "Econotimes",
+      "sourceType": "external",
+      "image": "https://f1.econotimes.com/article-media/articles/0c874e1d947cad180d3da948c5e1d8a7844f34380cace6a3d97cb02fa6a8e759.webp",
+      "publishedAt": "2026-12-11T20:38:03.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "united states",
+        "nvidia",
+        "export controls",
+        "artificial intelligence",
+        "ai revolution series",
+        "trade war series"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "2e94d5a3c7e182e1",
+      "slug": "servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027-dbb7fe",
+      "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+      "dek": "ServiceNow's AI platform serves about 8,700 enterprise customers, while Okta's identity platform counts more than 20,000 customers, but valuation gaps and risk profiles tell very different stories.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/",
+      "source": "Fool",
+      "sourceType": "external",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/bb22976410c6c828071b77d5cf9ae11f32c3771d-1672x941.jpg",
+      "publishedAt": "2026-12-11T20:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "technology and telecom",
+        "okta",
+        "coveragebetter-buy",
+        "now",
+        "3fae9b05-99a0-4783-a1b0-da0c98432a5b"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "a9888c8cc63be46a",
+      "slug": "who-gets-paid-when-you-fear-china-f7e3b7",
+      "title": "Who Gets Paid When You Fear China",
+      "dek": "Who Gets Paid When You Fear China by Aaron Day at Brownstone Institute On July 18, 2025, President Trump signed a law about crypto and told the room who should dominate global finance and crypto technology: “We want to have it, not China.” The law is the GENIUS Act, and it covers stablecoins. A stab",
+      "url": "https://brownstone.org/articles/who-gets-paid-when-you-fear-china/",
+      "source": "Brownstone Institute",
+      "sourceType": "external",
+      "image": "https://media.brownstone.org/wp-content/uploads/2026/12/shutterstock_2695049891_1600x900.jpg",
+      "publishedAt": "2026-12-11T20:00:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "policy",
+        "government",
+        "economics",
+        "articles"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "930084dc9f5b11bf",
+      "slug": "more-inflation-data-ai-earnings-next-week-as-hopes-of-a-year-end-rally-dim-c94d26",
+      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+      "dek": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
+      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+      "source": "Cnbc",
+      "sourceType": "external",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1200&h=675",
+      "publishedAt": "2026-12-11T19:57:26.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "stock markets",
+        "cintas corp",
+        "nike inc",
+        "investment strategy",
+        "oracle corp",
+        "cnbc"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "0a8e9eca45547d66",
+      "slug": "service-members-to-see-2-3-increase-in-2027-housing-allowance-5428a1",
+      "title": "Service members to see 2.3% increase in 2027 housing allowance",
+      "dek": "ONLY AVAILABLE IN PAID PLANS",
+      "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/service-members-to-see-2-3-increase-in-2027-housing-allowance/",
       "source": "Federal News Network",
       "sourceType": "external",
-      "image": "https://federalnewsnetwork.com/wp-content/uploads/2026/11/AP26085748959020-1024x685.jpg",
-      "publishedAt": "2026-12-10T21:15:00.000Z",
+      "image": "https://federalnewsnetwork.com/wp-content/uploads/2023/06/militaryhousing-1024x717.png",
+      "publishedAt": "2026-12-11T19:19:02.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "cybersecurity maturity model certification",
-        "andy kim",
-        "congress",
-        "artificial intelligence",
-        "technology",
-        "cybersecurity"
+        "pay & benefits",
+        "defense department",
+        "federal newscast",
+        "defense news",
+        "terry gerton",
+        "workforce"
       ],
-      "priority": 42
+      "priority": 40
     },
     {
-      "id": "051426f44e9e8e98",
-      "slug": "google-opens-gemini-agent-to-businesses-with-support-for-third-party-ai-models-0b44fd",
-      "title": "Google opens Gemini agent to businesses with support for third-party AI models",
-      "dek": "Google is rolling out its Gemini agent to Workspace globally, adding support for Anthropic's Claude models now and OpenAI models next week. Businesses can deploy specialized \"minis\" for personal and team tasks, with human approval checkpoints and sandboxed execution for each action.",
-      "url": "https://completeaitraining.com/news/google-opens-gemini-agent-to-businesses-with-support-for/",
-      "source": "Complete Ai Training",
+      "id": "6577681ef6bde299",
+      "slug": "the-week-of-dec-7-11-what-happened-what-matters-what-s-next-b4518d",
+      "title": "The week of Dec. 7-11: What happened, what matters, what's next",
+      "dek": "Meta faces UK probe over rival AI agents; Nscale pauses data center build; AI attacks hit unemployment systems in 17 states; Broadcom AI chip revenue surges.",
+      "url": "https://www.informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next",
+      "source": "Informationweek",
       "sourceType": "external",
-      "image": "https://cdn.completeaitraining.com/news_images/google-opens-gemini-agent-to-businesses-with-support-for-third-party-ai-models_2026-12-10.jpg",
-      "publishedAt": "2026-12-10T21:07:16.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "customer support",
-        "ai news",
-        "it and development",
-        "product development",
-        "general ai news"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "8da1ac611ee5d7d6",
-      "slug": "home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers-57b72a",
-      "title": "Home, abroad, undersea, or orbit? Building the next generation of frontier AI data centers",
-      "dek": "Alternative approaches to building AI infrastructure, including underground, undersea, and in orbit, are currently being explored.",
-      "url": "https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/",
-      "source": "Brookings",
-      "sourceType": "external",
-      "image": "https://www.brookings.edu/wp-content/uploads/2026/12/GettyImages-2308533489.jpg?quality=50",
-      "publishedAt": "2026-12-10T20:25:30.000Z",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt69509c9116440be8/blt2bb6826131a7e9af/6b1c4acfc503fc99101cf44f/121126_IWK_MuseIcon_GettyImages-2305823279.png?width=720&quality=80&disable=upscale",
+      "publishedAt": "2026-12-11T19:12:02.000Z",
       "topic": "Oracle Cloud",
       "tags": [
-        "research",
-        "technology & information",
-        "artificial intelligence",
-        "technology policy & regulation",
-        "foreign policy",
-        "article"
+        "AI"
       ],
-      "priority": 42
+      "priority": 40
+    },
+    {
+      "id": "226eb9bfc07be6cc",
+      "slug": "oracle-dave-buster-s-and-more-set-to-report-earnings-friday-35a070",
+      "title": "Oracle, Dave & Buster’s, and more set to report earnings Friday",
+      "dek": "Oracle, Dave & Buster’s, and more set to report earnings Friday",
+      "url": "https://uk.investing.com/news/stock-market-news/oracle-dave--busters-and-more-set-to-report-earnings-friday-93CH-5032857",
+      "source": "Investing Uk",
+      "sourceType": "external",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEHBE0C4_L.jpg",
+      "publishedAt": "2026-12-11T19:02:09.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "Earnings"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "528b69a688a1df42",
+      "slug": "lawmakers-grill-oracle-chair-over-va-ehr-project-and-ballooning-costs-7a40b7",
+      "title": "Lawmakers grill Oracle chair over VA EHR project and ballooning costs",
+      "dek": "Larry Ellison said he had no role in negotiating the latest $17 billion contract increase, and he pledged that the contract won’t exceed its $27 billion ceiling.",
+      "url": "https://www.nextgov.com/modernization/2026/12/lawmakers-grill-oracle-chair-over-va-ehr-project-and-ballooning-costs/417734/",
+      "source": "Nextgov",
+      "sourceType": "external",
+      "image": "https://cdn.nextgov.com/media/img/cd/2026/12/11/121106EllisonNG/large.jpg",
+      "publishedAt": "2026-12-11T17:46:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "modernization"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "4744d47dc8b29dba",
+      "slug": "how-to-select-the-right-healthcare-workflow-automation-consulting-partner-86dfb7",
+      "title": "How to Select the Right Healthcare Workflow Automation Consulting Partner",
+      "dek": "Many denied claims and delayed approvals stem from preventable workflow breakdowns. Four in ten survey respondents say at least one in ten of their claims is denied, while 43% of providers attribute 5% to 15% or more of denials to inaccurate data captured during registration and intake, according to",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/how-to-select-the-right-healthcare-workflow-automation-consulting-partner/108504/",
+      "source": "Robotics And Automation News",
+      "sourceType": "external",
+      "image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/mastek-healthcare-1.jpeg",
+      "publishedAt": "2026-12-11T17:08:53.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "artificial intelligence",
+        "data management",
+        "healthcare technology",
+        "software",
+        "claims processing",
+        "healthcare compliance"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "ed3a3db237d4c229",
+      "slug": "ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike-433f55",
+      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+      "dek": "'Your system is failing, and yet you're getting more money'",
+      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "source": "The Register",
+      "sourceType": "external",
+      "image": "https://image.theregister.com/5316184.webp?width=1200",
+      "publishedAt": "2026-12-11T16:25:00.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "public sector"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "c38dd92ab9d29c1d",
+      "slug": "how-genie-ontology-cortex-sense-fabric-iq-work-123728",
+      "title": "How Genie Ontology, Cortex Sense, Fabric IQ work",
+      "dek": "Home / News and insights How Genie Ontology, Cortex Sense, Fabric IQ work Within 48 hours on December 9 and 10, Databricks Genie Ontology, Snowflake Cortex Sense, and Microsoft Fabric IQ Sharing expanded native AI context. We read primary documentation across all three platforms to map what shipped,",
+      "url": "https://dev.to/databasin/how-genie-ontology-cortex-sense-fabric-iq-work-2b3f",
+      "source": "Dev Community",
+      "sourceType": "external",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxyeex4b86hqnrp965oh2.png",
+      "publishedAt": "2026-12-11T16:20:03.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "ai",
+        "microsoft",
+        "data",
+        "cloud"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "ac841086b0a28545",
+      "slug": "oracle-chairman-promises-va-contract-absolutely-will-not-go-over-27b-aa21ba",
+      "title": "Oracle chairman promises VA contract ‘absolutely will not’ go over $27B",
+      "dek": "The company will also cover the cost of fixing patient-safety defects in software it had delivered to the VA, Larry Ellison said.",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/oracle-chairman-promises-va-contract-absolutely-will-not-go-over-27b/",
+      "source": "Military Times",
+      "sourceType": "external",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T201147Z_83759525_RC265PALBJNY_RTRMADP_3_USA-CONGRESS.jpg",
+      "publishedAt": "2026-12-11T16:15:24.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "larry ellison subpeona",
+        "va patient software",
+        "oracle",
+        "larry ellison",
+        "va healthcare",
+        "news"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "8f8cbe4cebf69b66",
+      "slug": "fbi-says-recruitment-portal-breach-compromised-data-of-at-least-100-000-people-78a7e8",
+      "title": "FBI Says Recruitment-Portal Breach Compromised Data of at Least 100,000 People",
+      "dek": "The FBI told Congress that a September breach of its recruitment portal exposed data from at least 100,000 people, including sensitive security clearance records, while lawmakers investigate possible negligence and a separate intrusion.",
+      "url": "https://www.latintimes.com/fbi-recruitment-portal-breach-exposed-data-602590",
+      "source": "Latin Times",
+      "sourceType": "external",
+      "image": "https://d.latintimes.com/en/full/582620/fbi-agents.jpg?w=1600&h=900&q=88&f=d09c7cc1ad27e7ca57232fd4c9d337f1",
+      "publishedAt": "2026-12-11T16:14:54.000Z",
+      "topic": "Security",
+      "tags": [
+        "kash patel",
+        "shinyhunters",
+        "fbi",
+        "us congress",
+        "100",
+        "national crime information center"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "e9e582916c9210c4",
+      "slug": "oracle-s-ellison-in-the-hot-seat-as-lawmakers-scrutinize-va-ehr-project-38c416",
+      "title": "Oracle’s Ellison in the hot seat as lawmakers scrutinize VA EHR project",
+      "dek": "Even as House representatives grilled him about the VA EHR project’s ballooning costs, Ellison maintained that Oracle “will meet the schedule, and we will finish this project.”",
+      "url": "https://www.healthcaredive.com/news/oracles-ellison-in-the-hot-seat-as-lawmakers-scrutinize-va-ehr-project/877093/",
+      "source": "Healthcare Dive",
+      "sourceType": "external",
+      "image": "https://imgproxy.divecdn.com/5Ou_6tT2b_FKScLisnJpjr61Y9irs9j1dGJgstnX65k/g:ce/rs:fill:1200:1200:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9sYXJyeV9lbGxpc29uX29yYWNsZV9WQV9oZWFyaW5nLmpwZw==.webp",
+      "publishedAt": "2026-12-11T16:05:08.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
+      "priority": 38
+    },
+    {
+      "id": "f251b02615259da1",
+      "slug": "larry-ellison-defends-27b-va-ehr-deal-27c10f",
+      "title": "Larry Ellison defends $27B VA EHR deal",
+      "dek": "Oracle co-founder, Executive Chair and Chief Technology Officer Larry Ellison told lawmakers that accelerating the Department of Veterans Affairs’ EHR rollout could reduce project costs, FedScoop reported Dec. 10. Mr. Ellison testified before the House Committee on Veterans’ Affairs on Dec. 10 as la",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/larry-ellison-defends-27b-va-ehr-deal/",
+      "source": "Becker's Hospital Review",
+      "sourceType": "external",
+      "image": "https://www.beckershospitalreview.com/wp-content/uploads/sites/9/2025/03/BeckersHospitalReview.jpg",
+      "publishedAt": "2026-12-11T16:04:24.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "ehrs / interoperability",
+        "health it"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "be2652ac8eaf0745",
+      "slug": "shinyhunter-s-fbi-data-raid-affected-100-000-people-congressman-reveals-38ae24",
+      "title": "ShinyHunter’s FBI data raid affected 100,000+ people, congressman reveals",
+      "dek": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "source": "The Register",
+      "sourceType": "external",
+      "image": "https://image.theregister.com/5316165.webp?width=1200",
+      "publishedAt": "2026-12-11T15:48:14.000Z",
+      "topic": "Security",
+      "tags": [
+        "security"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "69f61680c74603fc",
+      "slug": "maximize-market-research-pvt-ltd-nosql-database-market-to-hit-usd-78-50-billion-by-2034--6de4f3",
+      "title": "Maximize Market Research Pvt. Ltd.: NoSQL Database Market to Hit USD 78.50 Billion by 2034 as AI Agents Need Real-Time Memory: Maximize Market Research",
+      "dek": "NoSQL Database Market to Hit USD 78.50 Billion by 2034 as AI Agents Need Real-Time Memory: Maximize Market Research NoSQL database market size, share and forecast: document, key-value, wide-column,...",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70367681-maximize-market-research-pvt-ltd-nosql-database-market-to-hit-usd-78-50-billion-by-2034-as-ai-agents-need-real-time-memory-maximize-market-researc-008.htm",
+      "source": "Finanznachrichten.de",
+      "sourceType": "external",
+      "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=EN17847&Transmission_Id=202612111030PR_NEWS_EURO_ND__EN17847&DateId=20261211",
+      "publishedAt": "2026-12-11T15:36:00.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "real",
+        "maximize",
+        "time",
+        "market",
+        "database",
+        "nosql"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "0998666b7aeef8c0",
+      "slug": "healthcare-revenue-cycle-management-market-to-reach-usd-505-8-billion-by-2035-as-health--9cdaa8",
+      "title": "Healthcare Revenue Cycle Management Market to Reach USD 505.8 Billion by 2035 as Health Systems Report Measurable Gains from AI-Enabled Revenue Cycles",
+      "dek": "India Morning Times is an online news publication focusing on the India: Your daily news update on India",
+      "url": "https://indiamorningtimes.com/article/961924580-healthcare-revenue-cycle-management-market-to-reach-usd-505-8-billion-by-2035-as-health-systems-report-measurable-gains-from-ai-enabled-revenue-cycles",
+      "source": "Indiamorningtimes",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "AI"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "dfacaa6a6e85c575",
+      "slug": "nosql-database-market-to-hit-usd-78-50-billion-by-2034-as-ai-agents-need-real-time-memor-b8a7d9",
+      "title": "NoSQL Database Market to Hit USD 78.50 Billion by 2034 as AI Agents Need Real-Time Memory: Maximize Market Research",
+      "dek": "NoSQL database market size, share and forecast: document, key-value, wide-column, graph and multi-model databases, vector search and AI agent memory, database-as-a-service, MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Redis and Valkey, DRAM cost pressure, PostgreSQL competition and...",
+      "url": "https://www.prnewswire.co.uk/news-releases/nosql-database-market-to-hit-usd-78-50-billion-by-2034-as-ai-agents-need-real-time-memory-maximize-market-research-302964645.html",
+      "source": "Pr Newswire Uk",
+      "sourceType": "external",
+      "image": "https://mmx.prnewswire.com/media/MS2052532/NoSQL-Database-Market.jpg?id=OA3127514&p=original",
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "mrr"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "a6a74a36098cf982",
+      "slug": "cloud-giants-look-cheaper-as-800-billion-spending-bites-5684e6",
+      "title": "Cloud Giants Look Cheaper as $800 Billion Spending Bites",
+      "dek": "Cloud giants’ valuation multiples have retreated, but heavy capital spending and rising depreciation put cash returns at the center of the 2027 AI debate.",
+      "url": "https://equity-insider.com/cloud-giants-look-cheaper-800-billion-spending-bites/",
+      "source": "Equity Insider",
+      "sourceType": "external",
+      "image": "https://equity-insider.com/wp-content/uploads/creator/2026/12/cloud-giants-look-cheaper-800-billion-spending-bites.jpg",
+      "publishedAt": "2026-12-11T14:51:16.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "equities"
+      ],
+      "priority": 38
     },
     {
       "id": "d3645aa5877ecdbd",
@@ -167,7 +465,7 @@
         "OCI",
         "Security"
       ],
-      "priority": 42
+      "priority": 38
     },
     {
       "id": "46083289174aa3e9",
@@ -183,7 +481,7 @@
       "tags": [
         "OCI"
       ],
-      "priority": 42
+      "priority": 38
     },
     {
       "id": "42bc6fdd39886d2b",
@@ -199,7 +497,7 @@
       "tags": [
         "OCI"
       ],
-      "priority": 42
+      "priority": 38
     },
     {
       "id": "29b8619b47997e46",
@@ -215,482 +513,185 @@
       "tags": [
         "OCI"
       ],
-      "priority": 42
-    },
-    {
-      "id": "5f6ea6a1caf7d3c8",
-      "slug": "how-salesforce-connects-trusted-context-to-trusted-execution-fc5702",
-      "title": "How Salesforce connects trusted context to trusted execution",
-      "dek": "Building AI agents is one thing. Getting them to understand the business, work together, and operate within defined boundaries is another. Fragmented data, inconsistent business definitions, and disconnected processes have challenged enterprise applications for decades. AI can make those problems mo",
-      "url": "https://www.infoworld.com/article/4259325/how-salesforce-connects-trusted-context-to-trusted-execution.html",
-      "source": "Info World",
-      "sourceType": "external",
-      "image": "https://www.infoworld.com/wp-content/uploads/2025/05/3995870-0-94480500-1748353686-shutterstock_editorial_1639536604.jpg?quality=50&strip=all",
-      "publishedAt": "2026-12-10T20:04:16.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "generative ai",
-        "artificial intelligence",
-        "data management",
-        "software development"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "9fcb0aae6a1effdd",
-      "slug": "hospitals-patch-software-too-slowly-to-protect-patients-from-ai-assisted-hacks-d270f5",
-      "title": "Hospitals patch software too slowly to protect patients from AI-assisted hacks",
-      "dek": "Hospitals hold off on software fixes until they're sure a fix won't hurt patients. Hackers can get into hospital computers in the meantime",
-      "url": "https://qz.com/hospitals-patch-java-flaw-ransomware-ai-attacks-111826",
-      "source": "Quartz",
-      "sourceType": "external",
-      "image": "https://qz.com/cdn-cgi/image/width=600,quality=85,format=auto/https://assets.qz.com/media/GettyImages-1210049981.jpg",
-      "publishedAt": "2026-12-10T19:53:38.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "tech & innovation",
-        "a.i."
-      ],
-      "priority": 41
-    },
-    {
-      "id": "bd270830d1f077c6",
-      "slug": "monk-launches-match-memory-cash-application-software-that-learns-how-each-customer-pays-53b0b7",
-      "title": "Monk Launches Match Memory, Cash Application Software That Learns How Each Customer Pays",
-      "dek": "The feature draws on the payments a finance team has already matched to apply new ones, removing the need to write and maintain matching rules",
-      "url": "https://www.globenewswire.com/fr/news-release/2026/12/10/3419593/0/en/monk-launches-match-memory-cash-application-software-that-learns-how-each-customer-pays.html",
-      "source": "Globenewswire_fr",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-10T19:41:00.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "product / services announcement",
-        "tax issues/accounting"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "122509fc50f4c298",
-      "slug": "oracle-shares-could-mount-a-comeback-as-wall-street-gets-more-comfortable-with-ai-financ-69b862",
-      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
-      "dek": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
-      "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-      "source": "Cnbc",
-      "sourceType": "external",
-      "image": "https://image.cnbcfm.com/api/v1/image/108468746-1793103925263-gettyimages-2234723366-_73a3284_aqe9v0ml.jpeg?v=1793103972&w=1200&h=675",
-      "publishedAt": "2026-12-10T18:15:30.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "stocks",
-        "stock markets",
-        "premium",
-        "cnbc pro",
-        "source:tagname:cnbc us source",
-        "oracle corp"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "61f1fed7548c0d0e",
-      "slug": "azul-statement-on-post-quantum-cryptography-quantum-resistant-java-must-reach-the-versio-7319e1",
-      "title": "Azul Statement on Post-Quantum Cryptography: Quantum-Resistant Java Must Reach the Versions Enterprises Actually Run",
-      "dek": "Azul, the trusted leader in enterprise Java for today’s AI-first world, today issued the following statement in response to the National Security Agency’s (NSA) Dec. 2, 2026, call for immediate transition to post-quantum cryptography (PQC). Azul advises that all Java users should act now by moving t",
-      "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-azul-statement-on-post-quantum-cryptography-quantum-resistant-java-must-reach-the-versions-enterprises-actually-run",
-      "source": "Financialcontent",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-10T18:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Java",
-        "JDK",
-        "Security",
-        "AI"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "d1cb4fcdc6fa0426",
-      "slug": "what-to-watch-in-oracle-earnings-amid-ai-financing-worries-cdf291",
-      "title": "What to Watch in Oracle Earnings Amid AI Financing Worries",
-      "dek": "The pace of Oracle’s data center buildout and its reliance on Nvidia financing are among the key concerns.",
-      "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
-      "source": "Morningstar",
-      "sourceType": "external",
-      "image": "https://media.morningstar.com/resizer/v2/TANMUOLDI5GX5BBAR5DDXVYIK4.jpg?auth=41dea4af724405bc144a9a9902cdefc3c30b915fad1b3cd7ba5877da5727878d&smart=true&height=500",
-      "publishedAt": "2026-12-10T17:51:12.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "Earnings",
-        "AI"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "60172df3ed06ebad",
-      "slug": "oracle-wants-the-database-not-the-model-to-be-the-trust-layer-for-agentic-ai-ea2b2f",
-      "title": "Oracle wants the database, not the model, to be the trust layer for agentic AI",
-      "dek": "As enterprises push artificial intelligence into production, AI agents are reaching straight into business data through natural-language queries and tool connections. That shift is turning the database into the front line for trust and governance, a case Oracle Corp. has been making to customers. It",
-      "url": "https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/",
-      "source": "Siliconangle",
-      "sourceType": "external",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Tirthankar-Lahiri-Sara-Narayan-CLEAN-Thumb.jpg",
-      "publishedAt": "2026-12-10T17:41:47.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "sovereign cloud",
-        "nyse:orcl",
-        "tirthankar lahiri",
-        "ai security",
-        "enterprise automation",
-        "data governance"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "158fd64c0299a3da",
-      "slug": "software-finder-names-2026-core-experience-award-winners-4-274-products-recognized-from--efb6b7",
-      "title": "Software Finder names 2026 Core Experience Award winners: 4,274 products recognized from 350,000 verified reviews",
-      "dek": "3,526 products earned all four badges for support, ease of use, value and features, with no nominations, paid entries or sponsorships.",
-      "url": "https://www.einpresswire.com/article/961641816/software-finder-names-2026-core-experience-award-winners-4-274-products-recognized-from-350-000-verified-reviews",
-      "source": "Ein Presswire",
-      "sourceType": "external",
-      "image": "https://img.einnews.com/ampsize/1271764/four-2027-core-experience-badge.png",
-      "publishedAt": "2026-12-10T17:32:11.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "united states",
-        "washington",
-        "technology",
-        "worldnews"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "dc388549a614647c",
-      "slug": "it-security-news-roundup-2026-12-10-nemesiis-iis-rce-claude-cowork-escape-australia-post-1c1a27",
-      "title": "IT Security News Roundup: 2026-12-10 – NemesIIS IIS RCE, Claude Cowork escape, Australia Post breach",
-      "dek": "This period was dominated by flaws and attacks that abuse software people already trust. A full public exploit for Microsoft IIS led SANS to raise its… The post IT Security News Roundup: 2026-12-10 – NemesIIS IIS RCE, Claude Cowork escape, Australia Post breach appeared first on IT Security News.",
-      "url": "https://www.itsecuritynews.info/it-security-news-roundup-2026-12-10-nemesiis-iis-rce-claude-cowork-escape-australia-post-breach/",
-      "source": "It Security News",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-10T17:07:06.000Z",
-      "topic": "Security",
-      "tags": [
-        "turntag",
-        "2026-12-10",
-        "ai synthesis",
-        "australia post",
-        "wordpress",
-        "microsoft iis"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "2eaf7b469121a097",
-      "slug": "nightdragon-welcomes-conrad-shang-as-senior-partner-capping-a-year-of-momentum-5a3b45",
-      "title": "NightDragon Welcomes Conrad Shang as Senior Partner, Capping a Year of Momentum",
-      "dek": "SAN FRANCISCO and AUSTIN, Dec. 10, 2026 (GLOBE NEWSWIRE) — NightDragon, a global venture capital and advisory firm investing in cybersecurity, defense, AI, and quantum, today announced that Conrad Shang...",
-      "url": "https://nynewscast.com/nightdragon-welcomes-conrad-shang-as-senior-partner-capping-a-year-of-momentum-325121/",
-      "source": "Nynewscast",
-      "sourceType": "external",
-      "image": "https://nynewscast.com/wp-content/uploads/2026/11/globenewswire-logo.jpg",
-      "publishedAt": "2026-12-10T16:16:35.000Z",
-      "topic": "Security",
-      "tags": [
-        "brand post"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "2712280c61dc3e48",
-      "slug": "neo3-adds-odoo-to-its-erp-practice-delivered-through-its-cadence-ai-implementation-platf-3d01cc",
-      "title": "NEO3 Adds Odoo to Its ERP Practice, Delivered Through Its Cadence AI Implementation Platform",
-      "dek": "Growing businesses choosing Odoo get an AI-guided implementation built on lessons from more than 400 ERP projects, at a speed and price suited to smaller organizations. NEW MIDDLETOWN, Ohio, Dec. 10, 2026 /PRNewswire/ -- NEO3, LLC, an Oracle NetSuite and Sage Intacct implementation firm...",
-      "url": "https://www.prnewswire.com/news-releases/neo3-adds-odoo-to-its-erp-practice-delivered-through-its-cadence-ai-implementation-platform-302961679.html",
-      "source": "Pr Newswire",
-      "sourceType": "external",
-      "image": "https://mmx.prnewswire.com/media/MS1971822/neo3-AI-Powered-ERP-vector-positive.jpg?id=OA3118468&p=original",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "llc",
-        "neo3"
-      ],
       "priority": 38
     },
     {
-      "id": "8a5c6a4f7691f9d9",
-      "slug": "azul-runtime-inventory-exposes-unpatched-jdk-security-gaps-across-the-enterprise-116198",
-      "title": "Azul Runtime Inventory Exposes Unpatched JDK Security Gaps Across the Enterprise",
-      "dek": "Azul, the trusted leader in enterprise Java for today’s AI-first world, today announced the release of Azul Runtime Inventory (RTI) Self-Managed, which gives enterprises a clear view of where their Java Virtual Machine (JVM) estate is exposed to security risk. You can’t patch what you can’t see, and",
-      "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-azul-runtime-inventory-exposes-unpatched-jdk-security-gaps-across-the-enterprise",
-      "source": "Financialcontent",
+      "id": "0b3cff1884316b93",
+      "slug": "oracle-stock-is-down-61-before-earnings-buy-the-dip-617e0d",
+      "title": "Oracle Stock Is Down 61% Before Earnings. Buy the Dip?",
+      "dek": "Oracle Stock Is Down 61% Before Earnings. Buy the Dip? Over the past 12 months, Oracle (NYSE:ORCL | ORCL Price Prediction) spent $75.66 billion on capital projects. That is more than the $71.78 billion in revenue it collected over the same period. Shares closed Thursday at $96.76, and the average…",
+      "url": "https://biztoc.com/x/3e0efd4897488e2e",
+      "source": "Biztoc",
       "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Java",
-        "JDK",
-        "Security",
-        "AI"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "9e2077e60850a974",
-      "slug": "syntax-achieves-sap-business-data-cloud-partner-certification-24713c",
-      "title": "Syntax Achieves SAP® Business Data Cloud Partner Certification",
-      "dek": "/CNW/ -- Syntax, a leading global technology solutions provider driving enterprise transformation in the cloud, today announced that it has achieved an SAP®...",
-      "url": "https://www.newswire.ca/news-releases/syntax-achieves-sap-r-business-data-cloud-partner-certification-879471158.html",
-      "source": "Newswire",
-      "sourceType": "external",
-      "image": "https://mmx.prnewswire.com/media/MS1666935/Syntax-logo-fullcolor-horiz-44-jpg-Logo-Logo.jpg?id=OA3110895",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "data analytics",
-        "cloud computing internet of things",
-        "artificial intelligence",
-        "licensing",
-        "computer & electronics"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "df26435e085417a5",
-      "slug": "zoom-technologies-turns-30-with-30-off-its-us-council-cybereye-soc-analyst-cybersecurity-c0c595",
-      "title": "Zoom Technologies Turns 30 with 30% Off Its US-Council CYBEREYE SOC Analyst + Cybersecurity Professional Package",
-      "dek": "Hyderabad, India, 10 December 2026 - Zoom Technologies (India) Pvt. Ltd., the flagship of the Zoom Group of companies and the official training partner of US-Council, is celebrating 30 years in network and cybersecurity. To mark the anniversary, Zoom is",
-      "url": "https://www.openpr.com/news/4713023/zoom-technologies-turns-30-with-30-off-its-us-council-cybereye",
-      "source": "Openpr.com",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-10T13:49:25.000Z",
-      "topic": "Security",
-      "tags": [
-        "science & education"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "204cda3a2c1395f7",
-      "slug": "epic-vs-oracle-health-vs-meditech-ehr-market-share-and-customer-challenges-2027-42634c",
-      "title": "Epic vs Oracle Health vs MEDITECH: EHR Market Share and Customer Challenges 2027",
-      "dek": "Compare Epic, Oracle Health and MEDITECH hospital EHR market shares, major customer projects, billion-dollar investments and clinician complaints in 2027",
-      "url": "https://infotechlead.com/software/epic-oracle-health-meditech-ehr-market-share-customer-challenges-2027-100170",
-      "source": "Infotech Lead",
-      "sourceType": "external",
-      "image": "https://infotechlead.com/wp-content/uploads/2017/12/IOT-in-healthcare.jpg",
-      "publishedAt": "2026-12-10T13:34:57.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "software"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "9a4abe68dce6884d",
-      "slug": "oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-csp-ai-enabled-marketing-an-e3da1c",
-      "title": "Oracle Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP AI-Enabled Marketing and Sales Solutions",
-      "dek": "Oracle Communications helps service providers redefine how marketing and sales experiences are delivered AUSTIN, Texas, Dec. 10, 2026 /PRNewswire/ -- Oracle has been named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP AI-Enabled Marketing and Sales Solutions. The Magic Quadrant...",
-      "url": "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-csp-ai-enabled-marketing-and-sales-solutions-302962748.html",
-      "source": "Pr Newswire",
-      "sourceType": "external",
-      "image": "https://mmx.prnewswire.com/media/MS605173/Oracle-Logo-Logo.jpg?id=OA3124388&p=original",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "svy",
-        "awd"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "05e1df4cc6c61bf0",
-      "slug": "10-blue-chip-stocks-smart-money-is-buying-while-retail-investors-fall-for-this-market-tr-488e22",
-      "title": "10 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick",
-      "dek": "Retail investors are increasingly pulling back from the US stock market as economic uncertainty, elevated valuations, and heightened market volatility weigh on investor sentiment. After years of strong gains driven largely by artificial intelligence enthusiasm and mega-cap technology stocks, investo",
-      "url": "https://www.insidermonkey.com/news/10-blue-chip-stocks-smart-money-is-buying-while-retail-investors-fall-for-this-market-trick-1875765/",
-      "source": "Insider Trading",
-      "sourceType": "external",
-      "image": "https://d2w7kw43nye0pi.cloudfront.net/ARWsIfAzcPjLWiSSW2Tp_RbthzYS8t3LCZ4UZ-Lhsi0/resize:fit:2000:1333:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2026/12/08093353/tima-miroshnichenko.jpg",
-      "publishedAt": "2026-12-10T12:55:47.000Z",
+      "image": "https://cdn.biztoc.com/3e0efd4897488e2e_s.webp",
+      "publishedAt": "2026-12-11T14:39:47.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "nasdaq:nvda",
-        "nasdaq:skhy",
+        "breaking news",
+        "curation",
+        "aggregator",
         "news",
-        "daily newsletter",
-        "nyse:crm",
-        "nyse:ms"
+        "media"
       ],
       "priority": 37
     },
     {
-      "id": "636af0502f4962d8",
-      "slug": "data-center-market-expansion-powering-the-future-of-cloud-computing-ai-infrastructure-an-5252f4",
-      "title": "Data Center Market Expansion: Powering the Future of Cloud Computing, AI Infrastructure, and Digital Connectivity",
-      "dek": "The global Data Center Market is experiencing significant expansion as organizations increasingly depend on advanced digital infrastructure to store, process, manage, and distribute growing volumes of data. Data centers serve as the backbone of modern digital ecosystems, supporting cloud computing,",
-      "url": "https://www.openpr.com/news/4713049/data-center-market-expansion-powering-the-future-of-cloud",
-      "source": "Openpr.com",
+      "id": "0680808833f582ee",
+      "slug": "oracle-q2-earnings-on-deck-cloud-revenue-cash-burn-in-focus-45028d",
+      "title": "Oracle Q2 earnings on deck: Cloud revenue, cash burn in focus",
+      "dek": "Oracle reports quarterly results Monday as investors watch cloud revenue growth and cash burn; Wall Street expects EPS of $1.89 on revenue of $21.32.",
+      "url": "https://seekingalpha.com/news/4681656-oracle-q2-earnings-on-deck-cloud-revenue-cash-burn-in-focus",
+      "source": "Seeking Alpha",
       "sourceType": "external",
-      "image": "https://cdn.open-pr.com/L/c/Lc10865398_k.jpg",
-      "publishedAt": "2026-12-10T12:48:34.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "marketing research",
-        "advertising",
-        "media consulting"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "39e2d953522bc610",
-      "slug": "stock-market-today-dow-falls-1-500-points-s-p-500-and-nasdaq-tank-as-fed-ai-angst-return-ca773a",
-      "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
-      "dek": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns Yahoo Finance . 15 Saat Önce Stock market today: Dow falls 1,500 po",
-      "url": "https://www.bundle.app/en/finance/stock-market-today-dow-falls-1500-points-sp-500-and-nasdaq-tank-as-fed-ai-angst-returns-B2220090-9A7F-5A4D-8C31-D0E5B86478C0",
-      "source": "Bundle",
-      "sourceType": "external",
-      "image": "https://static.bundle.app/news/1059245a-8a55-53c1-b51d-8067b4e14feb.jpg",
-      "publishedAt": "2026-12-10T12:45:34.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "753abb6dabccca28",
-      "slug": "here-are-my-top-10-stocks-for-2027-05dadc",
-      "title": "Here Are My Top 10 Stocks for 2027",
-      "dek": "From an AI powerhouse to a contrarian bet on Oracle, these are the businesses I’m most excited to own heading into the new year.",
-      "url": "https://www.fool.com/investing/2026/12/10/here-are-my-top-10-stocks-for-2027/",
-      "source": "Fool",
-      "sourceType": "external",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/b27f5e07328be3e075a4374848fdaed652e0f31c-4000x2429.jpg",
-      "publishedAt": "2026-12-10T12:06:01.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "orcl",
-        "investing",
-        "googl",
-        "gm",
-        "financials",
-        "vici"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "43efdf69d4be4041",
-      "slug": "as-ai-reshapes-cryptographic-risk-eigenq-highlights-a-practical-path-to-quantum-readines-64128d",
-      "title": "As AI Reshapes Cryptographic Risk, EigenQ Highlights a Practical Path to Quantum Readiness Through TD SYNNEX",
-      "dek": "With leading technology companies and U.S. government agencies calling for accelerated post-quantum migration, EigenQ's existing collaboration with TD SYNNEX aims to help commercial and public sector customers move from PQC awareness toward practical adoption. AUSTIN, Texas, Dec. 10, 2026...",
-      "url": "https://www.prnewswire.com/news-releases/as-ai-reshapes-cryptographic-risk-eigenq-highlights-a-practical-path-to-quantum-readiness-through-td-synnex-302962708.html",
-      "source": "Pr Newswire",
-      "sourceType": "external",
-      "image": "https://mmx.prnewswire.com/media/MS1690897/EigenQ-Logo.jpg?id=OA3123805&p=original",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "lic"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "73382fe54b2245e0",
-      "slug": "virtuozzo-launches-native-veeam-software-integration-for-virtuozzo-infrastructure-system-c119a6",
-      "title": "Virtuozzo Launches Native Veeam Software Integration for Virtuozzo Infrastructure System",
-      "dek": "Virtuozzo announced the general availability of native integration between Virtuozzo Infrastructure System (V/IS) and Veeam Data Platform from Veeam Software. Through the Virtuozzo Veeam integration, Veeam protects Virtuozzo virtual machines without guest agents through the existing Veeam console, p",
-      "url": "https://itdigest.com/cloud-computing-mobility/virtuozzo-launches-native-veeam-software-integration-for-virtuozzo-infrastructure-system/",
-      "source": "Itdigest",
-      "sourceType": "external",
-      "image": "https://itdigest.com/wp-content/uploads/2026/12/Virtuozzo-Launches-Native-Veeam-Integration-for-Virtuozzo-Infrastructure-System.webp",
-      "publishedAt": "2026-12-10T11:58:37.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "news",
-        "itdigest",
-        "information technology",
-        "data platform.\"",
-        "cloud computing & mobility",
-        "virtuozzo"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "a410a56948a8a17d",
-      "slug": "ai-industry-leaders-top-10-companies-and-their-2025-revenue-figures-f0df3d",
-      "title": "AI Industry Leaders: Top 10 Companies and Their 2025 Revenue Figures",
-      "dek": "Explore the top 10 AI companies by revenue in 2025, including OpenAI, Anthropic, Alphabet, Microsoft, Amazon, Meta, IBM, SAP and Oracle.",
-      "url": "https://www.analyticsinsight.net/business/ai-industry-leaders-top-10-companies-and-their-2025-revenue-figures",
-      "source": "Analytics And Insight",
-      "sourceType": "external",
-      "image": "https://media.assettype.com/analyticsinsight/2026-12-10/tmdfz5mh/AI-Industry-Leaders-Top-10-Companies-and-Their-2025-Revenue-Figures.jpg",
-      "publishedAt": "2026-12-10T11:57:57.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "top ai companies by revenue",
-        "anthropic",
-        "largest ai companies",
-        "leading ai companies",
-        "openai",
-        "ai company revenue"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "78f324fefd03c0f3",
-      "slug": "pcr-plastic-blockchain-traceability-software-market-to-reach-usd-623-5-million-by-2036-a-9dbe64",
-      "title": "PCR Plastic Blockchain Traceability Software Market to Reach USD 623.5 Million by 2036 at 19.5% CAGR | Forecast Summary (2026 to 2036)",
-      "dek": "The global PCR Plastic Blockchain Traceability Software Market is projected to increase from USD 105.0 million in 2026 to USD 623.5 million by 2036, registering a compound annual growth rate (CAGR) of 19.5% during the forecast period, according to the",
-      "url": "https://www.openpr.com/news/4712971/pcr-plastic-blockchain-traceability-software-market-to-reach",
-      "source": "Openpr.com",
-      "sourceType": "external",
-      "image": "https://cdn.open-pr.com/L/c/Lc10767251_k.jpg",
-      "publishedAt": "2026-12-10T11:30:56.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "business",
-        "banking & insurance",
-        "finances",
-        "economy"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "f6e5671677c9a1c1",
-      "slug": "qlik-appoints-roberto-sigona-as-cro-in-global-growth-drive-2f4255",
-      "title": "Qlik appoints Roberto Sigona as CRO in global growth drive",
-      "dek": "The former chief operating officer will bring together sales, services, and partners to help customers ground AI answers in reliable business data",
-      "url": "https://www.itpro.com/it-leadership/qlik-appoints-roberto-sigona-as-cro-in-global-growth-drive",
-      "source": "Itpro",
-      "sourceType": "external",
-      "image": "https://cdn.mos.cms.futurecdn.net/McYaNkBw5tjJjoSpU7GTBC-1920-80.jpg",
-      "publishedAt": "2026-12-10T11:30:43.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "it leadership"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "6aa77144d7b5e9fa",
-      "slug": "snowflake-earnings-review-shares-fell-despite-strong-revenue-growth-expanding-margins-7ae5cc",
-      "title": "Snowflake Earnings Review: Shares Fell Despite Strong Revenue Growth, Expanding Margins",
-      "dek": "Snowflake reported its fourth straight quarter of accelerating revenue growth.",
-      "url": "https://www.morningstar.com/stocks/snowflake-earnings-review-shares-fell-despite-strong-revenue-growth-expanding-margins",
-      "source": "Morningstar",
-      "sourceType": "external",
-      "image": "https://media.morningstar.com/resizer/v2/OAV7PQGUXZDUPLKPPUIR5ABUZI.jpg?auth=68659268935184f42df3045e9113bd9c43ff37876cbc16f5e0c153b1800a9426&smart=true&height=500",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1261350454/image_1261350454.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-11T14:30:26.000Z",
       "topic": "Business & Earnings",
       "tags": [
         "Earnings"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "d5a89660d6a7c954",
+      "slug": "aws-data-engineer-associate-dea-c01-notes-8-security-for-data-engineers-iam-kms-macie-se-decf19",
+      "title": "AWS Data Engineer Associate (DEA-C01) Notes #8: Security for Data Engineers (IAM, KMS, Macie, Secrets Manager, WAF)",
+      "dek": "Security questions on DEA-C01 are rarely about IAM theory alone. They're usually about protecting data inside a pipeline. Here's how I've organised it. Protecting the data itself Masking vs. anonymization Masking hides part of a value (XXXX-XXXX-XXXX-1234). Redshift and Glue DataBrew both support it",
+      "url": "https://dev.to/techmahato/aws-data-engineer-associate-dea-c01-notes-8-security-for-data-engineers-iam-kms-macie-49lj",
+      "source": "Dev Community",
+      "sourceType": "external",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflvov0pl41rwqvnl3hbz.png",
+      "publishedAt": "2026-12-11T14:30:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "dataengineering",
+        "aws",
+        "security",
+        "certification"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "9af803576a9dc32d",
+      "slug": "how-to-choose-a-healthcare-workflow-automation-consulting-partner-ee3a5d",
+      "title": "How To Choose A Healthcare Workflow Automation Consulting Partner",
+      "dek": "(MENAFN - Robotics & Automation News) Many denied claims and delayed approvals stem from preventable workflow breakdowns. Four in ten survey respondents say at least one in ten of their claims is ...",
+      "url": "https://menafn.com/1112102524/How-To-Choose-A-Healthcare-Workflow-Automation-Consulting-Partner",
+      "source": "Menafn",
+      "sourceType": "external",
+      "image": "https://menafn.com/rss/2026-12/11/R&AN_10f46image_story.jpeg",
+      "publishedAt": "2026-12-11T14:06:38.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "Partner"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "1de54c9ddbfb64e2",
+      "slug": "is-the-ai-bubble-about-to-burst-3-hyperscaler-trends-investors-should-watch-in-2027-58477c",
+      "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+      "dek": "America's five leading cloud spenders are nearing $800 billion in annual capital expenditures, yet their valuation multiples look surprisingly grounded. Find out which three pressure points will test the AI trade in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/11/is-the-ai-bubble-about-to-burst-3-hyperscaler-trends-investors-should-watch-in-2027/",
+      "source": "Fool",
+      "sourceType": "external",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/843834da9f01d402c0615e1f51bf6ab6e7c655c5-2190x1369.jpg",
+      "publishedAt": "2026-12-11T13:57:02.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "msft",
+        "googl",
+        "technology and telecom",
+        "goog",
+        "orcl",
+        "investing"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "a0ba6e1b7fc09bcc",
+      "slug": "trump-donor-larry-ellison-dodges-question-on-using-veterans-medical-data-to-train-commer-eefff3",
+      "title": "Trump Donor Larry Ellison Dodges Question on Using Veterans' Medical Data to Train Commercial AI",
+      "dek": "Oracle chairman Larry Ellison did not rule out seeking permission to use veterans' medical records for commercial AI, as lawmakers scrutinised the company's VA healthcare contract.",
+      "url": "https://www.ibtimes.co.uk/oracle-ellison-veterans-medical-records-commercial-ai-1838148",
+      "source": "International Business Times",
+      "sourceType": "external",
+      "image": "https://d.ibtimes.co.uk/en/full/1849908/larry-ellison.png?w=1600&h=900&q=88&f=dddffb2b84f9346930c62b854c438a01",
+      "publishedAt": "2026-12-11T13:09:38.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "world"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "234626082a0b386d",
+      "slug": "oracle-stock-forms-death-cross-h-s-as-earnings-loom-will-it-crash-further-560ccd",
+      "title": "Oracle stock forms death cross, H&S as earnings loom: will it crash further?",
+      "dek": "Oracle stock has been under pressure this year, and the sell-off may continue as OpenAI, its top client, faces major headwinds. ORCL has dropped to $96.76, down sharply from its all-time high of $345. This decline could push it to the key support level at $60.85, its lowest point since October 2022.",
+      "url": "https://invezz.com/news/2026/12/11/oracle-stock-forms-death-cross-hs-as-earnings-loom-will-it-crash-further/",
+      "source": "Invezz",
+      "sourceType": "external",
+      "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/1794360133439.jpg",
+      "publishedAt": "2026-12-11T13:04:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "tech",
+        "trading ideas",
+        "stock market"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "ed97e851cd7c0e5f",
+      "slug": "azul-runtime-inventory-exposes-unpatched-jdk-security-gaps-across-the-enterprise-e95bb4",
+      "title": "Azul Runtime Inventory Exposes Unpatched JDK Security Gaps Across the Enterprise",
+      "dek": "Azul today announced the release of Azul Runtime Inventory (RTI) Self-Managed, which gives enterprises a clear view of where their Java Virtual Machine (JVM) estate is exposed to security risk. You can’t patch what you can’t see, and many enterprises can’t see every JVM they run. That blind spot is ",
+      "url": "https://cxotoday.com/media-coverage/azul-runtime-inventory-exposes-unpatched-jdk-security-gaps-across-the-enterprise/",
+      "source": "Cxotoday",
+      "sourceType": "external",
+      "image": "https://cxotoday.com/wp-content/uploads/2024/10/azul-300x125.png",
+      "publishedAt": "2026-12-11T12:47:38.000Z",
+      "topic": "Security",
+      "tags": [
+        "media coverage",
+        "azul"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "edffca2545d0531f",
+      "slug": "oracle-gears-up-for-q2-print-here-are-the-recent-forecast-changes-from-wall-street-s-mos-8f8605",
+      "title": "Oracle Gears Up For Q2 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts",
+      "dek": "Oracle reports Q2 earnings Monday; analysts expect $1.89 EPS and $21.32B revenue. Ratings remain bullish, though several price targets were cut.",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64068128/oracle-gears-up-for-q2-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts-2",
+      "source": "Benzinga",
+      "sourceType": "external",
+      "image": "https://cdn.benzinga.com/files/images/story/2026/12/11/Operations-Research-Analysts.jpg?crop=600:400,smart&optimize=medium",
+      "publishedAt": "2026-12-11T12:21:06.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "news",
+        "wall street's most accurate analysts",
+        "expert ideas",
+        "trading ideas",
+        "markets"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "419c50b4f29f04dd",
+      "slug": "cloud-security-posture-management-market-to-reach-us-25-19-billion-by-2035-cloud-securit-ba98a3",
+      "title": "Cloud Security Posture Management Market to Reach US$25.19 Billion by 2035 | Cloud Security Posture Management Shifts Toward Continuous Risk Intelligence as Enterprises Consolidate Multi-Cloud Security",
+      "dek": "Cloud security is moving beyond periodic compliance assessments toward continuous monitoring, contextual risk prioritization and automated remediation. As enterprises distribute workloads across Infrastructure-as-a-Service (IaaS), Platform-as-a-Service (PaaS) and Software-as-a-Service (SaaS) environ",
+      "url": "https://www.openpr.com/news/4713990/cloud-security-posture-management-market-to-reach-us-25-19",
+      "source": "Openpr.com",
+      "sourceType": "external",
+      "image": "https://cdn.open-pr.com/L/c/Lc11224329_k.jpg",
+      "publishedAt": "2026-12-11T11:15:32.000Z",
+      "topic": "Security",
+      "tags": [
+        "new media & software",
+        "it"
       ],
       "priority": 36
     },
@@ -2010,20 +2011,6 @@
       "tags": [
         "OCI"
       ],
-      "priority": 36
-    },
-    {
-      "id": "62f16a917242586a",
-      "slug": "best-of-2024-introduction-to-visual-builder-studio-visual-builder-cloud-service-stand-al-9d327b",
-      "title": "Best of 2024: Introduction to Visual Builder Studio, Visual Builder Cloud Service, Stand-Alone, and JET",
-      "dek": "The next generation of front-end user interfaces for Oracle Fusion Applications is being built using Visual Builder Studio and Oracle JavaScript Extension Toolkit. However, many of the terms associated with these tools can be confusing. In this episode, Lois Houston and Nikita Abraham are joined by ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-introduction-to-visual-builder-studio-visual-builder-cloud-service-stand-alone-and-jet",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-11-26T12:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [],
       "priority": 36
     }
   ]
