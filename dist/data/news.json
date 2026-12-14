@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:46:23.602Z",
+  "generatedAt": "2026-12-14T09:01:22.294Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -55,166 +55,260 @@
       "priority": 46
     },
     {
-      "id": "5ff4534d48e2d731",
-      "slug": "iiot-in-mechanical-engineering-digitalization-without-expensive-in-house-development-b4c175",
-      "title": "IIoT in Mechanical Engineering: Digitalization Without Expensive In-House Development",
-      "dek": "The digital networking of machines offers significant economic potential for medium-sized mechanical engineering companies. Operating conditions can be monitored remotely, maintenance visits can be planned more effectively, and impending failures can, in some cases, be detected early on. However, wh",
-      "url": "https://www.openpr.com/news/4714559/iiot-in-mechanical-engineering-digitalization-without",
-      "source": "Openpr.com",
+      "id": "a61999661177e451",
+      "slug": "oracle-kestra-medical-technologies-on-deck-monday-as-cloud-growth-face-test-9df3e6",
+      "title": "Oracle, Kestra Medical Technologies On Deck Monday As Cloud, Growth Face Test",
+      "dek": "Oracle headlines Monday’s reports, with investors focused on whether cloud infrastructure and AI demand can sustain its growth narrative after a sharp stock selloff. Kestra Medical Technologies, Dave & Buster’s",
+      "url": "https://www.benzinga.com/news/26/12/64105421/oracle-kestra-medical-technologies-on-deck-monday-as-cloud-growth-face-test",
+      "source": "Benzinga",
       "sourceType": "external",
-      "image": "https://cdn.open-pr.com/c/1/c12197289_k.jpg",
-      "publishedAt": "2026-12-12T18:36:04.000Z",
-      "topic": "Oracle Ecosystem",
+      "image": "https://cdn.benzinga.com/files/images/story/2026/12/13/earnings-scheduled-1.jpg?crop=600:400,smart&optimize=medium",
+      "publishedAt": "2026-12-13T20:30:47.000Z",
+      "topic": "Oracle Cloud",
       "tags": [
-        "industry",
-        "real estate & construction"
+        "bzi-ue",
+        "earnings",
+        "earnings scheduled"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "e860a3164504bf00",
+      "slug": "nz-2026-year-in-review-rebuilding-infrastructure-and-trust-413465",
+      "title": "NZ 2026 Year in Review: Rebuilding infrastructure and trust",
+      "dek": "New Zealand’s digital health sector began 2026 facing a crisis of confidence, with a major cybersecurity breach and a series of hospital IT outages highlighting the scale of the challenge facing the country as it embarked on an ambitious 10-year digital transformation programme. While significant in",
+      "url": "https://www.pulseit.news/new-zealand-digital-health/nz-2026-year-in-review-rebuilding-infrastructure-and-trust/",
+      "source": "Pulse+it",
+      "sourceType": "external",
+      "image": "https://www.pulseit.news/wp-content/uploads/2026/12/4101012-scaled.jpg",
+      "publishedAt": "2026-12-13T20:15:21.000Z",
+      "topic": "Security",
+      "tags": [
+        "new zealand digital health"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "81f5ecbae4021588",
+      "slug": "us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufac-7a7d23",
+      "title": "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus",
+      "dek": "Oracle and Micron Technology are key players in the AI ecosystem, making their financial results important indicators of corporate spending on AI infrastructure, demand for computing capacity and the profitability of the technology sector",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html",
+      "source": "Mint",
+      "sourceType": "external",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/wallstreet6_1797179587997_kFKO_1797179617439_oYKi_850b0556-7eeb-41c4-949b-d0d0540dcd90_mt0v.jpg",
+      "publishedAt": "2026-12-13T18:30:35.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "federal reserve",
+        "s&p 500",
+        "nasdaq",
+        "wall street",
+        "donald trump",
+        "crude oil"
       ],
       "priority": 41
     },
     {
-      "id": "55a6f5629991bbb8",
-      "slug": "what-a-96-year-old-jewel-thief-can-teach-us-about-investing-in-ai-319f2a",
-      "title": "What a 96-Year-Old Jewel Thief Can Teach Us About Investing in AI",
-      "dek": "InvestorPlace - Stock Market News, Stock Advice & Trading Tips At 96, “Diamond Doris” Payne is one of America's most notorious jewel thieves. She knew the environment. She understood how the stores operated. And she trusted a strategy that worked before. That familiarity became a liability. This is ",
-      "url": "https://investorplace.com/smartmoney/2026/12/what-a-96-year-old-jewel-thief-can-teach-us-about-investing-in-ai/",
-      "source": "Investorplace",
-      "sourceType": "external",
-      "image": "https://investorplace.com/wp-content/uploads/2020/02/jewelry.jpg",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "market insight"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "5d342bafd083bd6c",
-      "slug": "best-blockchain-stocks-to-watch-today-december-12th-cc6fa2",
-      "title": "Best Blockchain Stocks To Watch Today – December 12th",
-      "dek": "Core Scientific, Figure Technology Solutions, Bitdeer Technologies Group, Globant, and CoinShares are the five Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. Blockchain stocks are shares of publicly traded companies whose businesses are involved in blockchain techno",
-      "url": "https://www.tickerreport.com/banking-finance/13692982/best-blockchain-stocks-to-watch-today-december-12th.html",
-      "source": "Ticker Report",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
-      "publishedAt": "2026-12-12T17:12:42.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "banking",
-        "partner feed articles"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "aebd56a7dbe9f037",
-      "slug": "system-design-plainly-season-4-part-3-mvcc-why-readers-never-wait-8da147",
-      "title": "System Design, Plainly — Season 4, Part 3: MVCC: Why Readers Never Wait",
-      "dek": "Season 4 is storage engines, plainly: Part 1 was LSM trees (append now, merge later), Part 2 the write-ahead log (confess before you act). Part 3 is the idea that lets a database serve a 60-second analytics report and a thousand writes a second on the same table without either one waiting: multi-ver",
-      "url": "https://dev.to/danielsamfdo/system-design-plainly-season-4-part-3-mvcc-why-readers-never-wait-5d3e",
+      "id": "05b43402e7ec6fda",
+      "slug": "what-s-new-for-immutable-and-blockchain-tables-in-oracle-ai-database-26ai-23-26-2-3e5d5e",
+      "title": "What's New for Immutable and Blockchain Tables in Oracle AI Database 26ai (23.26.2)",
+      "dek": "Oracle AI Database 26ai (23.26.2) introduces new enhancements for immutable and blockchain tables: In-place conversion of an existing table to an immutable table Parallel CTAS for creating blockchain tables Parallel verification of blockchain tables I tested each one on Oracle AI Database 26ai (23.2",
+      "url": "https://dev.to/vahidusefzadeh/whats-new-for-immutable-and-blockchain-tables-in-oracle-ai-database-26ai-23262-22i9",
       "source": "Dev Community",
       "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2jhelgs0l7ec8qdwwiuw.png",
-      "publishedAt": "2026-12-12T16:54:36.000Z",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw0rtp22w9quox0a5c3t2.png",
+      "publishedAt": "2026-12-13T17:57:04.000Z",
       "topic": "AI & Database",
       "tags": [
-        "architecture",
-        "softwareengineering",
-        "systemdesign",
-        "programming"
+        "ai",
+        "26ai",
+        "database",
+        "oracle"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "dee2de552cec7d9a",
+      "slug": "top-blockchain-stocks-to-watch-today-december-13th-3bc573",
+      "title": "Top Blockchain Stocks To Watch Today - December 13th",
+      "dek": "Core Scientific, Figure Technology Solutions, Bitdeer Technologies Group, Globant, and CoinShares are the five Blockchain stocks to watch today, according to MarketBeat's stock screener tool. Blockchain stocks are shares of publicly traded companies whose businesses are meaningfully connected to bl",
+      "url": "https://www.marketbeat.com/instant-alerts/list-top-blockchain-stocks-to-watch-today-december-13th-2026-12-13/",
+      "source": "Market Beat",
+      "sourceType": "external",
+      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
+      "publishedAt": "2026-12-13T17:12:19.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "earnings report",
+        "nasdaq:corz",
+        "core scientific",
+        "instant alerts"
       ],
       "priority": 40
     },
     {
-      "id": "1408657a5231cbdf",
-      "slug": "the-complete-guide-to-end-to-end-fundraising-for-logistics-founders-b6b071",
-      "title": "The Complete Guide to End-to-End Fundraising for Logistics Founders",
-      "dek": "Building a startup in logistics is fundamentally different from building conventional software. You are not just pushing bits across a cloud server; you are orchestrating the movement of physical goods across highways, oceans, warehouses, and customs borders. Whether you are building an AI-native fr",
-      "url": "https://dev.to/prishita_nimje_5943385a98/the-complete-guide-to-end-to-end-fundraising-for-logistics-founders-3a6m",
-      "source": "Dev Community",
+      "id": "6342ce1cc624f7d5",
+      "slug": "researcher-ai-advances-could-push-crypto-migration-to-mid-2027-bf00d8",
+      "title": "Researcher: AI advances could push crypto migration to mid-2027",
+      "dek": "BitcoinWorld Researcher: AI advances could push crypto migration to mid-2027 Chinese cryptography researcher Wang Geng said on December 13, 2026, that recent advances in artificial intelligence could force a major transition to new cryptographic algorithms in the first… This post Researcher: AI adva",
+      "url": "https://bitcoinworld.co.in/ai-advances-cryptography-migration-2027/",
+      "source": "Home - Bitcoinworld.co.in",
       "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftf38rlfi81cvkwqpcw52.png",
-      "publishedAt": "2026-12-12T16:21:52.000Z",
+      "image": "https://bitcoinworld.co.in/wp-content/uploads/ai-advances-cryptography-migration-2027.webp",
+      "publishedAt": "2026-12-13T16:35:04.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "software",
-        "startup",
-        "saas"
+        "post-quantum",
+        "nist",
+        "bitcoin",
+        "ai",
+        "security",
+        "cryptography"
       ],
       "priority": 40
     },
     {
-      "id": "66014ae936ad7a63",
-      "slug": "conduct-raises-100-million-to-help-large-enterprises-modernize-decades-old-software-0372b1",
-      "title": "Conduct raises $100 million to help large enterprises modernize decades-old software",
-      "dek": "Conduct raised $100M at a $1.35B valuation, a 4.5x jump from six months ago, to build AI that analyzes legacy enterprise systems before code is written.",
-      "url": "https://completeaitraining.com/news/conduct-raises-100-million-to-help-large-enterprises/",
-      "source": "Complete Ai Training",
+      "id": "a3c85c353703f6c5",
+      "slug": "sailgp-viewership-rises-14-in-2026-15ed85",
+      "title": "SailGP Viewership Rises 14% In 2026",
+      "dek": "SailGP has reported record viewership, attendance and commercial growth following its most successful season to date, featuring 13 events worldwide, including one in Bermuda. A spokesperson said, “SailGP has concluded its most expansive and commercially successful season in its history, capping a 13",
+      "url": "https://bernews.com/2026/12/sailgp-viewership-rises-14-in-2026/",
+      "source": "Bernews",
       "sourceType": "external",
-      "image": "https://cdn.completeaitraining.com/news_images/conduct-raises-100-million-to-help-large-enterprises-modernize-decades-old-softw_2026-12-12.jpg",
-      "publishedAt": "2026-12-12T14:45:37.000Z",
-      "topic": "Applications & NetSuite",
+      "image": "https://cloudfront.bernews.com/wp-content/uploads/2024/02/SailGP-Logo-Generic-Bermuda-February-2024-TWFB.jpg",
+      "publishedAt": "2026-12-13T16:00:27.000Z",
+      "topic": "Oracle Ecosystem",
       "tags": [
-        "ai news",
-        "product development",
-        "executives and strategy",
-        "finance",
-        "it and development",
-        "management"
+        "#bermudasailing",
+        "#sailgp",
+        "sports",
+        "all"
       ],
       "priority": 39
     },
     {
-      "id": "49a0a23e870b6b17",
-      "slug": "srchvrs-says-they-ve-left-oracle-after-a-year-and-a-half-of-ai-work-87af37",
-      "title": "@srchvrs says they’ve left Oracle after a year and a half of AI work",
-      "dek": "Their farewell highlights AI evaluation, text-to-SQL models and PLSQLBench, where generated database code must do more than look convincing.",
-      "url": "https://digg.com/ai/fknwu6i7",
-      "source": "Digg",
+      "id": "b523f4a794b8265c",
+      "slug": "enterprise-ai-strategy-2027-how-cios-are-rethinking-ai-vendor-selection-costs-and-roi-4c8238",
+      "title": "Enterprise AI Strategy 2027: How CIOs Are Rethinking AI Vendor Selection, Costs and ROI",
+      "dek": "Explore enterprise AI strategy for 2027, AI vendor selection, procurement costs, ROI and real-world deployments at six global enterprises",
+      "url": "https://infotechlead.com/artificial-intelligence/enterprise-ai-strategy-2027-vendor-selection-costs-roi-100228",
+      "source": "Infotech Lead",
       "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-12T13:07:16.000Z",
-      "topic": "AI & Database",
+      "image": "https://infotechlead.com/wp-content/uploads/2026/12/Enterprise-AI-Implementation-Business-Benefits-Across-Industries.jpg",
+      "publishedAt": "2026-12-13T15:53:28.000Z",
+      "topic": "Applications & NetSuite",
       "tags": [
-        "AI"
+        "ai",
+        "artificial intelligence"
       ],
-      "priority": 38
+      "priority": 39
     },
     {
-      "id": "102067e4968a1351",
-      "slug": "when-two-phase-commit-breaks-and-how-spanner-and-tidb-keep-it-safe-04c192",
-      "title": "When Two-Phase Commit Breaks and How Spanner and TiDB Keep It Safe",
-      "dek": "This article is an English translation of the original Japanese article. AI was used for translation and editing. This is the Day 9 entry in the hacomono Advent Calendar 2026. I'm @bootjp from hacomono's Infrastructure Division. This year I spoke about how cloud-native databases have overcome their ",
-      "url": "https://dev.to/bootjp/when-two-phase-commit-breaks-and-how-spanner-and-tidb-keep-it-safe-4g0a",
-      "source": "Dev Community",
+      "id": "333245d9dd03570a",
+      "slug": "cloud-orchestration-market-to-reach-us-58-0-billion-by-2033-as-ibm-expands-ai-powered-hy-aaf93f",
+      "title": "Cloud Orchestration Market to Reach US$58.0 Billion by 2033 as IBM Expands AI-Powered Hybrid Cloud Management, BMC Signs Five-Year AWS Collaboration and Pulumi Launches Autonomous Infrastructure Agents",
+      "dek": "December 13, 2026 - IBM's May 2026 expansion of AI-powered hybrid cloud management, BMC's five-year strategic collaboration agreement with Amazon Web Services and LTM's launch of an AI-powered business orchestration platform are accelerating the shift toward intelligent automation across enterprise",
+      "url": "https://www.openpr.com/news/4714631/cloud-orchestration-market-to-reach-us-58-0-billion-by-2033-as",
+      "source": "Openpr.com",
       "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fusqun1kaa3x32s76c5kg.png",
-      "publishedAt": "2026-12-12T11:00:07.000Z",
-      "topic": "AI & Database",
+      "image": "https://cdn.open-pr.com/L/c/Lc13196497_k.jpg",
+      "publishedAt": "2026-12-13T15:52:48.000Z",
+      "topic": "Applications & NetSuite",
       "tags": [
-        "distributedsystems",
-        "database",
-        "newsql",
-        "architecture"
+        "it",
+        "new media & software"
       ],
-      "priority": 36
+      "priority": 39
     },
     {
-      "id": "cfd6d7cf98030cfd",
-      "slug": "u-s-marine-corps-moves-logistics-to-the-cloud-10a204",
-      "title": "U.S. Marine Corps moves logistics to the cloud",
-      "dek": "The U.S. Marine Corps is getting ready to switch off the Global Combat Support System – Marine Corps, the logistics system it finished fielding in 2015, and move its supply and maintenance records to a new cloud-hosted commercial service. To manage the changeover, the service has added $150 million ",
-      "url": "https://defence-blog.com/u-s-marine-corps-moves-logistics-to-the-cloud/",
-      "source": "Defence Blog",
+      "id": "9024c2fb06ddc5a9",
+      "slug": "4-big-things-we-re-watching-in-the-stock-market-this-week-f3f361",
+      "title": "4 big things we're watching in the stock market this week",
+      "dek": "Wall Street's already shaken confidence in the AI trade will face two more tests next week. Earnings from cloud provider Oracle and memory chip maker Micron will provide fresh insights into demand for artificial intelligence and the durability of massive data center investments. Beyond that,…",
+      "url": "https://biztoc.com/x/b02e0fd3e0da568c",
+      "source": "Biztoc",
       "sourceType": "external",
-      "image": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3997.jpg",
-      "publishedAt": "2026-12-12T09:30:37.000Z",
+      "image": "https://cdn.biztoc.com/b02e0fd3e0da568c_s.webp",
+      "publishedAt": "2026-12-13T15:49:50.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "breaking news",
+        "media",
+        "curation",
+        "aggregator",
+        "news"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "0366bc39646d87fb",
+      "slug": "games-games-games-2026-vol-8-0824b2",
+      "title": "Games, Games, Games 2026: Vol. 8",
+      "dek": "ONLY AVAILABLE IN PAID PLANS",
+      "url": "https://www.bundle.app/en/finance/games-games-games-2026-vol-8-750B087E-1195-5FC7-A09D-5173A320FCE8",
+      "source": "Bundle",
+      "sourceType": "external",
+      "image": "https://static.bundle.app/news/e85ffc29-702a-5a4a-ab7e-4da6f8c96252.jpg",
+      "publishedAt": "2026-12-13T15:07:29.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
+      "priority": 39
+    },
+    {
+      "id": "14fcc085bbaf0e82",
+      "slug": "the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has--a07b62",
+      "title": "The AI Sell-Off Puts \"Magnificent Seven\" Spending Under the Microscope. Meta Platforms Has the Most to Prove.",
+      "dek": "Every major hyperscaler is spending heavily on AI infrastructure, but one has no cloud customers to help pay the bill.",
+      "url": "https://www.fool.com/investing/2026/12/13/the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has-the-most-to-prove/",
+      "source": "Fool",
+      "sourceType": "external",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/84667f30a1437b6b0cedf8eaa7a3050bc729f3f1-1290x860.png",
+      "publishedAt": "2026-12-13T12:00:02.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "lcms",
-        "usa",
-        "caci",
-        "news",
-        "cybersecurity",
-        "marines"
+        "investing",
+        "meta",
+        "a9917d52-6b34-4ac2-b6ab-64772e68682c",
+        "technology and telecom"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "4865e717bb702674",
+      "slug": "oracle-s-stock-may-see-a-big-rally-after-it-reports-quarterly-results-512865",
+      "title": "Oracle's Stock May See A Big Rally After It Reports Quarterly Results",
+      "dek": "The bull case for Oracle: bearish options positioning and implied volatility above 130% could fuel a post-earnings rally if results avoid surprises.",
+      "url": "https://seekingalpha.com/article/4977428-oracle-stock-may-see-big-rally-after-it-reports-quarterly-results",
+      "source": "Seeking Alpha",
+      "sourceType": "external",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2269513579/image_2269513579.jpg?io=getty-c-w1280",
+      "publishedAt": "2026-12-13T12:00:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "mott capital management",
+        "orcl"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "22a383b9278afaab",
+      "slug": "the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-to-congress-29fc75",
+      "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads to Congress",
+      "dek": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge. While Friday's positive performance for stocks cauterized the damage, markets will be",
+      "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
+      "source": "Yahoo! News",
+      "sourceType": "external",
+      "image": "https://s.yimg.com/lo/mysterio/api/741ba55c32f5739dcfc4651808a59def8bd25cfb7ee34c7730ecf1660ed252ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F38c1cf0b-130f-451e-8a4f-1ec2f361febb",
+      "publishedAt": "2026-12-13T11:00:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "ethan wolff-mann",
+        "provider_name|yahoo finance",
+        "site|finance",
+        "author_name|jake conley",
+        "region|us",
+        "language|en-us"
       ],
       "priority": 36
     },
@@ -1891,88 +1985,6 @@
       "tags": [
         "Oracle Database",
         "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "ffc09f7346e6f6b5",
-      "slug": "database-security-part-1-b4c13f",
-      "title": "Database Security: Part 1",
-      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they dive into the critical topic of database security. In the first of a two-part series on database security in Oracle Database 23ai, they discuss the importance of protecting dat",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-1",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP2.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-06T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Oracle Database",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "7c3ad34d1ff092f6",
-      "slug": "blockchain-tables-a4f246",
-      "title": "Blockchain Tables",
-      "dek": "In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham kick off a new season with a deep dive into the latest features of Oracle Database 23ai. Joined by Bill Millar, a Senior Principal Database & MySQL Instructor, they explore the new enhancements to blockchain tabl",
-      "url": "https://oracleuniversitypodcast.libsyn.com/blockchain-tables",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-30T11:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "Oracle Database",
-        "MySQL",
-        "Oracle University"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "ff92a6749fa996f7",
-      "slug": "database-essentials-027d69",
-      "title": "Database Essentials",
-      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Hope Fisher, Oracle's Product Manager for Database Technologies, as they break down the basics of databases, explore different database management systems, and delve into database development. Whether you're a newcomer or just need a refresher, ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-essentials",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-23T14:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [],
-      "priority": 36
-    },
-    {
-      "id": "f046bd97147c0cf8",
-      "slug": "container-engine-for-kubernetes-security-practices-26ab8f",
-      "title": "Container Engine for Kubernetes: Security Practices",
-      "dek": "In the season's final episode, hosts Lois Houston and Nikita Abraham interview senior OCI instructor Mahendra Mehra about the security practices that are vital for OKE clusters on OCI. Mahendra shares his expert insights on the importance of Kubernetes security, especially in today's digital landsca",
-      "url": "https://oracleuniversitypodcast.libsyn.com/container-engine-for-kubernetes-security-practices",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP7.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-16T14:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "OCI",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "be8b92279cd0831f",
-      "slug": "working-with-self-managed-nodes-and-managing-kubernetes-deployments-8517e3",
-      "title": "Working with Self-Managed Nodes and Managing Kubernetes Deployments",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham speak with senior OCI instructor Mahendra Mehra about the capabilities of self-managed nodes in Kubernetes, including how they offer complete control over worker nodes in your OCI Container Engine for Kubernetes environment. They also explore th",
-      "url": "https://oracleuniversitypodcast.libsyn.com/working-with-self-managed-nodes-and-managing-kubernetes-deployments",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP6.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-09T14:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "OCI"
       ],
       "priority": 36
     }
