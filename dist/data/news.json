@@ -1,11 +1,25 @@
 {
-  "generatedAt": "2026-12-14T09:01:22.294Z",
+  "generatedAt": "2026-12-15T15:00:41.753Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
     "siteUrl": "https://oracle-university.com"
   },
   "items": [
+    {
+      "id": "7f4df3281a1b313b",
+      "slug": "oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-edd6ee",
+      "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+      "dek": "",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+      "source": "Oracle Investor Relations News",
+      "sourceType": "official",
+      "image": "",
+      "publishedAt": "2026-12-14T21:05:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [],
+      "priority": 55
+    },
     {
       "id": "cf6bfb683f0c43d1",
       "slug": "oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-34e49b",
@@ -39,276 +53,645 @@
       "priority": 46
     },
     {
-      "id": "f58466d207e1f5cc",
-      "slug": "oracle-sets-the-date-for-its-fourth-quarter-fiscal-year-2026-earnings-announcement-3a2dd3",
-      "title": "Oracle Sets the Date for its Fourth Quarter Fiscal Year 2026 Earnings Announcement",
-      "dek": "",
-      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Fourth-Quarter-Fiscal-Year-2026-Earnings-Announcement/default.aspx",
-      "source": "Oracle Investor Relations News",
-      "sourceType": "official",
+      "id": "5838a6399cb2e452",
+      "slug": "how-ai-analytics-quietly-changes-the-way-teams-pick-technology-2023f9",
+      "title": "How AI Analytics Quietly Changes the Way Teams Pick Technology",
+      "dek": "AI Analytics: Technology stacks keep swelling. New tools appear every few months, and old ones stay on the books long after anyone uses them. Decision-makers stare at reports that explain last quarter’s cloud bill yet stay silent about next month’s needs. Analysis paralysis settles in, teams wait fo",
+      "url": "https://techgenyz.com/artificial-intelligence/ai-analytics-tech-decisions/",
+      "source": "Techgenyz",
+      "sourceType": "external",
+      "image": "https://techgenyz.com/wp-content/uploads/2026/11/image-47-1.webp",
+      "publishedAt": "2026-12-15T03:00:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "update",
+        "ai"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "3309c1b02040cddc",
+      "slug": "orcl-stock-rises-overnight-oracle-reassures-on-openai-exposure-analysts-cheer-ai-cloud-g-407b2b",
+      "title": "ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth - Yahoo Finance",
+      "dek": "ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth Yahoo Finance Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC Oracle beats on earnings and revenue Yahoo Finance Oracle announces Strong Q2 Results, beating revenue guidance by nearl",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkg0ajFMMjlrdFJDRUNjcnVDSGNfTE91QU1tU0hXQlo0dDZ2R18wZ1JlVno2V05iNFRaVDFqUFFzVW5QWmFPam1QQnRzdzlnTDZLcTl2cmljeHNQR2xKcWFWTGh5Q0xoSFNJUXZQWm1WbUF4bGR3c3UzOEMwMnNpTlFoRDlQaEhSZGpXV01LUDJZeGdBa3JQcThOekFWcWs?oc=5",
+      "source": "Google News",
+      "sourceType": "external",
       "image": "",
-      "publishedAt": "2026-06-01T20:01:00.000Z",
+      "publishedAt": "2026-12-15T02:56:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "ORCL",
+        "Earnings",
+        "AI"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "da7c66d4f64af9fd",
+      "slug": "asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries-db7502",
+      "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+      "dek": "MSCI's broadest index of Asia-Pacific shares outside Japan shaved off 1.4% to its lowest since November 25",
+      "url": "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "source": "Business Recorder",
+      "sourceType": "external",
+      "image": "https://i.brecorder.com/large/2024/12/26080929b8877c5.jpg",
+      "publishedAt": "2026-12-15T02:53:17.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "markets"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "f55f465ddc759709",
+      "slug": "asian-stocks-near-three-week-low-amid-ai-worries-9cbd37",
+      "title": "Asian stocks near three-week low amid AI worries",
+      "dek": "The MSCI's broadest index of Asia-Pacific shares outside Japan has fallen to its lowest level since November 25.",
+      "url": "https://thewest.com.au/business/markets/asian-stocks-near-three-week-low-amid-ai-worries-c-23300455",
+      "source": "The West",
+      "sourceType": "external",
+      "image": "https://images.thewest.com.au/publication/C-23300455/9de4387e2edebfd1ed4556df37df26eb8186372a-16x9-x0y0w1280h720.jpg",
+      "publishedAt": "2026-12-15T02:40:54.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "business",
+        "premium",
+        "markets"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "7546089a8ab0647e",
+      "slug": "free-state-ai-for-the-public-claude-for-companies-south-korea-takes-a-two-track-path-199f5f",
+      "title": "Free state AI for the public, Claude for companies: South Korea takes a two-track path",
+      "dek": "The immediate market effect is likely to be limited, since neither launch comes with disclosed financial terms. But it sharpens the investment picture for Korea's AI ecosystem. Telecom operators SK Telecom, KT and Kakao are gaining a government-backed role in national AI services, which could suppor",
+      "url": "https://investinglive.com/stocks/free-state-ai-for-the-public-claude-for-companies-south-korea-takes-a-two-track-path/",
+      "source": "Forexlive",
+      "sourceType": "external",
+      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/south-korea-free-ai-agents-anthropic-claude-resellers-1200x900-featured-1797301210.jpg",
+      "publishedAt": "2026-12-15T02:20:44.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "stocks"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "421c6a44ddcf7934",
+      "slug": "in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace-d773e9",
+      "title": "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
+      "dek": "How is Oracle paying for its surging AI capital spending? Customers, vendors, and shareholders are all picking up a piece of the tab.",
+      "url": "https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/",
+      "source": "Fool",
+      "sourceType": "external",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2d80cab1a2df652c219cebfd761f4179968ceb19-1290x860.png",
+      "publishedAt": "2026-12-15T02:19:01.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "technology and telecom",
+        "247e78cb-b367-468f-b3e5-fce6876037c1",
+        "orcl",
+        "investing"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "b10bcc0e8ef30d2d",
+      "slug": "what-oracle-orcl-said-on-its-q2-earnings-call-83f465",
+      "title": "What Oracle (ORCL) Said on Its Q2 Earnings Call",
+      "dek": "Oracle (NYSE:ORCL) reported fiscal second-quarter revenue of $22 billion, up 38% year over year, as the company brought artificial intelligence computing capacity online earlier than expected. The spending behind that expansion contributed to negative free cash flow, while executives maintained that",
+      "url": "https://www.tickerreport.com/banking-finance/13694532/what-oracle-orcl-said-on-its-q2-earnings-call.html",
+      "source": "Ticker Report",
+      "sourceType": "external",
+      "image": "https://www.marketbeat.com/logos/oracle-co-logo-1200x675.png?v=20221020143405",
+      "publishedAt": "2026-12-15T01:42:42.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "banking",
+        "partner feed articles"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "99d12d0dc9b55a89",
+      "slug": "oracle-cloud-revenue-surges-38-amid-china-deal-replacement-be9a39",
+      "title": "Oracle Cloud Revenue Surges 38% Amid China Deal Replacement",
+      "dek": "Oracle Secures AI Cloud Contracts to Offset U.S. Chip Curbs Impact Oracle reported on Monday that fresh cloud infrastructure agreements have filled the revenue gap left by U.S. export controls blocking Chinese firms from accessing advanced AI semiconductors through overseas data centers. The databas",
+      "url": "https://www.thailand-business-news.com/news/345743-oracle-cloud-revenue-surges-38-amid-china-deal-replacement",
+      "source": "Thailandbusinessnews",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-15T01:31:59.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "nar",
+        "news"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "8e9ff10b58b8b13c",
+      "slug": "oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-524742",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "dek": "Oracle confirmed on Monday during its quarterly earnings conference call that Microsoft had wound down a large contract to use Oracle’s cloud. The announcement confirmed news that was reported by Bloomberg in November. But the database and cloud giant claims to have had the last profitable laugh,…",
+      "url": "https://biztoc.com/x/fc2ccedfb3b2cc1a",
+      "source": "Biztoc",
+      "sourceType": "external",
+      "image": "https://cdn.biztoc.com/fc2ccedfb3b2cc1a_s.webp",
+      "publishedAt": "2026-12-15T01:27:21.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "media",
+        "aggregator",
+        "news",
+        "curation",
+        "breaking news"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "36b770e62226acef",
+      "slug": "oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8-10-as-it-expe-a41a24",
+      "title": "Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027",
+      "dek": "Oracle Q2 revenue rises 38% to $22 billion and cloud revenue climbs 80% to $14.3 billion, while free cash flow is negative $24.4 billion.",
+      "url": "https://seekingalpha.com/news/4682395-oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8_10-plus-as-it",
+      "source": "Seeking Alpha",
+      "sourceType": "external",
+      "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "publishedAt": "2026-12-15T01:05:21.000Z",
+      "topic": "Business & Earnings",
+      "tags": [],
+      "priority": 42
+    },
+    {
+      "id": "56abc91d04f4cbf8",
+      "slug": "wall-street-highlights-s-p-500-nasdaq-slide-as-bank-shares-tumble-on-worries-over-econom-ed01ef",
+      "title": "Wall Street Highlights: S&P 500, Nasdaq Slide As Bank Shares Tumble On Worries Over Economy",
+      "dek": "Investors were also focused on earnings from software and cloud computing giant Oracle.",
+      "url": "https://www.ndtvprofit.com/markets/wall-street-highlights-s-p-500-nasdaq-slide-as-bank-shares-tumble-on-worries-over-economy-12464806",
+      "source": "NDTV Profit",
+      "sourceType": "external",
+      "image": "https://c.ndtvimg.com/2026-12/5kkhcpgki_wall-street-highlights-bbg_625x300_15_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-15T01:02:30.000Z",
       "topic": "Business & Earnings",
       "tags": [
         "Earnings"
       ],
-      "priority": 46
+      "priority": 42
     },
     {
-      "id": "a61999661177e451",
-      "slug": "oracle-kestra-medical-technologies-on-deck-monday-as-cloud-growth-face-test-9df3e6",
-      "title": "Oracle, Kestra Medical Technologies On Deck Monday As Cloud, Growth Face Test",
-      "dek": "Oracle headlines Monday’s reports, with investors focused on whether cloud infrastructure and AI demand can sustain its growth narrative after a sharp stock selloff. Kestra Medical Technologies, Dave & Buster’s",
-      "url": "https://www.benzinga.com/news/26/12/64105421/oracle-kestra-medical-technologies-on-deck-monday-as-cloud-growth-face-test",
-      "source": "Benzinga",
-      "sourceType": "external",
-      "image": "https://cdn.benzinga.com/files/images/story/2026/12/13/earnings-scheduled-1.jpg?crop=600:400,smart&optimize=medium",
-      "publishedAt": "2026-12-13T20:30:47.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "bzi-ue",
-        "earnings",
-        "earnings scheduled"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "e860a3164504bf00",
-      "slug": "nz-2026-year-in-review-rebuilding-infrastructure-and-trust-413465",
-      "title": "NZ 2026 Year in Review: Rebuilding infrastructure and trust",
-      "dek": "New Zealand’s digital health sector began 2026 facing a crisis of confidence, with a major cybersecurity breach and a series of hospital IT outages highlighting the scale of the challenge facing the country as it embarked on an ambitious 10-year digital transformation programme. While significant in",
-      "url": "https://www.pulseit.news/new-zealand-digital-health/nz-2026-year-in-review-rebuilding-infrastructure-and-trust/",
-      "source": "Pulse+it",
-      "sourceType": "external",
-      "image": "https://www.pulseit.news/wp-content/uploads/2026/12/4101012-scaled.jpg",
-      "publishedAt": "2026-12-13T20:15:21.000Z",
-      "topic": "Security",
-      "tags": [
-        "new zealand digital health"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "81f5ecbae4021588",
-      "slug": "us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufac-7a7d23",
-      "title": "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus",
-      "dek": "Oracle and Micron Technology are key players in the AI ecosystem, making their financial results important indicators of corporate spending on AI infrastructure, demand for computing capacity and the profitability of the technology sector",
-      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html",
-      "source": "Mint",
-      "sourceType": "external",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/wallstreet6_1797179587997_kFKO_1797179617439_oYKi_850b0556-7eeb-41c4-949b-d0d0540dcd90_mt0v.jpg",
-      "publishedAt": "2026-12-13T18:30:35.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "federal reserve",
-        "s&p 500",
-        "nasdaq",
-        "wall street",
-        "donald trump",
-        "crude oil"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "05b43402e7ec6fda",
-      "slug": "what-s-new-for-immutable-and-blockchain-tables-in-oracle-ai-database-26ai-23-26-2-3e5d5e",
-      "title": "What's New for Immutable and Blockchain Tables in Oracle AI Database 26ai (23.26.2)",
-      "dek": "Oracle AI Database 26ai (23.26.2) introduces new enhancements for immutable and blockchain tables: In-place conversion of an existing table to an immutable table Parallel CTAS for creating blockchain tables Parallel verification of blockchain tables I tested each one on Oracle AI Database 26ai (23.2",
-      "url": "https://dev.to/vahidusefzadeh/whats-new-for-immutable-and-blockchain-tables-in-oracle-ai-database-26ai-23262-22i9",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw0rtp22w9quox0a5c3t2.png",
-      "publishedAt": "2026-12-13T17:57:04.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "ai",
-        "26ai",
-        "database",
-        "oracle"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "dee2de552cec7d9a",
-      "slug": "top-blockchain-stocks-to-watch-today-december-13th-3bc573",
-      "title": "Top Blockchain Stocks To Watch Today - December 13th",
-      "dek": "Core Scientific, Figure Technology Solutions, Bitdeer Technologies Group, Globant, and CoinShares are the five Blockchain stocks to watch today, according to MarketBeat's stock screener tool. Blockchain stocks are shares of publicly traded companies whose businesses are meaningfully connected to bl",
-      "url": "https://www.marketbeat.com/instant-alerts/list-top-blockchain-stocks-to-watch-today-december-13th-2026-12-13/",
-      "source": "Market Beat",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
-      "publishedAt": "2026-12-13T17:12:19.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "earnings report",
-        "nasdaq:corz",
-        "core scientific",
-        "instant alerts"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "6342ce1cc624f7d5",
-      "slug": "researcher-ai-advances-could-push-crypto-migration-to-mid-2027-bf00d8",
-      "title": "Researcher: AI advances could push crypto migration to mid-2027",
-      "dek": "BitcoinWorld Researcher: AI advances could push crypto migration to mid-2027 Chinese cryptography researcher Wang Geng said on December 13, 2026, that recent advances in artificial intelligence could force a major transition to new cryptographic algorithms in the first… This post Researcher: AI adva",
-      "url": "https://bitcoinworld.co.in/ai-advances-cryptography-migration-2027/",
-      "source": "Home - Bitcoinworld.co.in",
-      "sourceType": "external",
-      "image": "https://bitcoinworld.co.in/wp-content/uploads/ai-advances-cryptography-migration-2027.webp",
-      "publishedAt": "2026-12-13T16:35:04.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "post-quantum",
-        "nist",
-        "bitcoin",
-        "ai",
-        "security",
-        "cryptography"
-      ],
-      "priority": 40
-    },
-    {
-      "id": "a3c85c353703f6c5",
-      "slug": "sailgp-viewership-rises-14-in-2026-15ed85",
-      "title": "SailGP Viewership Rises 14% In 2026",
-      "dek": "SailGP has reported record viewership, attendance and commercial growth following its most successful season to date, featuring 13 events worldwide, including one in Bermuda. A spokesperson said, “SailGP has concluded its most expansive and commercially successful season in its history, capping a 13",
-      "url": "https://bernews.com/2026/12/sailgp-viewership-rises-14-in-2026/",
-      "source": "Bernews",
-      "sourceType": "external",
-      "image": "https://cloudfront.bernews.com/wp-content/uploads/2024/02/SailGP-Logo-Generic-Bermuda-February-2024-TWFB.jpg",
-      "publishedAt": "2026-12-13T16:00:27.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "#bermudasailing",
-        "#sailgp",
-        "sports",
-        "all"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "b523f4a794b8265c",
-      "slug": "enterprise-ai-strategy-2027-how-cios-are-rethinking-ai-vendor-selection-costs-and-roi-4c8238",
-      "title": "Enterprise AI Strategy 2027: How CIOs Are Rethinking AI Vendor Selection, Costs and ROI",
-      "dek": "Explore enterprise AI strategy for 2027, AI vendor selection, procurement costs, ROI and real-world deployments at six global enterprises",
-      "url": "https://infotechlead.com/artificial-intelligence/enterprise-ai-strategy-2027-vendor-selection-costs-roi-100228",
-      "source": "Infotech Lead",
-      "sourceType": "external",
-      "image": "https://infotechlead.com/wp-content/uploads/2026/12/Enterprise-AI-Implementation-Business-Benefits-Across-Industries.jpg",
-      "publishedAt": "2026-12-13T15:53:28.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "ai",
-        "artificial intelligence"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "333245d9dd03570a",
-      "slug": "cloud-orchestration-market-to-reach-us-58-0-billion-by-2033-as-ibm-expands-ai-powered-hy-aaf93f",
-      "title": "Cloud Orchestration Market to Reach US$58.0 Billion by 2033 as IBM Expands AI-Powered Hybrid Cloud Management, BMC Signs Five-Year AWS Collaboration and Pulumi Launches Autonomous Infrastructure Agents",
-      "dek": "December 13, 2026 - IBM's May 2026 expansion of AI-powered hybrid cloud management, BMC's five-year strategic collaboration agreement with Amazon Web Services and LTM's launch of an AI-powered business orchestration platform are accelerating the shift toward intelligent automation across enterprise",
-      "url": "https://www.openpr.com/news/4714631/cloud-orchestration-market-to-reach-us-58-0-billion-by-2033-as",
-      "source": "Openpr.com",
-      "sourceType": "external",
-      "image": "https://cdn.open-pr.com/L/c/Lc13196497_k.jpg",
-      "publishedAt": "2026-12-13T15:52:48.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "it",
-        "new media & software"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "9024c2fb06ddc5a9",
-      "slug": "4-big-things-we-re-watching-in-the-stock-market-this-week-f3f361",
-      "title": "4 big things we're watching in the stock market this week",
-      "dek": "Wall Street's already shaken confidence in the AI trade will face two more tests next week. Earnings from cloud provider Oracle and memory chip maker Micron will provide fresh insights into demand for artificial intelligence and the durability of massive data center investments. Beyond that,…",
-      "url": "https://biztoc.com/x/b02e0fd3e0da568c",
-      "source": "Biztoc",
-      "sourceType": "external",
-      "image": "https://cdn.biztoc.com/b02e0fd3e0da568c_s.webp",
-      "publishedAt": "2026-12-13T15:49:50.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "breaking news",
-        "media",
-        "curation",
-        "aggregator",
-        "news"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "0366bc39646d87fb",
-      "slug": "games-games-games-2026-vol-8-0824b2",
-      "title": "Games, Games, Games 2026: Vol. 8",
-      "dek": "ONLY AVAILABLE IN PAID PLANS",
-      "url": "https://www.bundle.app/en/finance/games-games-games-2026-vol-8-750B087E-1195-5FC7-A09D-5173A320FCE8",
-      "source": "Bundle",
-      "sourceType": "external",
-      "image": "https://static.bundle.app/news/e85ffc29-702a-5a4a-ab7e-4da6f8c96252.jpg",
-      "publishedAt": "2026-12-13T15:07:29.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [],
-      "priority": 39
-    },
-    {
-      "id": "14fcc085bbaf0e82",
-      "slug": "the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has--a07b62",
-      "title": "The AI Sell-Off Puts \"Magnificent Seven\" Spending Under the Microscope. Meta Platforms Has the Most to Prove.",
-      "dek": "Every major hyperscaler is spending heavily on AI infrastructure, but one has no cloud customers to help pay the bill.",
-      "url": "https://www.fool.com/investing/2026/12/13/the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has-the-most-to-prove/",
+      "id": "adec0cbe738a39e2",
+      "slug": "nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-127-or-a-value-trap-4aeed0",
+      "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
+      "dek": "Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.",
+      "url": "https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/",
       "source": "Fool",
       "sourceType": "external",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/84667f30a1437b6b0cedf8eaa7a3050bc729f3f1-1290x860.png",
-      "publishedAt": "2026-12-13T12:00:02.000Z",
-      "topic": "Oracle Ecosystem",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/c4d3ac377577790ebc770864878b129913caaa1d-2000x1200.jpg",
+      "publishedAt": "2026-12-15T01:00:02.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "05b95eff-e927-419e-a54f-4d65374417b7",
+        "technology and telecom",
+        "investing",
+        "nvda"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "b396f751d05343cb",
+      "slug": "global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb-428918",
+      "title": "Global Market Today: Asian stocks edge lower on AI jitters, bonds climb",
+      "dek": "Asian shares fell despite Oracle’s cloud revenue beating forecasts, as doubts lingered over artificial intelligence spending. Kospi declined, while bonds rallied as investors sought safety amid uncertainty about rates and growth. Oracle shares rose, and analysts said cloud momentum could support tec",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb/articleshow/136743608.cms",
+      "source": "The Economic Times",
+      "sourceType": "external",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-70814,resizemode-75,msid-136743608/markets/us-stocks/news/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb.jpg",
+      "publishedAt": "2026-12-15T00:49:30.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "AI"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "ae9590741c1f191b",
+      "slug": "oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-o-57ca15",
+      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "dek": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "Tech Crunch",
+      "sourceType": "external",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg",
+      "publishedAt": "2026-12-15T00:46:47.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "tc",
+        "oracle",
+        "ai",
+        "enterprise"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "06c5a9ea20b6e277",
+      "slug": "oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast-b8e494",
+      "title": "Oracle jumps 1.5% as cloud revenue surges 80%, positive cash flow forecast",
+      "dek": "Oracle jumped 1.5% Monday after the tech giant reported better-than-expected earnings, delivered a strong forecast and predicted a return to positive cash flow soon.",
+      "url": "https://nypost.com/2026/12/14/business/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast/",
+      "source": "New York Post",
+      "sourceType": "external",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152165603.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-15T00:30:50.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "Earnings"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "978bdff356a4daa3",
+      "slug": "oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue-e6850f",
+      "title": "Oracle Stock Jumps 5% After $2.04 EPS, $22.1B Revenue",
+      "dek": "Oracle stock (NYSE: ORCL) jumped approximately 5% in after-hours trading on Monday, December 14, after the software and cloud infrastructure company reported fiscal second-quarter 2027 earnings that exceeded Wall Street expectations, supported by accelerating demand for artificial intelligence compu",
+      "url": "https://smartpeoplemail.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/",
+      "source": "Smartpeoplemail",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-15T00:29:02.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "editor's pick"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "e5ce33945575548f",
+      "slug": "oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand-754ef1",
+      "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+      "dek": "Dec 14 (Reuters) - Oracle on Monday forecast third-quarter ⁠revenue above Wall Street estimates, suggesting AI cloud demand is holding up after a selloff driven by ⁠worries over delays in infrastructure development.",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/15/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand",
+      "source": "The Star",
+      "sourceType": "external",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/15/4263399.jpg",
+      "publishedAt": "2026-12-15T00:21:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "AI"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "249a8608bebc1d05",
+      "slug": "orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-e9da84",
+      "title": "ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance",
+      "dek": "ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand Yahoo Finance Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC EX-99.1 SEC.gov Oracle beats on earnings and revenue Yahoo Finance Oracle's contract",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPck00ZFlCVjlZNS1EUmZ5ajhlek12OC05QzA5Q21WSUl5QUhFeGdrZFRrLVNIQ01VcnZLM2llSndMNVNBX29vLTBFd21saXZKMkFBZDh3Tm42Tk1seklEYWdKLUR5dkRpa3VLTDFRMGlUcEhQVlo0cVRScHU2Nmg5N29SSjB3TkhzQ2ZFZXA5ZzlEc3gyX0tlYQ?oc=5",
+      "source": "Google News",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-15T00:07:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "ORCL",
+        "Earnings"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "f50ff3d0e04917da",
+      "slug": "oracle-s-next-move-could-rattle-more-than-its-own-stock-c409b4",
+      "title": "Oracle's next move could rattle more than its own stock",
+      "dek": "Oracle reports earnings on Dec. 14 with $169 billion in debt and leases. Here's what it could mean for Nvidia, Micron, bond funds.",
+      "url": "https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock",
+      "source": "Thestreet",
+      "sourceType": "external",
+      "image": "https://www.thestreet.com/.image/NDA6MDAwMDAwMDAzMjc5ODcz/technology-company-oracle_pl_141226.jpg?profile=rss",
+      "publishedAt": "2026-12-15T00:03:00.000Z",
+      "topic": "Business & Earnings",
       "tags": [
         "investing",
-        "meta",
-        "a9917d52-6b34-4ac2-b6ab-64772e68682c",
-        "technology and telecom"
+        "technology",
+        "software & services",
+        "artificial intelligence",
+        "stocks",
+        "technology hardware & equipment"
       ],
-      "priority": 37
+      "priority": 41
     },
     {
-      "id": "4865e717bb702674",
-      "slug": "oracle-s-stock-may-see-a-big-rally-after-it-reports-quarterly-results-512865",
-      "title": "Oracle's Stock May See A Big Rally After It Reports Quarterly Results",
-      "dek": "The bull case for Oracle: bearish options positioning and implied volatility above 130% could fuel a post-earnings rally if results avoid surprises.",
-      "url": "https://seekingalpha.com/article/4977428-oracle-stock-may-see-big-rally-after-it-reports-quarterly-results",
+      "id": "09a2a41afb9733ae",
+      "slug": "oracle-nyse-orcl-stock-rises-after-q2-fy2027-earnings-beat-as-cloud-revenue-surges-80-f844db",
+      "title": "Oracle (NYSE: ORCL) stock rises after Q2 FY2027 earnings beat as cloud revenue surges 80%",
+      "dek": "Oracle Corporation (NYSE: ORCL) reported stronger-than-expected financial results for the second quarter of fiscal 2027 on December 14, 2026, as accelerati",
+      "url": "https://www.newsbreak.com/news/5070619666202-oracle-nyse-orcl-stock-rises-after-q2-fy2027-earnings-beat-as-cloud-revenue-surges-80",
+      "source": "Newsbreak",
+      "sourceType": "external",
+      "image": "https://img.particlenews.com/img/id/0LVYgo_1I6GbHMf00",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "newsbreak",
+        "beinsure.com",
+        "breaking news",
+        "local news"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "b52d952312dd7774",
+      "slug": "oracle-corp-orcl-q2-2027-earnings-call-highlights-cloud-infrastructure-revenue-surges-14-ce5862",
+      "title": "Oracle Corp (ORCL) (Q2 2027) Earnings Call Highlights: Cloud Infrastructure Revenue Surges 146% ...",
+      "dek": "Oracle Corp (ORCL) (Q2 2027) Earnings Call Highlights: Cloud Infrastructure Revenue Surges 146% ...",
+      "url": "https://ca.investing.com/news/company-news/oracle-corp-orcl-q2-2027-earnings-call-highlights-cloud-infrastructure-revenue-surges-146--5013038",
+      "source": "Investing Canada",
+      "sourceType": "external",
+      "image": "https://content-media.investing.com/news/oracle_2_M_1440048709.jpg",
+      "publishedAt": "2026-12-14T23:44:07.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "ORCL",
+        "Earnings"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "c88116cd35edc557",
+      "slug": "oracle-s-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat-115df4",
+      "title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+      "dek": "Cloud infrastructure and database giant Oracle Corp. beat expectations on earnings and revenue in its latest quarterly financial results and its guidance was fairly strong too, pushing its stock higher in late trading today. The company reported second-quarter earnings before certain costs such as s",
+      "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+      "source": "Siliconangle",
+      "sourceType": "external",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-06-11-06-30-17.png",
+      "publishedAt": "2026-12-14T23:36:13.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "remaining performance obligations",
+        "cloud infrastructure",
+        "oracle debt",
+        "database software",
+        "news",
+        "ai buildout"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "5d92f0fcc5f35ca9",
+      "slug": "oracle-nyse-orcl-releases-q3-2027-earnings-guidance-cbed0d",
+      "title": "Oracle (NYSE:ORCL) Releases Q3 2027 Earnings Guidance",
+      "dek": "Oracle (NYSE:ORCL – Get Free Report) issued an update on its third quarter 2027 earnings guidance on Monday morning. The company provided earnings per share guidance of 2.030-2.110 for the period, compared to the consensus estimate of 1.950. The company issued revenue guidance of $23.4 billion-$24.1",
+      "url": "https://www.watchlistnews.com/oracle-nyseorcl-releases-q3-2027-earnings-guidance/11342739.html",
+      "source": "Watch List News",
+      "sourceType": "external",
+      "image": "https://www.marketbeat.com/logos/oracle-co-logo-1200x675.png?v=20221020143405",
+      "publishedAt": "2026-12-14T23:14:45.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "guidance articles",
+        "investing"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "db5b09276621edb6",
+      "slug": "it-security-news-roundup-2026-12-14-akira-ransomware-takedown-nemesiis-iis-flaw-hits-us--ba2f9e",
+      "title": "IT Security News Roundup: 2026-12-14 – Akira ransomware takedown; NemesIIS IIS flaw hits US agencies",
+      "dek": "This window was dominated by law enforcement action against ransomware and by exploitation of a critical Microsoft IIS flaw, NemesIIS, which reached U.S.…",
+      "url": "https://www.itsecuritynews.info/it-security-news-roundup-2026-12-14-akira-ransomware-takedown-nemesiis-iis-flaw-hits-us-agencies/",
+      "source": "It Security News",
+      "sourceType": "external",
+      "image": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/itsecuritynews-512x512-1.webp",
+      "publishedAt": "2026-12-14T23:06:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "ai synthesis",
+        "microsoft iis",
+        "operation dystopia",
+        "aws defect detection",
+        "2026-12-14",
+        "popup maker"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "90f4279ea3168b5f",
+      "slug": "oracle-s-second-chance-at-becoming-a-major-cloud-provider-fcc3d6",
+      "title": "Oracle's Second Chance At Becoming A Major Cloud Provider",
+      "dek": "The bull case for Oracle Corporation: AI data centers could expand its 4% cloud market share, backed by an investment-grade balance sheet.",
+      "url": "https://seekingalpha.com/article/4977773-oracle-second-chance-at-becoming-a-major-cloud-provider",
       "source": "Seeking Alpha",
       "sourceType": "external",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2269513579/image_2269513579.jpg?io=getty-c-w1280",
-      "publishedAt": "2026-12-13T12:00:00.000Z",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1867844462/image_1867844462.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-14T23:00:54.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "AI"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "9b9b53d7db012086",
+      "slug": "earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-ecae7a",
+      "title": "Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates",
+      "dek": "Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates",
+      "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-4628060",
+      "source": "Investing South Africa",
+      "sourceType": "external",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+      "publishedAt": "2026-12-14T22:58:09.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "mott capital management",
-        "orcl"
+        "Earnings"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "c2a512721bceb8ee",
+      "slug": "it-security-news-daily-summary-2026-12-14-c18099",
+      "title": "IT Security News Daily Summary 2026-12-14",
+      "dek": "200 posts published today, including: Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized; NSPM-19: What Security Leaders at Federal…",
+      "url": "https://www.itsecuritynews.info/it-security-news-daily-summary-2026-12-14/",
+      "source": "It Security News",
+      "sourceType": "external",
+      "image": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/itsecuritynews-512x512-1.webp",
+      "publishedAt": "2026-12-14T22:55:29.000Z",
+      "topic": "Security",
+      "tags": [
+        "microsoft iis",
+        "aws",
+        "microsoft 365",
+        "wordpress",
+        "2026-12-14",
+        "daily summary"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "7ac0ec429a3ffb90",
+      "slug": "what-oracle-just-told-us-about-the-fate-of-ai-15f4c5",
+      "title": "What Oracle Just Told Us About The Fate Of AI",
+      "dek": "Oracle's AI business grew revenue 38% and cloud infrastructure 146%; it targets positive free cash flow in H2 fiscal 2028 amid leverage risks.",
+      "url": "https://seekingalpha.com/article/4977769-what-oracle-just-told-us-about-the-fate-of-ai",
+      "source": "Seeking Alpha",
+      "sourceType": "external",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/466991573/image_466991573.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-14T22:30:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "AI"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "ed2a3dcea9657410",
+      "slug": "us-stocks-finish-lower-as-ai-concerns-linger-868efc",
+      "title": "US stocks finish lower as AI concerns linger",
+      "dek": "Companies linked to artificial intelligence have endured a rollercoaster run in the second half of the year over concerns about extended valuations.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/us-stocks-finish-lower-as-ai-concerns-linger",
+      "source": "Free Malaysia Today",
+      "sourceType": "external",
+      "image": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/13942682-Wall-Street.webp",
+      "publishedAt": "2026-12-14T21:58:24.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "us stocks",
+        "nasdaq",
+        "s&p 500",
+        "wall street",
+        "dow"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "64d79759edf9d501",
+      "slug": "oracle-forecasts-q3-revenue-above-estimates-on-ai-cloud-demand-31d048",
+      "title": "Oracle forecasts Q3 revenue above estimates on AI cloud demand",
+      "dek": "Oracle forecast revenue above estimates, suggesting AI cloud demand is holding up after a selloff driven by worries over delays in infrastructure development.",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
+      "source": "Bnn Bloomberg",
+      "sourceType": "external",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/H3OTJNCQUZAORB3FCXGES5EDUE.jpg?smart=true&auth=6a22570dbbea1d75291c307a17b8ac3ef82f8ec645c9386147e5aad2d74189fa&width=1200&height=630",
+      "publishedAt": "2026-12-14T21:31:18.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "AI"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "51877fb9f0baacad",
+      "slug": "oracle-fades-initial-spike-as-backlog-unexpectedly-shrinks-capex-explodes-to-record-31-b-4299bb",
+      "title": "Oracle Fades Initial Spike As Backlog Unexpectedly Shrinks, CapEx Explodes To Record $31 Billion And Cash Burn Hits $24 Billion",
+      "dek": "Oracle Fades Initial Spike As Backlog Unexpectedly Shrinks, CapEx Explodes To Record $31 Billion And Cash Burn Hits $24 Billion In our preview a few hours ago, we said that since everyone already knew Oracle's cloud revenue would be up triple digits, only three things would matter tonight: capex, th",
+      "url": "https://www.zerohedge.com/markets/oracle-fades-initial-spike-backlog-unexpectedly-shrinks-capex-explodes-record-31-billion",
+      "source": "Zerohedge",
+      "sourceType": "external",
+      "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/orcl%202026-12-14_13-21-25.png?itok=LPuqgkv9",
+      "publishedAt": "2026-12-14T21:29:30.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "OCI",
+        "ORCL",
+        "Earnings",
+        "AI"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "e41423314e66bbd5",
+      "slug": "what-to-look-for-when-oracle-reports-capex-debt-and-a-backlog-that-is-half-openai-750dd8",
+      "title": "What To Look For When Oracle Reports: Capex, Debt And A Backlog That Is Half OpenAI",
+      "dek": "What To Look For When Oracle Reports: Capex, Debt And A Backlog That Is Half OpenAI Three months ago, when Oracle (ORCL) last reported, we summarized the quarter in a headline: \"Oracle Rises After Cloud Revenues Beat Thanks To Massive CapEx, Soaring Debt.\" We ended that post by observing that, with ",
+      "url": "https://www.zerohedge.com/markets/what-look-when-oracle-reports-capex-debt-and-backlog-half-openai",
+      "source": "Zerohedge",
+      "sourceType": "external",
+      "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/oacle%20teaser.jpeg?h=9f41d6ff&itok=BAhZUxGv",
+      "publishedAt": "2026-12-14T20:14:19.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "Oracle Cloud",
+        "OCI",
+        "Oracle Cloud Infrastructure",
+        "ORCL",
+        "Earnings",
+        "AI"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "6736c89b51a662da",
+      "slug": "salesforce-vs-ibm-which-tech-stock-is-a-better-buy-for-2027-b08a49",
+      "title": "Salesforce vs. IBM: Which Tech Stock Is a Better Buy for 2027?",
+      "dek": "Salesforce's AI agents and IBM's hybrid cloud push compete for enterprise budgets, and their valuations differ notably.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/14/salesforce-vs-ibm-which-tech-stock-is-a-better-buy-for-2027/",
+      "source": "Fool",
+      "sourceType": "external",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/45aa0c0c9ca6f4702e02f7178bfd5c5f7715cff3-2560x1707.jpg",
+      "publishedAt": "2026-12-14T18:34:35.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "ibm",
+        "coveragebetter-buy",
+        "technology and telecom",
+        "crm",
+        "d7a0c926-9718-4731-aa25-802ae79cb77a"
       ],
       "priority": 37
     },
     {
-      "id": "22a383b9278afaab",
-      "slug": "the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-to-congress-29fc75",
-      "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads to Congress",
-      "dek": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge. While Friday's positive performance for stocks cauterized the damage, markets will be",
-      "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-      "source": "Yahoo! News",
+      "id": "173297d03e50ee71",
+      "slug": "mysql-9-7-vs-postgresql-19-which-database-should-your-next-php-app-use-ec0d1a",
+      "title": "MySQL 9.7 vs. PostgreSQL 19: Which Database Should Your Next PHP App Use?",
+      "dek": "Every PHP developer has been in this meeting. Someone opens a new project, the framework is picked in five minutes, and then the room splits over the database. One side says MySQL because it's what everyone knows. The other side says Postgres because it can do more. Both sides have a point, and both",
+      "url": "https://phparch.com/blog/mysql-97-vs-postgresql-19-which-database-should-your-next-php-app-use",
+      "source": "Php Architects",
       "sourceType": "external",
-      "image": "https://s.yimg.com/lo/mysterio/api/741ba55c32f5739dcfc4651808a59def8bd25cfb7ee34c7730ecf1660ed252ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F38c1cf0b-130f-451e-8a4f-1ec2f361febb",
-      "publishedAt": "2026-12-13T11:00:00.000Z",
+      "image": "https://cdn.phparch-assets.com/blog/hZaROg8U5BF9rQGtL8UFRlSQboAzo0NxaPuDU7Qh.png",
+      "publishedAt": "2026-12-14T18:17:02.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "blog"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "08162f4ca8286c53",
+      "slug": "can-oracle-s-quarterly-results-restore-confidence-in-the-ai-sector-d6606f",
+      "title": "Can Oracle’s quarterly results restore confidence in the AI sector?",
+      "dek": "Oracle is about to publish its financial results for the second quarter of the 2027 financial year. This comes at a difficult time for the company, whose share price has already plunged by almost 50% this year. Oracle is therefore heading for its biggest annual share price decline since 2001. With O",
+      "url": "https://www.techcentral.ie/can-oracles-quarterly-results-restore-confidence-in-the-ai-sector/",
+      "source": "Techcentral",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-14T16:27:59.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "ethan wolff-mann",
-        "provider_name|yahoo finance",
-        "site|finance",
-        "author_name|jake conley",
-        "region|us",
-        "language|en-us"
+        "results",
+        "oracle",
+        "trade"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "33cd29dbaa3adb31",
+      "slug": "why-i-m-buying-oracle-while-others-sell-d8e1ac",
+      "title": "Why I'm Buying Oracle While Others Sell",
+      "dek": "Spending, debt, and a heavy reliance on OpenAI have hammered Oracle's stock, but I think its deep franchise and low valuation make the risk worth taking.",
+      "url": "https://www.fool.com/investing/2026/12/14/why-i-m-buying-oracle-while-others-sell/",
+      "source": "Fool",
+      "sourceType": "external",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/8f25505814dd1d517bddabeeb3d87d052582a653-1290x860.jpg",
+      "publishedAt": "2026-12-14T16:23:50.000Z",
+      "topic": "Security",
+      "tags": [
+        "goog",
+        "crwv",
+        "amzn",
+        "technology and telecom",
+        "orcl",
+        "6ca1d271-99b8-4cd1-9b70-f80dfc5c7ab4"
       ],
       "priority": 36
     },
@@ -1627,364 +2010,6 @@
       "tags": [
         "Security",
         "Partner"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "a26a82213f4638f1",
-      "slug": "best-of-2024-autonomous-database-on-serverless-infrastructure-33755a",
-      "title": "Best of 2024: Autonomous Database on Serverless Infrastructure",
-      "dek": "Want to quickly provision your autonomous database? Then look no further than Oracle Autonomous Database Serverless, one of the two deployment choices offered by Oracle Autonomous Database. Autonomous Database Serverless delegates all operational decisions to Oracle, providing you with a completely ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-autonomous-database-on-serverless-infrastructure",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP4.mp3?dest-id=3870039",
-      "publishedAt": "2024-12-17T12:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Autonomous Database"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "31cd691ec96774d9",
-      "slug": "best-of-2024-developing-redwood-applications-3916c9",
-      "title": "Best of 2024: Developing Redwood Applications",
-      "dek": "Redwood is a state-of-the-art graphical interface that defines the look and feel of the new Oracle Cloud Redwood Applications. In this episode, hosts Lois Houston and Nikita Abraham, along with Senior Principal OCI Instructor Joe Greenwald, take a closer look at the intent behind the design and deve",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-developing-redwood-applications",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP3.mp3?dest-id=3870039",
-      "publishedAt": "2024-12-10T12:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "Oracle Cloud",
-        "OCI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "db9ca63c0d3e919f",
-      "slug": "implications-of-ai-and-privacy-b48b75",
-      "title": "Implications of AI and Privacy",
-      "dek": "In this episode, host Tyra Crockett Peirce speaks with Wei Jiang, an Oracle AI researcher and former university professor, about the privacy impacts of AI. --------------------------------------------------------- Episode Transcript: 00;00;09;03 - 00;00;35;11 Welcome to the Oracle Academy Tech Chat.",
-      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/implications-of-ai-and-privacy",
-      "source": "Oracle Academy Tech Chat",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S03EP08.mp3?dest-id=3949203",
-      "publishedAt": "2024-12-03T13:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "c949b56fda6ba239",
-      "slug": "best-of-2024-preparing-to-extend-oracle-fusion-apps-using-visual-builder-studio-79fc05",
-      "title": "Best of 2024: Preparing to Extend Oracle Fusion Apps Using Visual Builder Studio",
-      "dek": "What do you need to start customizing the next generation of Oracle Fusion Apps? How do you create new pages for business processes? What level of expertise do you require for this? Join Lois Houston and Nikita Abraham as they get answers to all these questions and more from Senior Principal OCI Ins",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-preparing-to-extend-oracle-fusion-apps-using-visual-builder-studio",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP2.mp3?dest-id=3870039",
-      "publishedAt": "2024-12-03T12:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "OCI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "62f16a917242586a",
-      "slug": "best-of-2024-introduction-to-visual-builder-studio-visual-builder-cloud-service-stand-al-9d327b",
-      "title": "Best of 2024: Introduction to Visual Builder Studio, Visual Builder Cloud Service, Stand-Alone, and JET",
-      "dek": "The next generation of front-end user interfaces for Oracle Fusion Applications is being built using Visual Builder Studio and Oracle JavaScript Extension Toolkit. However, many of the terms associated with these tools can be confusing. In this episode, Lois Houston and Nikita Abraham are joined by ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-introduction-to-visual-builder-studio-visual-builder-cloud-service-stand-alone-and-jet",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-11-26T12:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [],
-      "priority": 36
-    },
-    {
-      "id": "198332c939d3ce7f",
-      "slug": "oracle-ai-in-fusion-cloud-human-capital-management-22576f",
-      "title": "Oracle AI in Fusion Cloud Human Capital Management",
-      "dek": "In this special episode of the Oracle University Podcast, Lois Houston and Nikita Abraham, along with Principal HCM Instructor Jeff Schuster, delve into the intersection of HCM and AI, exploring the practical applications and implications of this technology in human resources. Jeff shares his insigh",
-      "url": "https://oracleuniversitypodcast.libsyn.com/oracle-ai-in-fusion-cloud-human-capital-management",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP4.mp3?dest-id=3870039",
-      "publishedAt": "2024-11-19T12:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "HCM",
-        "Oracle University",
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "aeb0fadf9218b7fb",
-      "slug": "oracle-database-23ai-backup-and-recovery-part-2-a21298",
-      "title": "Oracle Database 23ai: Backup and Recovery - Part 2",
-      "dek": "Lois Houston and Nikita Abraham continue their deep dive into Oracle Database 23ai backup and recovery strategies with Senior Principal Database & MySQL Instructor Bill Millar. Picking up from Part 1, they explore critical concepts such as instance recovery, checkpoint processes, and the role of red",
-      "url": "https://oracleuniversitypodcast.libsyn.com/oracle-database-23ai-backup-and-recovery-part-2",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP3.mp3?dest-id=3870039",
-      "publishedAt": "2024-11-12T12:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database",
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "25991950f723daf7",
-      "slug": "oracle-database-23ai-backup-and-recovery-part-1-cd90d3",
-      "title": "Oracle Database 23ai: Backup and Recovery - Part 1",
-      "dek": "In this two-part special, Lois Houston and Nikita Abraham delve into the critical topic of backup and recovery in Oracle Database 23ai. Together with Bill Millar, Senior Principal Database & MySQL Instructor, they discuss the role of database administrators, strategies for protecting data, and deali",
-      "url": "https://oracleuniversitypodcast.libsyn.com/oracle-database-23ai-backup-and-recovery-part-1",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP2.mp3?dest-id=3870039",
-      "publishedAt": "2024-11-05T07:34:39.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database",
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "5f283d40ee2c8d74",
-      "slug": "oracle-ai-vector-search-part-2-9e86aa",
-      "title": "Oracle AI Vector Search: Part 2",
-      "dek": "This week, Lois Houston and Nikita Abraham continue their exploration of Oracle AI Vector Search with a deep dive into vector indexes and memory considerations. Senior Principal APEX and Apps Dev Instructor Brent Dayley breaks down what vector indexes are, how they enhance the efficiency of search q",
-      "url": "https://oracleuniversitypodcast.libsyn.com/oracle-ai-vector-search-part-2",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP14.mp3?dest-id=3870039",
-      "publishedAt": "2024-10-29T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "e3d5c537e6827700",
-      "slug": "oracle-ai-vector-search-part-1-412821",
-      "title": "Oracle AI Vector Search: Part 1",
-      "dek": "In this episode, Senior Principal APEX and Apps Dev Instructor Brent Dayley joins hosts Lois Houston and Nikita Abraham to discuss Oracle AI Vector Search. Brent provides an in-depth overview, shedding light on the brand-new vector data type, vector embeddings, and the vector workflow. Oracle Databa",
-      "url": "https://oracleuniversitypodcast.libsyn.com/oracle-ai-vector-search-part-1",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP13.mp3?dest-id=3870039",
-      "publishedAt": "2024-10-22T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "6ebfe903786774ca",
-      "slug": "automatic-transaction-quarantine-358e25",
-      "title": "Automatic Transaction Quarantine",
-      "dek": "In this episode, Lois Houston and Nikita Abraham explore the Automatic Transaction Quarantine feature with Senior Principal Database & MySQL Instructor, Bill Millar. Bill explains that this feature isolates transactions that could potentially cause system crashes, preventing them from impacting the ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/automatic-transaction-quarantine",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP12.mp3?dest-id=3870039",
-      "publishedAt": "2024-10-15T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "989efc7671c3b2e1",
-      "slug": "automatic-transaction-rollback-ec870d",
-      "title": "Automatic Transaction Rollback",
-      "dek": "Join Lois Houston and Nikita Abraham as they discuss the Automatic Transaction Rollback feature with Senior Principal Database & MySQL Instructor, Bill Millar. Bill explains that in the 23ai release, transactions blocking other transactions can now be automatically rolled back, depending on certain ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/automatic-transaction-rollback",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP11.mp3?dest-id=3870039",
-      "publishedAt": "2024-10-08T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "abbe9537156b2d45",
-      "slug": "the-importance-of-data-and-continuous-learning-111f6c",
-      "title": "The importance of data and continuous learning",
-      "dek": "In this episode host Orlaith Lawton speaks with Oracle Ace Director Finland Heli Helskyaho about the importance of data and continuous learning. --------------------------------------------------------- Episode Transcript: 00;00;09;03 - 00;00;37;15 Welcome to the Oracle Academy Tech Chat. This podca",
-      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-importance-of-data-and-continuous-learning",
-      "source": "Oracle Academy Tech Chat",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S03EP03.mp3?dest-id=3949203",
-      "publishedAt": "2024-10-01T16:23:48.000Z",
-      "topic": "Training & Certification",
-      "tags": [],
-      "priority": 36
-    },
-    {
-      "id": "0f1e6d2a0c5ba256",
-      "slug": "unrestricted-parallel-dmls-and-direct-loads-ac305f",
-      "title": "Unrestricted Parallel DMLs and Direct Loads",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham discuss new features in Oracle Database 23ai related to Data Manipulation Language (DML). They are joined by Senior Principal Database & MySQL Instructor, Bill Millar, who explains the concept of unrestricted parallel DMLs and their importance i",
-      "url": "https://oracleuniversitypodcast.libsyn.com/unrestricted-parallel-dmls-and-direct-loads",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP10.mp3?dest-id=3870039",
-      "publishedAt": "2024-10-01T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database",
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "e01703730db0d4b4",
-      "slug": "true-cache-6a960d",
-      "title": "True Cache",
-      "dek": "Hosts Lois Houston and Nikita Abraham are joined by Senior Principal Database & MySQL Instructor Bill Millar who explains Oracle's newest caching solution called True Cache. Available in Oracle Database 23ai, True Cache is an automatically managed, in-memory, read-only cache that improves applicatio",
-      "url": "https://oracleuniversitypodcast.libsyn.com/true-cache",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP9.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-24T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database",
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "6764e4ce38b290ce",
-      "slug": "enhancements-in-sql-plan-management-securefiles-lob-write-performance-and-column-width-a309fc",
-      "title": "Enhancements in SQL Plan Management, SecureFiles LOB Write Performance, and Column Width",
-      "dek": "Join Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they discuss how the new Automatic SQL Plan Management feature in Oracle Database 23ai improves performance consistency and simplifies management. Then, Senior Principal Database & MySQL ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/enhancements-in-sql-plan-management-securefiles-lob-write-performance-and-column-width",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP8.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-17T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Oracle Database",
-        "MySQL",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "7fc0f877b6c48593",
-      "slug": "hybrid-columnar-compression-fast-ingest-a4b392",
-      "title": "Hybrid Columnar Compression & Fast Ingest",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham speak with Senior Principal Database & MySQL Instructor Bill Millar about the enhanced performance of Hybrid Columnar Compression, the different compression levels, and how to achieve the best compression for your tables. Then, they delve into F",
-      "url": "https://oracleuniversitypodcast.libsyn.com/hybrid-columnar-compression-fast-ingest",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP7.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-10T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "028f55b53f871be3",
-      "slug": "the-ethics-of-ai-in-academia-benefits-and-promise-of-ai-what-should-you-consider-pitfall-f2dc7e",
-      "title": "The ethics of AI in Academia. Benefits and promise of AI. What should you consider? Pitfalls to avoid?",
-      "dek": "In this episode host Oracle Academy manager Tyra Peirce speaks with Mary Olson Industry Executive Director, Education at Oracle. Tyra and Mary speak about the ethics of AI in education and give practical advice on how to best use the technology while avoiding common pitfalls. -----------------------",
-      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-ethics-of-ai-in-academia-benefits-and-promise-of-ai-what-should-you-consider-pitfalls-to-avoid",
-      "source": "Oracle Academy Tech Chat",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S03EP01.mp3?dest-id=3949203",
-      "publishedAt": "2024-09-03T12:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "954fb77f408fd5ab",
-      "slug": "time-data-handling-data-storage-91f274",
-      "title": "Time & Data Handling & Data Storage",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham discuss improvements in time and data handling and data storage in Oracle Database 23ai. They are joined by Senior Principal Instructor Serge Moiseev, who explains the benefit of allowing databases to have their own time zones, separate from the",
-      "url": "https://oracleuniversitypodcast.libsyn.com/time-data-handling-data-storage",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP6.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-03T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "a1c4f2cadb715947",
-      "slug": "database-sharding-part-2-5face7",
-      "title": "Database Sharding: Part 2",
-      "dek": "Join hosts Lois Houston and Nikita Abraham in Part 2 of the discussion on database sharding with Ron Soltani, a Senior Principal Database & Security Instructor. They talk about sharding native replication, directory-based sharding, and coordinated backup and restore for sharded databases, explaining",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-2",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP5.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-27T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "43aa5988985c66d9",
-      "slug": "database-sharding-part-1-e6309a",
-      "title": "Database Sharding: Part 1",
-      "dek": "In this two-part episode, hosts Lois Houston and Nikita Abraham are joined by Ron Soltani, a Senior Principal Database & Security Instructor, to discuss the ins and outs of database sharding. In Part 1, they delve into the fundamentals of database sharding, including what it is and how it works, spe",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-1",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP4.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-20T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "119c79ecef58b62d",
-      "slug": "database-security-part-2-ef77d6",
-      "title": "Database Security: Part 2",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham continue their exploration of Oracle Database 23ai's database security capabilities. They are joined once again by Ron Soltani, a Senior Principal Database & Security Instructor, who delves into the intricacies of the new hybrid read-only mode f",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-2",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP3.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-13T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Oracle Database",
-        "Security"
       ],
       "priority": 36
     }
