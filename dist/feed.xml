@@ -6,8 +6,26 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:15:08 GMT</lastBuildDate>
     
+    <item>
+      <title>Wait—Which Cloud Are We In?</title>
+      <link>https://oracle-university.com/stories/wait-which-cloud-are-we-in-71957b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/wait-which-cloud-are-we-in-71957b/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:06:43 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>The application is private, the infrastructure is public, and the architecture diagram suddenly needs a translator. In this special Cloud episode of Oracle Academy Tech Chat, we untangle public cloud, private cloud, hybrid cloud, and multicloud. Discover why a workload&#39;s location, operating model, a</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/waitwhich-cloud-are-we-in">Oracle Academy Tech Chat</source>
+    </item>
+    <item>
+      <title>We Have a Backup… Right?</title>
+      <link>https://oracle-university.com/stories/we-have-a-backup-right-893cfe/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/we-have-a-backup-right-893cfe/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:03:51 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>The system is down, the team has backups—and nobody knows when they last tested a restore. In this special Cloud episode of Oracle Academy Tech Chat, we explore the difference between keeping a copy and recovering a working service. Discover why restore testing, clear ownership, recovery instruction</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/we-have-a-backup-right">Oracle Academy Tech Chat</source>
+    </item>
     <item>
       <title>Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion</title>
       <link>https://oracle-university.com/stories/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-edd6ee/</link>
@@ -36,328 +54,265 @@
       <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-First-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
     </item>
     <item>
-      <title>How AI Analytics Quietly Changes the Way Teams Pick Technology</title>
-      <link>https://oracle-university.com/stories/how-ai-analytics-quietly-changes-the-way-teams-pick-technology-2023f9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/how-ai-analytics-quietly-changes-the-way-teams-pick-technology-2023f9/</guid>
-      <pubDate>Tue, 15 Dec 2026 03:00:00 GMT</pubDate>
+      <title>Stocks fall again on Wall Street as Big Tech remains unsteady</title>
+      <link>https://oracle-university.com/stories/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady-4a9568/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady-4a9568/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:07:43 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>AI Analytics: Technology stacks keep swelling. New tools appear every few months, and old ones stay on the books long after anyone uses them. Decision-makers stare at reports that explain last quarter’s cloud bill yet stay silent about next month’s needs. Analysis paralysis settles in, teams wait fo</description>
-      <source url="https://techgenyz.com/artificial-intelligence/ai-analytics-tech-decisions/">Techgenyz</source>
+      <description>Stocks slumped again on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates. The S&amp;P 500 index fell 1.3% Tuesday. The Dow Jones Industrial Average fell 786 points, or 1.6%. The Nasdaq composite dropped 0.9%. Nvidia, Apple </description>
+      <source url="https://www.local10.com/news/2026/12/15/stocks-waver-on-wall-street-as-big-tech-remains-unsteady-following-mondays-slide/">Local 10 News</source>
     </item>
     <item>
-      <title>ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth - Yahoo Finance</title>
-      <link>https://oracle-university.com/stories/orcl-stock-rises-overnight-oracle-reassures-on-openai-exposure-analysts-cheer-ai-cloud-g-407b2b/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/orcl-stock-rises-overnight-oracle-reassures-on-openai-exposure-analysts-cheer-ai-cloud-g-407b2b/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:56:00 GMT</pubDate>
+      <title>Oracle Beats Q2 Expectations: What Are Analysts Saying About ORCL Stock?</title>
+      <link>https://oracle-university.com/stories/oracle-beats-q2-expectations-what-are-analysts-saying-about-orcl-stock-e2c78c/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-beats-q2-expectations-what-are-analysts-saying-about-orcl-stock-e2c78c/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:06:18 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth Yahoo Finance Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC Oracle beats on earnings and revenue Yahoo Finance Oracle announces Strong Q2 Results, beating revenue guidance by nearl</description>
-      <source url="https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkg0ajFMMjlrdFJDRUNjcnVDSGNfTE91QU1tU0hXQlo0dDZ2R18wZ1JlVno2V05iNFRaVDFqUFFzVW5QWmFPam1QQnRzdzlnTDZLcTl2cmljeHNQR2xKcWFWTGh5Q0xoSFNJUXZQWm1WbUF4bGR3c3UzOEMwMnNpTlFoRDlQaEhSZGpXV01LUDJZeGdBa3JQcThOekFWcWs?oc=5">Google News</source>
+      <description>reported better-than-expected results for the second quarter of Fiscal 2027, driven by strong demand for its cloud and AI services. Revenue rose 37.6% year-over-year to $22.09 billion, beating Wall Street&#39;s estimate of $21.32 billion. Adjusted earnings also beat expectations, coming in at $2.04…</description>
+      <source url="https://biztoc.com/x/abd2a1276ff152b1">Biztoc</source>
     </item>
     <item>
-      <title>Asia stocks near 3-week low as Oracle offers little relief to AI worries</title>
-      <link>https://oracle-university.com/stories/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries-db7502/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries-db7502/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:53:17 GMT</pubDate>
+      <title>Oracle Bond Yields Retreat From Record as Earnings Ease Credit Fears</title>
+      <link>https://oracle-university.com/stories/oracle-bond-yields-retreat-from-record-as-earnings-ease-credit-fears-af18de/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-bond-yields-retreat-from-record-as-earnings-ease-credit-fears-af18de/</guid>
+      <pubDate>Tue, 15 Dec 2026 20:47:42 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>MSCI&#39;s broadest index of Asia-Pacific shares outside Japan shaved off 1.4% to its lowest since November 25</description>
-      <source url="https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries">Business Recorder</source>
+      <description>Oracle bonds recover as strong cloud growth and a detailed AI funding plan ease concerns over debt and cash flow.</description>
+      <source url="https://www.benzinga.com/markets/tech/26/12/64186196/oracle-bond-yields-retreat">Benzinga</source>
     </item>
     <item>
-      <title>Asian stocks near three-week low amid AI worries</title>
-      <link>https://oracle-university.com/stories/asian-stocks-near-three-week-low-amid-ai-worries-9cbd37/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/asian-stocks-near-three-week-low-amid-ai-worries-9cbd37/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:40:54 GMT</pubDate>
+      <title>Oracle earnings analysis: questions answered and next catalysts</title>
+      <link>https://oracle-university.com/stories/oracle-earnings-analysis-questions-answered-and-next-catalysts-05ef43/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-earnings-analysis-questions-answered-and-next-catalysts-05ef43/</guid>
+      <pubDate>Tue, 15 Dec 2026 20:30:10 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>The MSCI&#39;s broadest index of Asia-Pacific shares outside Japan has fallen to its lowest level since November 25.</description>
-      <source url="https://thewest.com.au/business/markets/asian-stocks-near-three-week-low-amid-ai-worries-c-23300455">The West</source>
+      <description>Oracle earnings analysis: questions answered and next catalysts</description>
+      <source url="https://za.investing.com/news/stock-market-news/oracle-earnings-analysis-questions-answered-and-next-catalysts-93CH-4629895">Investing South Africa</source>
     </item>
     <item>
-      <title>Free state AI for the public, Claude for companies: South Korea takes a two-track path</title>
-      <link>https://oracle-university.com/stories/free-state-ai-for-the-public-claude-for-companies-south-korea-takes-a-two-track-path-199f5f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/free-state-ai-for-the-public-claude-for-companies-south-korea-takes-a-two-track-path-199f5f/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:20:44 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>The immediate market effect is likely to be limited, since neither launch comes with disclosed financial terms. But it sharpens the investment picture for Korea&#39;s AI ecosystem. Telecom operators SK Telecom, KT and Kakao are gaining a government-backed role in national AI services, which could suppor</description>
-      <source url="https://investinglive.com/stocks/free-state-ai-for-the-public-claude-for-companies-south-korea-takes-a-two-track-path/">Forexlive</source>
+      <title>Customers Bank and FISPAN Launch Customers Bank Connect to Bring Banking Directly into Clients&#39; ERP Systems</title>
+      <link>https://oracle-university.com/stories/customers-bank-and-fispan-launch-customers-bank-connect-to-bring-banking-directly-into-c-047602/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/customers-bank-and-fispan-launch-customers-bank-connect-to-bring-banking-directly-into-c-047602/</guid>
+      <pubDate>Tue, 15 Dec 2026 20:25:46 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>ONLY AVAILABLE IN PAID PLANS</description>
+      <source url="https://www.finopotamus.com/post/customers-bank-and-fispan-launch-customers-bank-connect-to-bring-banking-directly-into-clients-erp">Finopotamus</source>
     </item>
     <item>
-      <title>In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.</title>
-      <link>https://oracle-university.com/stories/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace-d773e9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace-d773e9/</guid>
-      <pubDate>Tue, 15 Dec 2026 02:19:01 GMT</pubDate>
+      <title>Doubts around Oracle reflect uncertainty across the entire AI trade</title>
+      <link>https://oracle-university.com/stories/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade-39e1a3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade-39e1a3/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:48:44 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Patchwork funding and data center construction hurdles are dogging the indebted hyperscaler.</description>
+      <source url="https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html">Cnbc</source>
+    </item>
+    <item>
+      <title>Oracle Stock Is Back in the AI Game: 4 ETFs Offer Exposure, But Are They Worth the Risk?</title>
+      <link>https://oracle-university.com/stories/oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk-db0f6f/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk-db0f6f/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:46:25 GMT</pubDate>
+      <category>Security</category>
+      <description>Oracle stock’s AI comeback puts four ETFs with 6%+ ORCL exposure in focus. But do their risks outweigh the opportunity?</description>
+      <source url="https://www.benzinga.com/etfs/specialty-etfs/26/12/64179570/oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk">Benzinga</source>
+    </item>
+    <item>
+      <title>Oracle (NYSE:ORCL) Shares Gap Up After Better-Than-Expected Earnings</title>
+      <link>https://oracle-university.com/stories/oracle-nyse-orcl-shares-gap-up-after-better-than-expected-earnings-4b5edc/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-nyse-orcl-shares-gap-up-after-better-than-expected-earnings-4b5edc/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:58:42 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Oracle Corporation (NYSE:ORCL – Get Free Report) shares gapped up before the market opened on Tuesday following a better than expected earnings announcement. The stock had previously closed at $98.60, but opened at $103.03. Oracle shares last traded at $107.5750, with a volume of 28,458,732 shares. </description>
+      <source url="https://www.thelincolnianonline.com/2026/12/15/oracle-nyseorcl-shares-gap-up-after-better-than-expected-earnings.html">The Lincolnian Online</source>
+    </item>
+    <item>
+      <title>Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion</title>
+      <link>https://oracle-university.com/stories/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-b-b15157/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-b-b15157/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:37:51 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Oracle shares rose about 11% after the company beat quarterly earnings and revenue estimates and issued strong guidance. Cloud infrastructure revenue more than doubled to $10 billion, while future contracted revenue reached $638 billion.</description>
+      <source url="https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html">Livemint</source>
+    </item>
+    <item>
+      <title>12 Stocks That Will Go to the Moon According to Reddit</title>
+      <link>https://oracle-university.com/stories/12-stocks-that-will-go-to-the-moon-according-to-reddit-b492ad/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/12-stocks-that-will-go-to-the-moon-according-to-reddit-b492ad/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:14:45 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Retail investors now account for at least 20% of average daily U.S. stock trading volume, roughly double their share before the pandemic, according to the CFA Institute Research and Policy Center. That makes any change in their habits worth watching, and Vanda Research says the habits have changed. </description>
+      <source url="https://www.insidermonkey.com/news/12-stocks-that-will-go-to-the-moon-according-to-reddit-1877510/">Insider Trading</source>
+    </item>
+    <item>
+      <title>Oracle VirtualBox 7.2.24 Released With Fix for Security Issues</title>
+      <link>https://oracle-university.com/stories/oracle-virtualbox-7-2-24-released-with-fix-for-security-issues-eeb96e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-virtualbox-7-2-24-released-with-fix-for-security-issues-eeb96e/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:58:30 GMT</pubDate>
+      <category>Security</category>
+      <description>Oracle released VirtualBox 7.2.24 on December 15, 2026, as a maintenance update for its desktop virtualization software. The release notes list one change: “Security-related fixes.” Oracle’s official download archive contains the new build and its matching Extension Pack. The short changelog does no</description>
+      <source url="https://cybersecuritynews.com/virtualbox-7-2-24-update/">Cybersecuritynews</source>
+    </item>
+    <item>
+      <title>Oracle jumps as cloud growth, funding ease AI worries</title>
+      <link>https://oracle-university.com/stories/oracle-jumps-as-cloud-growth-funding-ease-ai-worries-36593d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-jumps-as-cloud-growth-funding-ease-ai-worries-36593d/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:47:39 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>How is Oracle paying for its surging AI capital spending? Customers, vendors, and shareholders are all picking up a piece of the tab.</description>
-      <source url="https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/">Fool</source>
+      <description>Questions linger over its reliance on OpenAI and how quickly its free cash flow recovers.</description>
+      <source url="https://www.theglobeandmail.com/investing/article-oracle-jumps-as-cloud-growth-funding-ease-ai-worries/">The Globe and Mail</source>
     </item>
     <item>
-      <title>What Oracle (ORCL) Said on Its Q2 Earnings Call</title>
-      <link>https://oracle-university.com/stories/what-oracle-orcl-said-on-its-q2-earnings-call-83f465/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/what-oracle-orcl-said-on-its-q2-earnings-call-83f465/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:42:42 GMT</pubDate>
+      <title>Texas Health Resources buys Oracle’s agentic AI for back-office work</title>
+      <link>https://oracle-university.com/stories/texas-health-resources-buys-oracle-s-agentic-ai-for-back-office-work-c07d65/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/texas-health-resources-buys-oracle-s-agentic-ai-for-back-office-work-c07d65/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:32:02 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Oracle (NYSE:ORCL) reported fiscal second-quarter revenue of $22 billion, up 38% year over year, as the company brought artificial intelligence computing capacity online earlier than expected. The spending behind that expansion contributed to negative free cash flow, while executives maintained that</description>
-      <source url="https://www.tickerreport.com/banking-finance/13694532/what-oracle-orcl-said-on-its-q2-earnings-call.html">Ticker Report</source>
+      <description>Arlington, Texas-based Texas Health Resources has picked Oracle’s Fusion agentic applications to bring AI into its business operations. Oracle CEO Mike Sicilia disclosed the selection on the company’s Dec. 14 earnings call. The system, which has more than 420 locations, made the move during Oracle’s</description>
+      <source url="https://www.beckershospitalreview.com/healthcare-information-technology/ai/texas-health-resources-buys-oracles-agentic-ai-for-back-office-work/">Becker&#39;s Hospital Review</source>
     </item>
     <item>
-      <title>Oracle Cloud Revenue Surges 38% Amid China Deal Replacement</title>
-      <link>https://oracle-university.com/stories/oracle-cloud-revenue-surges-38-amid-china-deal-replacement-be9a39/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-cloud-revenue-surges-38-amid-china-deal-replacement-be9a39/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:31:59 GMT</pubDate>
+      <title>Oracle rises as cloud growth eases funding worries, but AI fears linger</title>
+      <link>https://oracle-university.com/stories/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger-8352b7/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger-8352b7/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:21:37 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Shares of Oracle climbed 5.4% in premarket trading on Tuesday as investors focused on an acceleration in its cloud business and clearer funding plans for its AI build-out, shrugging</description>
+      <source url="https://economictimes.indiatimes.com/tech/technology/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger/articleshow/136764026.cms">The Economic Times</source>
+    </item>
+    <item>
+      <title>Oracle (ORCL) Q2 2027 Earnings Call Transcript</title>
+      <link>https://oracle-university.com/stories/oracle-orcl-q2-2027-earnings-call-transcript-205745/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-orcl-q2-2027-earnings-call-transcript-205745/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:55:52 GMT</pubDate>
       <category>Oracle Cloud</category>
-      <description>Oracle Secures AI Cloud Contracts to Offset U.S. Chip Curbs Impact Oracle reported on Monday that fresh cloud infrastructure agreements have filled the revenue gap left by U.S. export controls blocking Chinese firms from accessing advanced AI semiconductors through overseas data centers. The databas</description>
-      <source url="https://www.thailand-business-news.com/news/345743-oracle-cloud-revenue-surges-38-amid-china-deal-replacement">Thailandbusinessnews</source>
+      <description>Cloud infrastructure surged as AI demand outpaced supply, but free cash flow turned negative.</description>
+      <source url="https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/">Fool</source>
     </item>
     <item>
-      <title>Oracle said it immediately sold Microsoft’s abandoned GPUs</title>
-      <link>https://oracle-university.com/stories/oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-524742/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus-524742/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:27:21 GMT</pubDate>
+      <title>Oracle Stock Jumps 8% As Cloud Revenue Soars 80%. But There&#39;s One Number Worrying Analysts</title>
+      <link>https://oracle-university.com/stories/oracle-stock-jumps-8-as-cloud-revenue-soars-80-but-there-s-one-number-worrying-analysts-b7aa75/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-jumps-8-as-cloud-revenue-soars-80-but-there-s-one-number-worrying-analysts-b7aa75/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:54:26 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Shares of Oracle jumped over 8% after Wall Street&#39;s opened on Tuesday, Dec. 15 after the multinational IT giantreported better-than-expected earnings and revenue for the fiscal second quarter and issued strong guidance for the current period.</description>
+      <source url="https://www.ndtvprofit.com/markets/oracle-share-price-jumps-8-as-cloud-revenue-soars-80-but-theres-one-number-worrying-analysts-12468527">NDTV Profit</source>
+    </item>
+    <item>
+      <title>Hexaware and du Tech Come Together to Provide UAE Customers Access to Sovereign Cloud Infrastructure and Managed Operations</title>
+      <link>https://oracle-university.com/stories/hexaware-and-du-tech-come-together-to-provide-uae-customers-access-to-sovereign-cloud-in-294d6b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/hexaware-and-du-tech-come-together-to-provide-uae-customers-access-to-sovereign-cloud-in-294d6b/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:20:35 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Hexaware Technologies today announced that du Tech, the technology arm and digital services provider of du, has named Hexaware as its partner of choice for managed services and cloud operations. The announcement was made at GITEX GLOBAL 2026, held at the Dubai Exhibition Centre in Expo City Dubai. T</description>
+      <source url="https://cxotoday.com/media-coverage/hexaware-and-du-tech-come-together-to-provide-uae-customers-access-to-sovereign-cloud-infrastructure-and-managed-operations/">Cxotoday</source>
+    </item>
+    <item>
+      <title>Oracle stock price target maintained at $180 by TD Cowen on OCI capacity beat</title>
+      <link>https://oracle-university.com/stories/oracle-stock-price-target-maintained-at-180-by-td-cowen-on-oci-capacity-beat-9f47e3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-price-target-maintained-at-180-by-td-cowen-on-oci-capacity-beat-9f47e3/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:16:10 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Oracle stock price target maintained at $180 by TD Cowen on OCI capacity beat</description>
+      <source url="https://au.investing.com/news/stock-market-news/oracle-stock-price-target-maintained-at-180-by-td-cowen-on-oci-capacity-beat-93CH-4835613">Investing Australia</source>
+    </item>
+    <item>
+      <title>Retesting The Correction Lows</title>
+      <link>https://oracle-university.com/stories/retesting-the-correction-lows-67f2f4/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/retesting-the-correction-lows-67f2f4/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:05:02 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>The bull case for Oracle: cloud infrastructure revenue surged 146% and topped $10 billion, and its $638 billion backlog supports its AI thesis.</description>
+      <source url="https://seekingalpha.com/article/4977939-retesting-the-correction-lows">Seeking Alpha</source>
+    </item>
+    <item>
+      <title>How Oracle became an AI cloud company</title>
+      <link>https://oracle-university.com/stories/how-oracle-became-an-ai-cloud-company-b3bfa9/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/how-oracle-became-an-ai-cloud-company-b3bfa9/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:56:34 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Oracle&#39;s AI cloud shift runs through Cerner, an OpenAI deal, new co-CEOs and Stargate data center sites in Michigan and New Mexico</description>
+      <source url="https://qz.com/how-oracle-became-an-ai-cloud-company">Quartz</source>
+    </item>
+    <item>
+      <title>Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption</title>
+      <link>https://oracle-university.com/stories/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoptio-2e3846/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoptio-2e3846/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:32:38 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Customers gain more choice across eligible Oracle AI and cloud services with one purchasing contract and pricing agreed up front Oracle has introduced Oracle Cloud Universal Credits, a new purchasing model across its AI and cloud portfolio to help customers accelerate AI adoption, simplify procureme</description>
+      <source url="https://cioinfluence.com/cloud/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption/">Cio Influence</source>
+    </item>
+    <item>
+      <title>New Survey Shows 94% of IT Leaders Call PostgreSQL Strategic, With Expertise and Support Key to Enterprise Scale | AAP</title>
+      <link>https://oracle-university.com/stories/new-survey-shows-94-of-it-leaders-call-postgresql-strategic-with-expertise-and-support-k-771ead/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/new-survey-shows-94-of-it-leaders-call-postgresql-strategic-with-expertise-and-support-k-771ead/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:30:37 GMT</pubDate>
       <category>AI &amp; Database</category>
-      <description>Oracle confirmed on Monday during its quarterly earnings conference call that Microsoft had wound down a large contract to use Oracle’s cloud. The announcement confirmed news that was reported by Bloomberg in November. But the database and cloud giant claims to have had the last profitable laugh,…</description>
-      <source url="https://biztoc.com/x/fc2ccedfb3b2cc1a">Biztoc</source>
+      <description>ONLY AVAILABLE IN PAID PLANS</description>
+      <source url="https://aap.com.au/aapreleases/cision20261215ae20021/">Australian Associated Press</source>
     </item>
     <item>
-      <title>Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027</title>
-      <link>https://oracle-university.com/stories/oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8-10-as-it-expe-a41a24/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8-10-as-it-expe-a41a24/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:05:21 GMT</pubDate>
+      <title>Here Comes Santa Claus To Save The Tech Trade</title>
+      <link>https://oracle-university.com/stories/here-comes-santa-claus-to-save-the-tech-trade-a1ea50/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/here-comes-santa-claus-to-save-the-tech-trade-a1ea50/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:16:12 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Oracle Q2 revenue rises 38% to $22 billion and cloud revenue climbs 80% to $14.3 billion, while free cash flow is negative $24.4 billion.</description>
-      <source url="https://seekingalpha.com/news/4682395-oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8_10-plus-as-it">Seeking Alpha</source>
+      <description>The bull case for technology stocks: Oracle&#39;s 80% cloud revenue growth may soothe AI funding fears despite negative $24.4 billion quarterly free cash flow.</description>
+      <source url="https://seekingalpha.com/article/4977921-here-comes-santa-claus-to-save-the-tech-trade">Seeking Alpha</source>
     </item>
     <item>
-      <title>Wall Street Highlights: S&amp;P 500, Nasdaq Slide As Bank Shares Tumble On Worries Over Economy</title>
-      <link>https://oracle-university.com/stories/wall-street-highlights-s-p-500-nasdaq-slide-as-bank-shares-tumble-on-worries-over-econom-ed01ef/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/wall-street-highlights-s-p-500-nasdaq-slide-as-bank-shares-tumble-on-worries-over-econom-ed01ef/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:02:30 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Investors were also focused on earnings from software and cloud computing giant Oracle.</description>
-      <source url="https://www.ndtvprofit.com/markets/wall-street-highlights-s-p-500-nasdaq-slide-as-bank-shares-tumble-on-worries-over-economy-12464806">NDTV Profit</source>
-    </item>
-    <item>
-      <title>Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?</title>
-      <link>https://oracle-university.com/stories/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-127-or-a-value-trap-4aeed0/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-127-or-a-value-trap-4aeed0/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:00:02 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.</description>
-      <source url="https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/">Fool</source>
-    </item>
-    <item>
-      <title>Global Market Today: Asian stocks edge lower on AI jitters, bonds climb</title>
-      <link>https://oracle-university.com/stories/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb-428918/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb-428918/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:49:30 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Asian shares fell despite Oracle’s cloud revenue beating forecasts, as doubts lingered over artificial intelligence spending. Kospi declined, while bonds rallied as investors sought safety amid uncertainty about rates and growth. Oracle shares rose, and analysts said cloud momentum could support tec</description>
-      <source url="https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb/articleshow/136743608.cms">The Economic Times</source>
-    </item>
-    <item>
-      <title>Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out</title>
-      <link>https://oracle-university.com/stories/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-o-57ca15/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-o-57ca15/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:46:47 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Still, Oracle&#39;s remaining performance obligations illustrate the gap between capital expenditures and revenue.</description>
-      <source url="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">Tech Crunch</source>
-    </item>
-    <item>
-      <title>Oracle jumps 1.5% as cloud revenue surges 80%, positive cash flow forecast</title>
-      <link>https://oracle-university.com/stories/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast-b8e494/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast-b8e494/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:30:50 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle jumped 1.5% Monday after the tech giant reported better-than-expected earnings, delivered a strong forecast and predicted a return to positive cash flow soon.</description>
-      <source url="https://nypost.com/2026/12/14/business/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast/">New York Post</source>
-    </item>
-    <item>
-      <title>Oracle Stock Jumps 5% After $2.04 EPS, $22.1B Revenue</title>
-      <link>https://oracle-university.com/stories/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue-e6850f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue-e6850f/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:29:02 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>Oracle stock (NYSE: ORCL) jumped approximately 5% in after-hours trading on Monday, December 14, after the software and cloud infrastructure company reported fiscal second-quarter 2027 earnings that exceeded Wall Street expectations, supported by accelerating demand for artificial intelligence compu</description>
-      <source url="https://smartpeoplemail.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/">Smartpeoplemail</source>
-    </item>
-    <item>
-      <title>Oracle forecasts third-quarter revenue above estimates on AI cloud demand</title>
-      <link>https://oracle-university.com/stories/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand-754ef1/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand-754ef1/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:21:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Dec 14 (Reuters) - Oracle on Monday forecast third-quarter ⁠revenue above Wall Street estimates, suggesting AI cloud demand is holding up after a selloff driven by ⁠worries over delays in infrastructure development.</description>
-      <source url="https://www.thestar.com.my/tech/tech-news/2026/12/15/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand">The Star</source>
-    </item>
-    <item>
-      <title>ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance</title>
-      <link>https://oracle-university.com/stories/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-e9da84/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-e9da84/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:07:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand Yahoo Finance Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC EX-99.1 SEC.gov Oracle beats on earnings and revenue Yahoo Finance Oracle&#39;s contract</description>
-      <source url="https://news.google.com/rss/articles/CBMimAFBVV95cUxPck00ZFlCVjlZNS1EUmZ5ajhlek12OC05QzA5Q21WSUl5QUhFeGdrZFRrLVNIQ01VcnZLM2llSndMNVNBX29vLTBFd21saXZKMkFBZDh3Tm42Tk1seklEYWdKLUR5dkRpa3VLTDFRMGlUcEhQVlo0cVRScHU2Nmg5N29SSjB3TkhzQ2ZFZXA5ZzlEc3gyX0tlYQ?oc=5">Google News</source>
-    </item>
-    <item>
-      <title>Oracle&#39;s next move could rattle more than its own stock</title>
-      <link>https://oracle-university.com/stories/oracle-s-next-move-could-rattle-more-than-its-own-stock-c409b4/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-s-next-move-could-rattle-more-than-its-own-stock-c409b4/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:03:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle reports earnings on Dec. 14 with $169 billion in debt and leases. Here&#39;s what it could mean for Nvidia, Micron, bond funds.</description>
-      <source url="https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock">Thestreet</source>
-    </item>
-    <item>
-      <title>Oracle (NYSE: ORCL) stock rises after Q2 FY2027 earnings beat as cloud revenue surges 80%</title>
-      <link>https://oracle-university.com/stories/oracle-nyse-orcl-stock-rises-after-q2-fy2027-earnings-beat-as-cloud-revenue-surges-80-f844db/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-nyse-orcl-stock-rises-after-q2-fy2027-earnings-beat-as-cloud-revenue-surges-80-f844db/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle Corporation (NYSE: ORCL) reported stronger-than-expected financial results for the second quarter of fiscal 2027 on December 14, 2026, as accelerati</description>
-      <source url="https://www.newsbreak.com/news/5070619666202-oracle-nyse-orcl-stock-rises-after-q2-fy2027-earnings-beat-as-cloud-revenue-surges-80">Newsbreak</source>
-    </item>
-    <item>
-      <title>Oracle Corp (ORCL) (Q2 2027) Earnings Call Highlights: Cloud Infrastructure Revenue Surges 146% ...</title>
-      <link>https://oracle-university.com/stories/oracle-corp-orcl-q2-2027-earnings-call-highlights-cloud-infrastructure-revenue-surges-14-ce5862/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-corp-orcl-q2-2027-earnings-call-highlights-cloud-infrastructure-revenue-surges-14-ce5862/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:44:07 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>Oracle Corp (ORCL) (Q2 2027) Earnings Call Highlights: Cloud Infrastructure Revenue Surges 146% ...</description>
-      <source url="https://ca.investing.com/news/company-news/oracle-corp-orcl-q2-2027-earnings-call-highlights-cloud-infrastructure-revenue-surges-146--5013038">Investing Canada</source>
-    </item>
-    <item>
-      <title>Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat</title>
-      <link>https://oracle-university.com/stories/oracle-s-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat-115df4/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-s-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat-115df4/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:36:13 GMT</pubDate>
+      <title>React Native Database – Choosing the right database for your React Native app</title>
+      <link>https://oracle-university.com/stories/react-native-database-choosing-the-right-database-for-your-react-native-app-d96866/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/react-native-database-choosing-the-right-database-for-your-react-native-app-d96866/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:33:41 GMT</pubDate>
       <category>AI &amp; Database</category>
-      <description>Cloud infrastructure and database giant Oracle Corp. beat expectations on earnings and revenue in its latest quarterly financial results and its guidance was fairly strong too, pushing its stock higher in late trading today. The company reported second-quarter earnings before certain costs such as s</description>
-      <source url="https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/">Siliconangle</source>
+      <description>Learn how to select the right local Database for your React Native Application. A comparison study of Realm, Core Data, SQLite, Async Storage, and PouchDB.</description>
+      <source url="https://www.simform.com/blog/react-native-database-selection-guide/">Simform</source>
     </item>
     <item>
-      <title>Oracle (NYSE:ORCL) Releases Q3 2027 Earnings Guidance</title>
-      <link>https://oracle-university.com/stories/oracle-nyse-orcl-releases-q3-2027-earnings-guidance-cbed0d/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-nyse-orcl-releases-q3-2027-earnings-guidance-cbed0d/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:14:45 GMT</pubDate>
+      <title>Oracle stock price target cut to $150 by Baird on valuation reset</title>
+      <link>https://oracle-university.com/stories/oracle-stock-price-target-cut-to-150-by-baird-on-valuation-reset-644862/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-stock-price-target-cut-to-150-by-baird-on-valuation-reset-644862/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:24:13 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Oracle (NYSE:ORCL – Get Free Report) issued an update on its third quarter 2027 earnings guidance on Monday morning. The company provided earnings per share guidance of 2.030-2.110 for the period, compared to the consensus estimate of 1.950. The company issued revenue guidance of $23.4 billion-$24.1</description>
-      <source url="https://www.watchlistnews.com/oracle-nyseorcl-releases-q3-2027-earnings-guidance/11342739.html">Watch List News</source>
+      <description>Oracle stock price target cut to $150 by Baird on valuation reset</description>
+      <source url="https://ph.investing.com/news/stock-market-news/oracle-stock-price-target-cut-to-150-by-baird-on-valuation-reset-93CH-2753859">Investing Philippines</source>
     </item>
     <item>
-      <title>IT Security News Roundup: 2026-12-14 – Akira ransomware takedown; NemesIIS IIS flaw hits US agencies</title>
-      <link>https://oracle-university.com/stories/it-security-news-roundup-2026-12-14-akira-ransomware-takedown-nemesiis-iis-flaw-hits-us--ba2f9e/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/it-security-news-roundup-2026-12-14-akira-ransomware-takedown-nemesiis-iis-flaw-hits-us--ba2f9e/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:06:00 GMT</pubDate>
-      <category>Security</category>
-      <description>This window was dominated by law enforcement action against ransomware and by exploitation of a critical Microsoft IIS flaw, NemesIIS, which reached U.S.…</description>
-      <source url="https://www.itsecuritynews.info/it-security-news-roundup-2026-12-14-akira-ransomware-takedown-nemesiis-iis-flaw-hits-us-agencies/">It Security News</source>
+      <title>The Return Of Supersonic Air Travel</title>
+      <link>https://oracle-university.com/stories/the-return-of-supersonic-air-travel-7ee6e3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-return-of-supersonic-air-travel-7ee6e3/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:56:09 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Supersonic air travel could return, with flights from New York to Los Angeles taking 3.5 hours and New York to Miami trips under 90 minutes.</description>
+      <source url="https://seekingalpha.com/article/4977900-the-return-of-supersonic-air-travel">Seeking Alpha</source>
     </item>
     <item>
-      <title>Oracle&#39;s Second Chance At Becoming A Major Cloud Provider</title>
-      <link>https://oracle-university.com/stories/oracle-s-second-chance-at-becoming-a-major-cloud-provider-fcc3d6/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-s-second-chance-at-becoming-a-major-cloud-provider-fcc3d6/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:54 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>The bull case for Oracle Corporation: AI data centers could expand its 4% cloud market share, backed by an investment-grade balance sheet.</description>
-      <source url="https://seekingalpha.com/article/4977773-oracle-second-chance-at-becoming-a-major-cloud-provider">Seeking Alpha</source>
-    </item>
-    <item>
-      <title>Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates</title>
-      <link>https://oracle-university.com/stories/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-ecae7a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-ecae7a/</guid>
-      <pubDate>Mon, 14 Dec 2026 22:58:09 GMT</pubDate>
+      <title>Soft UK jobs data pares BoE hike odds</title>
+      <link>https://oracle-university.com/stories/soft-uk-jobs-data-pares-boe-hike-odds-449313/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/soft-uk-jobs-data-pares-boe-hike-odds-449313/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:03:22 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates</description>
-      <source url="https://za.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-4628060">Investing South Africa</source>
+      <description>EU mid-market update: Soft UK jobs data pares BOE hike odds; G20 debates Putin video call; Oracle edges up after detailing who&#39;s funding $225B revenue goal; Nvidia halts permitted China sales; Wells Fargo sees early-2027 Anthropic ARR jump.</description>
+      <source url="https://www.fxstreet.com/analysis/soft-uk-jobs-data-pares-boe-hike-odds-202612151103">Fxstreet</source>
     </item>
     <item>
-      <title>IT Security News Daily Summary 2026-12-14</title>
-      <link>https://oracle-university.com/stories/it-security-news-daily-summary-2026-12-14-c18099/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/it-security-news-daily-summary-2026-12-14-c18099/</guid>
-      <pubDate>Mon, 14 Dec 2026 22:55:29 GMT</pubDate>
-      <category>Security</category>
-      <description>200 posts published today, including: Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized; NSPM-19: What Security Leaders at Federal…</description>
-      <source url="https://www.itsecuritynews.info/it-security-news-daily-summary-2026-12-14/">It Security News</source>
-    </item>
-    <item>
-      <title>What Oracle Just Told Us About The Fate Of AI</title>
-      <link>https://oracle-university.com/stories/what-oracle-just-told-us-about-the-fate-of-ai-15f4c5/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/what-oracle-just-told-us-about-the-fate-of-ai-15f4c5/</guid>
-      <pubDate>Mon, 14 Dec 2026 22:30:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Oracle&#39;s AI business grew revenue 38% and cloud infrastructure 146%; it targets positive free cash flow in H2 fiscal 2028 amid leverage risks.</description>
-      <source url="https://seekingalpha.com/article/4977769-what-oracle-just-told-us-about-the-fate-of-ai">Seeking Alpha</source>
-    </item>
-    <item>
-      <title>US stocks finish lower as AI concerns linger</title>
-      <link>https://oracle-university.com/stories/us-stocks-finish-lower-as-ai-concerns-linger-868efc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/us-stocks-finish-lower-as-ai-concerns-linger-868efc/</guid>
-      <pubDate>Mon, 14 Dec 2026 21:58:24 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Companies linked to artificial intelligence have endured a rollercoaster run in the second half of the year over concerns about extended valuations.</description>
-      <source url="https://www.freemalaysiatoday.com/category/business/2026/12/15/us-stocks-finish-lower-as-ai-concerns-linger">Free Malaysia Today</source>
-    </item>
-    <item>
-      <title>Oracle forecasts Q3 revenue above estimates on AI cloud demand</title>
-      <link>https://oracle-university.com/stories/oracle-forecasts-q3-revenue-above-estimates-on-ai-cloud-demand-31d048/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-forecasts-q3-revenue-above-estimates-on-ai-cloud-demand-31d048/</guid>
-      <pubDate>Mon, 14 Dec 2026 21:31:18 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle forecast revenue above estimates, suggesting AI cloud demand is holding up after a selloff driven by worries over delays in infrastructure development.</description>
-      <source url="https://www.bnnbloomberg.ca/business/company-news/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/">Bnn Bloomberg</source>
-    </item>
-    <item>
-      <title>Oracle Fades Initial Spike As Backlog Unexpectedly Shrinks, CapEx Explodes To Record $31 Billion And Cash Burn Hits $24 Billion</title>
-      <link>https://oracle-university.com/stories/oracle-fades-initial-spike-as-backlog-unexpectedly-shrinks-capex-explodes-to-record-31-b-4299bb/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-fades-initial-spike-as-backlog-unexpectedly-shrinks-capex-explodes-to-record-31-b-4299bb/</guid>
-      <pubDate>Mon, 14 Dec 2026 21:29:30 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle Fades Initial Spike As Backlog Unexpectedly Shrinks, CapEx Explodes To Record $31 Billion And Cash Burn Hits $24 Billion In our preview a few hours ago, we said that since everyone already knew Oracle&#39;s cloud revenue would be up triple digits, only three things would matter tonight: capex, th</description>
-      <source url="https://www.zerohedge.com/markets/oracle-fades-initial-spike-backlog-unexpectedly-shrinks-capex-explodes-record-31-billion">Zerohedge</source>
-    </item>
-    <item>
-      <title>What To Look For When Oracle Reports: Capex, Debt And A Backlog That Is Half OpenAI</title>
-      <link>https://oracle-university.com/stories/what-to-look-for-when-oracle-reports-capex-debt-and-a-backlog-that-is-half-openai-750dd8/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/what-to-look-for-when-oracle-reports-capex-debt-and-a-backlog-that-is-half-openai-750dd8/</guid>
-      <pubDate>Mon, 14 Dec 2026 20:14:19 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>What To Look For When Oracle Reports: Capex, Debt And A Backlog That Is Half OpenAI Three months ago, when Oracle (ORCL) last reported, we summarized the quarter in a headline: &quot;Oracle Rises After Cloud Revenues Beat Thanks To Massive CapEx, Soaring Debt.&quot; We ended that post by observing that, with </description>
-      <source url="https://www.zerohedge.com/markets/what-look-when-oracle-reports-capex-debt-and-backlog-half-openai">Zerohedge</source>
-    </item>
-    <item>
-      <title>Salesforce vs. IBM: Which Tech Stock Is a Better Buy for 2027?</title>
-      <link>https://oracle-university.com/stories/salesforce-vs-ibm-which-tech-stock-is-a-better-buy-for-2027-b08a49/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/salesforce-vs-ibm-which-tech-stock-is-a-better-buy-for-2027-b08a49/</guid>
-      <pubDate>Mon, 14 Dec 2026 18:34:35 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Salesforce&#39;s AI agents and IBM&#39;s hybrid cloud push compete for enterprise budgets, and their valuations differ notably.</description>
-      <source url="https://www.fool.com/coverage/better-buy/2026/12/14/salesforce-vs-ibm-which-tech-stock-is-a-better-buy-for-2027/">Fool</source>
-    </item>
-    <item>
-      <title>MySQL 9.7 vs. PostgreSQL 19: Which Database Should Your Next PHP App Use?</title>
-      <link>https://oracle-university.com/stories/mysql-9-7-vs-postgresql-19-which-database-should-your-next-php-app-use-ec0d1a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/mysql-9-7-vs-postgresql-19-which-database-should-your-next-php-app-use-ec0d1a/</guid>
-      <pubDate>Mon, 14 Dec 2026 18:17:02 GMT</pubDate>
+      <title>dbForge 2026.3 Adds Built-in MCP Servers, Expands AI Capabilities and Introduces PostgreSQL Database Design</title>
+      <link>https://oracle-university.com/stories/dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgres-772058/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgres-772058/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:35:02 GMT</pubDate>
       <category>AI &amp; Database</category>
-      <description>Every PHP developer has been in this meeting. Someone opens a new project, the framework is picked in five minutes, and then the room splits over the database. One side says MySQL because it&#39;s what everyone knows. The other side says Postgres because it can do more. Both sides have a point, and both</description>
-      <source url="https://phparch.com/blog/mysql-97-vs-postgresql-19-which-database-should-your-next-php-app-use">Php Architects</source>
+      <description>The release connects external AI clients to existing database workflows and adds AI-powered code completion, query optimization, and visual design tools.</description>
+      <source url="https://www.einpresswire.com/article/962676888/dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgresql-database-design">Ein Presswire</source>
     </item>
     <item>
-      <title>Can Oracle’s quarterly results restore confidence in the AI sector?</title>
-      <link>https://oracle-university.com/stories/can-oracle-s-quarterly-results-restore-confidence-in-the-ai-sector-d6606f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/can-oracle-s-quarterly-results-restore-confidence-in-the-ai-sector-d6606f/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:27:59 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle is about to publish its financial results for the second quarter of the 2027 financial year. This comes at a difficult time for the company, whose share price has already plunged by almost 50% this year. Oracle is therefore heading for its biggest annual share price decline since 2001. With O</description>
-      <source url="https://www.techcentral.ie/can-oracles-quarterly-results-restore-confidence-in-the-ai-sector/">Techcentral</source>
-    </item>
-    <item>
-      <title>Why I&#39;m Buying Oracle While Others Sell</title>
-      <link>https://oracle-university.com/stories/why-i-m-buying-oracle-while-others-sell-d8e1ac/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/why-i-m-buying-oracle-while-others-sell-d8e1ac/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:23:50 GMT</pubDate>
-      <category>Security</category>
-      <description>Spending, debt, and a heavy reliance on OpenAI have hammered Oracle&#39;s stock, but I think its deep franchise and low valuation make the risk worth taking.</description>
-      <source url="https://www.fool.com/investing/2026/12/14/why-i-m-buying-oracle-while-others-sell/">Fool</source>
+      <title>UPSC CURRENT AFFAIRS – 15 DECEMBER 2026</title>
+      <link>https://oracle-university.com/stories/upsc-current-affairs-15-december-2026-3a80dd/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/upsc-current-affairs-15-december-2026-3a80dd/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:13:38 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>The post UPSC CURRENT AFFAIRS – 15 DECEMBER 2026 appeared first on INSIGHTS IAS - Simplifying UPSC IAS Exam Preparation.</description>
+      <source url="https://www.insightsonindia.com/2026/12/15/upsc-current-affairs-15-december-2026/">Insights Ias - Simplifying Upsc Ias Exam Preparati</source>
     </item>
     <item>
       <title>Publicly Accessible: A Phrase With Consequences</title>
@@ -457,6 +412,51 @@
       <category>Security</category>
       <description>How do all your devices connect and stay safe in the cloud? In this episode, Lois Houston and Nikita Abraham talk with OCI instructors about the basics of how networks work and the simple steps that help protect them. You&#39;ll learn how information gets from one place to another, why tools like switch</description>
       <source url="https://oracleuniversitypodcast.libsyn.com/encore-networking-security-essentials">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Encore: Inside Cloud Networking</title>
+      <link>https://oracle-university.com/stories/encore-inside-cloud-networking-bdb221/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/encore-inside-cloud-networking-bdb221/</guid>
+      <pubDate>Tue, 26 May 2026 11:00:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>In this episode, hosts Lois Houston and Nikita Abraham unpack the basics of cloud networking and the Domain Name System (DNS). You&#39;ll learn how local and virtual networks connect our devices, and how DNS seamlessly translates familiar names like oracle.com into addresses computers understand. Cloud </description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/encore-inside-cloud-networking">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Vector AI Supporting Features: What&#39;s New in Oracle Exadata and GoldenGate</title>
+      <link>https://oracle-university.com/stories/vector-ai-supporting-features-what-s-new-in-oracle-exadata-and-goldengate-c72e11/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/vector-ai-supporting-features-what-s-new-in-oracle-exadata-and-goldengate-c72e11/</guid>
+      <pubDate>Wed, 22 Apr 2026 16:29:45 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Hosts Lois Houston and Nikita Abraham are joined by Brent Dayley, Senior Principal APEX and Apps Dev Instructor, to explore the latest vector AI supporting features in Oracle Exadata and GoldenGate 23ai. The conversation begins with an overview of Exadata&#39;s capabilities and then shifts to how Golden</description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/vector-ai-supporting-features-whats-new-in-oracle-exadata-and-goldengate">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>RAG with Oracle AI Vector Search and OCI Generative AI: Python and PL/SQL Approaches</title>
+      <link>https://oracle-university.com/stories/rag-with-oracle-ai-vector-search-and-oci-generative-ai-python-and-pl-sql-approaches-ff14f5/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/rag-with-oracle-ai-vector-search-and-oci-generative-ai-python-and-pl-sql-approaches-ff14f5/</guid>
+      <pubDate>Tue, 14 Apr 2026 11:00:00 GMT</pubDate>
+      <category>Training &amp; Certification</category>
+      <description>In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham are joined by Brent Dayley, Senior Principal APEX &amp; Apps Dev Instructor. Together, they explore how to implement Retrieval Augmented Generation (RAG) using Oracle AI Vector Search and OCI Generative AI. Brent wal</description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/rag-with-oracle-ai-vector-search-and-oci-generative-ai-python-and-plsql-approaches">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Retrieval Augmented Generation (RAG)</title>
+      <link>https://oracle-university.com/stories/retrieval-augmented-generation-rag-ebb55a/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/retrieval-augmented-generation-rag-ebb55a/</guid>
+      <pubDate>Tue, 07 Apr 2026 11:00:00 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Join hosts Lois Houston and Nikita Abraham as they explore one of the most exciting innovations in enterprise AI: Retrieval Augmented Generation (RAG) powered by Oracle AI Vector Search. In this episode, Senior Principal APEX &amp; Apps Dev Instructor Brent Dayley walks through the fundamentals of RAG, </description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/retrieval-augmented-generation-rag">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Inside Oracle AI Vector Search: Indexes, Metrics, and Best Practices</title>
+      <link>https://oracle-university.com/stories/inside-oracle-ai-vector-search-indexes-metrics-and-best-practices-a2db71/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/inside-oracle-ai-vector-search-indexes-metrics-and-best-practices-a2db71/</guid>
+      <pubDate>Tue, 31 Mar 2026 11:00:00 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Go deeper into Oracle AI Vector Search as hosts Lois Houston and Nikita Abraham, along with Senior Principal APEX &amp; Apps Dev Instructor Brent Dayley, break down how vector indexes, memory requirements, and similarity metrics make fast, powerful semantic search possible in Oracle Database 23ai. Learn</description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/inside-oracle-ai-vector-search-indexes-metrics-and-best-practices">Oracle University Podcast</source>
     </item>
   </channel>
 </rss>
