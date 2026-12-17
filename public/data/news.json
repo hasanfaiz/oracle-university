@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:15:08.513Z",
+  "generatedAt": "2026-12-17T01:29:11.021Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -20,35 +20,7 @@
       "tags": [
         "Multicloud"
       ],
-      "priority": 61
-    },
-    {
-      "id": "e706daa27a9429b8",
-      "slug": "we-have-a-backup-right-893cfe",
-      "title": "We Have a Backup… Right?",
-      "dek": "The system is down, the team has backups—and nobody knows when they last tested a restore. In this special Cloud episode of Oracle Academy Tech Chat, we explore the difference between keeping a copy and recovering a working service. Discover why restore testing, clear ownership, recovery instruction",
-      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/we-have-a-backup-right",
-      "source": "Oracle Academy Tech Chat",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S5E13_master.mp3?dest-id=3949203",
-      "publishedAt": "2026-12-15T21:03:51.000Z",
-      "topic": "Training & Certification",
-      "tags": [],
-      "priority": 49
-    },
-    {
-      "id": "7f4df3281a1b313b",
-      "slug": "oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-edd6ee",
-      "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
-      "dek": "",
-      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
-      "source": "Oracle Investor Relations News",
-      "sourceType": "official",
-      "image": "",
-      "publishedAt": "2026-12-14T21:05:00.000Z",
-      "topic": "Business & Earnings",
-      "tags": [],
-      "priority": 47
+      "priority": 51
     },
     {
       "id": "cf6bfb683f0c43d1",
@@ -83,506 +55,589 @@
       "priority": 46
     },
     {
-      "id": "90fba713e6078743",
-      "slug": "stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady-4a9568",
-      "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-      "dek": "Stocks slumped again on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates. The S&P 500 index fell 1.3% Tuesday. The Dow Jones Industrial Average fell 786 points, or 1.6%. The Nasdaq composite dropped 0.9%. Nvidia, Apple ",
-      "url": "https://www.local10.com/news/2026/12/15/stocks-waver-on-wall-street-as-big-tech-remains-unsteady-following-mondays-slide/",
-      "source": "Local 10 News",
-      "sourceType": "external",
-      "image": "https://www.local10.com/resizer/v2/R3ENQTNZLUZAXDNSW6WX3R7ESQ.jpg?auth=192dbf76f81ffa4afbee06f53dc0e4d4d0f6bafa5f9d916923290d2e4298098f&smart=true&width=1200&height=900",
-      "publishedAt": "2026-12-15T21:07:43.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "chris zaccarelli"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "b327cbfe73cc3c44",
-      "slug": "oracle-beats-q2-expectations-what-are-analysts-saying-about-orcl-stock-e2c78c",
-      "title": "Oracle Beats Q2 Expectations: What Are Analysts Saying About ORCL Stock?",
-      "dek": "reported better-than-expected results for the second quarter of Fiscal 2027, driven by strong demand for its cloud and AI services. Revenue rose 37.6% year-over-year to $22.09 billion, beating Wall Street's estimate of $21.32 billion. Adjusted earnings also beat expectations, coming in at $2.04…",
-      "url": "https://biztoc.com/x/abd2a1276ff152b1",
-      "source": "Biztoc",
-      "sourceType": "external",
-      "image": "https://cdn.biztoc.com/abd2a1276ff152b1_s.webp",
-      "publishedAt": "2026-12-15T21:06:18.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "aggregator",
-        "media",
-        "breaking news",
-        "curation",
-        "news"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "57483de158ab583f",
-      "slug": "oracle-bond-yields-retreat-from-record-as-earnings-ease-credit-fears-af18de",
-      "title": "Oracle Bond Yields Retreat From Record as Earnings Ease Credit Fears",
-      "dek": "Oracle bonds recover as strong cloud growth and a detailed AI funding plan ease concerns over debt and cash flow.",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64186196/oracle-bond-yields-retreat",
-      "source": "Benzinga",
-      "sourceType": "external",
-      "image": "https://cdn.benzinga.com/files/images/story/2026/12/15/Warsaw--Poland--28-September-2018--Sign-.jpg?crop=600:400,smart&optimize=medium",
-      "publishedAt": "2026-12-15T20:47:42.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "tech stocks",
-        "bonds",
-        "data centers",
-        "debt",
-        "markets"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "3c42ec99449557c7",
-      "slug": "oracle-earnings-analysis-questions-answered-and-next-catalysts-05ef43",
-      "title": "Oracle earnings analysis: questions answered and next catalysts",
-      "dek": "Oracle earnings analysis: questions answered and next catalysts",
-      "url": "https://za.investing.com/news/stock-market-news/oracle-earnings-analysis-questions-answered-and-next-catalysts-93CH-4629895",
-      "source": "Investing South Africa",
-      "sourceType": "external",
-      "image": "https://content-media.investing.com/news/oracle_2_M_1440048709.jpg",
-      "publishedAt": "2026-12-15T20:30:10.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "Earnings"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "eb8c822190074973",
-      "slug": "customers-bank-and-fispan-launch-customers-bank-connect-to-bring-banking-directly-into-c-047602",
-      "title": "Customers Bank and FISPAN Launch Customers Bank Connect to Bring Banking Directly into Clients' ERP Systems",
+      "id": "3e5b824eb2f922c7",
+      "slug": "bettendorf-iowa-expands-oracle-netsuite-use-to-utility-billing-73a3e0",
+      "title": "Bettendorf, Iowa expands Oracle NetSuite use to utility billing",
       "dek": "ONLY AVAILABLE IN PAID PLANS",
-      "url": "https://www.finopotamus.com/post/customers-bank-and-fispan-launch-customers-bank-connect-to-bring-banking-directly-into-clients-erp",
-      "source": "Finopotamus",
+      "url": "https://ng.investing.com/news/stock-market-news/bettendorf-iowa-expands-oracle-netsuite-use-to-utility-billing-93CH-2864033",
+      "source": "Investing Nigeria",
       "sourceType": "external",
-      "image": "https://static.wixstatic.com/media/99f771_f16f6eaba0f5463e8d378aa6415a370f~mv2.jpg/v1/fit/w_600,h_335,al_c,q_80/file.png",
-      "publishedAt": "2026-12-15T20:25:46.000Z",
+      "image": "https://content-media.investing.com/news/LYNXMPEB5G1C7_M.jpg",
+      "publishedAt": "2026-12-16T13:26:14.000Z",
       "topic": "Applications & NetSuite",
       "tags": [
-        "press room"
+        "NetSuite"
       ],
       "priority": 43
     },
     {
-      "id": "e9ec40ab7fa84426",
-      "slug": "doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade-39e1a3",
-      "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-      "dek": "Patchwork funding and data center construction hurdles are dogging the indebted hyperscaler.",
-      "url": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
-      "source": "Cnbc",
+      "id": "bba934eac840c140",
+      "slug": "oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoptio-3c92e4",
+      "title": "Oracle introduces Oracle Cloud Universal Credits to help customers accelerate AI adoption",
+      "dek": "Customers gain more choice across eligible Oracle AI and cloud services with one purchasing contract and pricing agreed up front",
+      "url": "https://www.zawya.com/en/press-release/companies-news/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption-2993599",
+      "source": "Zawya",
       "sourceType": "external",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571115-1797357709809-gettyimages-2234723365-_73a3279_vmdxbuid.jpeg?v=1797357753&w=1200&h=675",
-      "publishedAt": "2026-12-15T18:48:44.000Z",
+      "image": "https://media.lseg-dw.gcpp.io/prod/images/gm_preview/b6e52540e4ec-oraclehq-jpg.webp",
+      "publishedAt": "2026-12-16T13:25:20.000Z",
       "topic": "Oracle Cloud",
       "tags": [
-        "investment strategy",
-        "invesco qqq trust",
-        "wisdomtree cloud computing fund",
-        "premium",
-        "cnbc",
-        "stocks"
+        "technology"
       ],
-      "priority": 41
+      "priority": 43
     },
     {
-      "id": "e128b0ac3cd06f77",
-      "slug": "oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk-db0f6f",
-      "title": "Oracle Stock Is Back in the AI Game: 4 ETFs Offer Exposure, But Are They Worth the Risk?",
-      "dek": "Oracle stock’s AI comeback puts four ETFs with 6%+ ORCL exposure in focus. But do their risks outweigh the opportunity?",
-      "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64179570/oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk",
-      "source": "Benzinga",
+      "id": "4a2dab3dcdee5d80",
+      "slug": "financial-and-healthcare-infrastructure-at-risk-due-to-security-flaw-c7016a",
+      "title": "Financial and healthcare infrastructure at risk due to security flaw",
+      "dek": "Financial and healthcare infrastructure around the world, including in Iceland, uses the Oracle database system in which a serious security flaw was discovered yesterday.",
+      "url": "https://www.ruv.is/english/2026-12-16-financial-and-healthcare-infrastructure-at-risk-due-to-security-flaw-496151/",
+      "source": "Rúv.is",
       "sourceType": "external",
-      "image": "https://cdn.benzinga.com/files/images/story/2026/12/15/Austin--Tx--Usa---Apr-11--2025-Oracle-Si.jpg?crop=600:400,smart&optimize=medium",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
+      "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0lNR18xMjYzXzVDM0Vua0ouSlBHIiwgImVkaXRzIjogeyJ0b0Zvcm1hdCI6ICJqcGVnIiwgImpwZWciOiB7InF1YWxpdHkiOiA2MH0sICJyZXNpemUiOiB7IndpZHRoIjogIjE2MDAiLCAiZml0IjogImNvdmVyIiwgImhlaWdodCI6ICI5MDAifX19",
+      "publishedAt": "2026-12-16T13:21:28.000Z",
       "topic": "Security",
       "tags": [
-        "top stories",
-        "specialty etfs",
-        "etfs",
-        "ai",
-        "oracle"
+        "Oracle Database",
+        "Security"
       ],
-      "priority": 41
+      "priority": 43
     },
     {
-      "id": "ca7b6f6d676b3b0e",
-      "slug": "oracle-nyse-orcl-shares-gap-up-after-better-than-expected-earnings-4b5edc",
-      "title": "Oracle (NYSE:ORCL) Shares Gap Up After Better-Than-Expected Earnings",
-      "dek": "Oracle Corporation (NYSE:ORCL – Get Free Report) shares gapped up before the market opened on Tuesday following a better than expected earnings announcement. The stock had previously closed at $98.60, but opened at $103.03. Oracle shares last traded at $107.5750, with a volume of 28,458,732 shares. ",
-      "url": "https://www.thelincolnianonline.com/2026/12/15/oracle-nyseorcl-shares-gap-up-after-better-than-expected-earnings.html",
-      "source": "The Lincolnian Online",
+      "id": "1c8921cca976d9a4",
+      "slug": "oracle-to-refund-13-3-billion-after-us-tightens-rules-on-chinese-ai-labs-using-nvidia-ch-89dcdf",
+      "title": "Oracle to refund $13.3 billion after US tightens rules on Chinese AI labs using Nvidia chips abroad; asked if Chinese firms use Oracle's GPUs, co-founder Larry Ellison told US lawmakers: I don't know the...",
+      "dek": "Oracle will refund about $13.3 billion in customer pre-payments after dropping data centre deals hit by a new US export rule that curbs Chinese AI labs' use of Nvidia chips abroad. The disclosure comes days after co-founder Larry Ellison told US lawmakers he did not know whether Chinese firms use Or",
+      "url": "https://timesofindia.indiatimes.com/technology/technology-news/oracle-to-refund-13-3-billion-after-us-tightens-rules-on-chinese-ai-labs-using-nvidia-chips-abroad-asked-if-chinese-firms-use-oracles-gpus-co-founder-larry-ellison-told-us-lawmakers-i-dont-know-the-/articleshow/136792254.cms",
+      "source": "The Times Of India",
       "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/oracle-co-logo-1200x675.png?v=20221020143405",
-      "publishedAt": "2026-12-15T17:58:42.000Z",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136792302/136792302.jpg",
+      "publishedAt": "2026-12-16T13:16:30.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "oracle data centre contracts",
+        "chinese ai companies using nvidia chips abroad",
+        "us export rules on ai chips",
+        "nvidia",
+        "nvidia ai chips southeast asia data centres",
+        "oracle $13.3 billion customer refunds"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "72049dd485c1ff82",
+      "slug": "micron-technology-stock-is-surging-wednesday-what-s-going-on-61a385",
+      "title": "Micron Technology Stock Is Surging Wednesday: What's Going On?",
+      "dek": "Micron stock jumps nearly 5% premarket as Oracle's cloud results lift AI sentiment ahead of Thursday's Q1 earnings.",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64198809/micron-technology-stock-is-surging-wednesday-whats-going-on",
+      "source": "Benzinga",
+      "sourceType": "external",
+      "image": "https://cdn.benzinga.com/files/images/story/2026/12/16/Micron.jpg?crop=600:400,smart&optimize=medium",
+      "publishedAt": "2026-12-16T13:12:41.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "price articles",
-        "stocks"
+        "benzai",
+        "movers",
+        "media",
+        "tech",
+        "why it's moving"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "2c6db3948d934b2b",
+      "slug": "how-much-does-oracle-actually-depend-on-nvidia-50f631",
+      "title": "How much does Oracle actually depend on Nvidia?",
+      "dek": "ONLY AVAILABLE IN PAID PLANS",
+      "url": "https://za.investing.com/news/stock-market-news/how-much-does-oracle-actually-depend-on-nvidia-4631525",
+      "source": "Investing South Africa",
+      "sourceType": "external",
+      "image": "https://content-media.investing.com/news/LYNXMPEB070YD_M.jpg",
+      "publishedAt": "2026-12-16T13:12:13.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [],
+      "priority": 43
+    },
+    {
+      "id": "20942d96227a7c78",
+      "slug": "oracle-patches-797-vulnerabilities-with-december-2026-cspu-4485a2",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "dek": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "source": "Securityweek",
+      "sourceType": "external",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/10/Oracle.jpeg",
+      "publishedAt": "2026-12-16T13:05:45.000Z",
+      "topic": "Security",
+      "tags": [
+        "vulnerabilities",
+        "patches",
+        "vulnerability",
+        "oracle cspu",
+        "oracle"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "7643654f9fe43026",
+      "slug": "24-year-old-oracle-database-flaw-lets-hackers-execute-malicious-code-without-authenticat-66817d",
+      "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Malicious Code Without Authentication",
+      "dek": "Oracle has addressed a 24-year-old vulnerability that lets remote attackers execute operating system commands without a database account or password. This…",
+      "url": "https://www.itsecuritynews.info/24-year-old-oracle-database-flaw-lets-hackers-execute-malicious-code-without-authentication/",
+      "source": "It Security News",
+      "sourceType": "external",
+      "image": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/cropped-cropped-itsecuritynews-512x512-1.webp",
+      "publishedAt": "2026-12-16T13:04:42.000Z",
+      "topic": "Security",
+      "tags": [
+        "en"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "d3c5d31b430a1578",
+      "slug": "nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-db163c",
+      "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+      "dek": "Chip stocks lead a bounce after the Dow and Nasdaq erased their 2026 gains.",
+      "url": "https://ca.finance.yahoo.com/news/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
+      "source": "Yahoo! News",
+      "sourceType": "external",
+      "image": "https://s.yimg.com/lo/mysterio/api/fd1d4784fcea73f291e8b45e9920cdc627c77ac06597ab8d312d98e1f72c4236/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e3e4590-9919-4f7d-b503-a0c030195791",
+      "publishedAt": "2026-12-16T13:02:25.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "investment tools",
+        "business news",
+        "mortgage",
+        "suze orman",
+        "quote",
+        "mutual funds"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "485389b43e22c08d",
+      "slug": "european-shares-retreat-as-ai-doubts-linger-dollar-firms-724fec",
+      "title": "European shares retreat as AI doubts linger, dollar firms",
+      "dek": "EUROPEAN shares slipped on Tuesday as Oracle's earnings failed to ease broader concerns over AI, while Nvidia's pullback in China further clouded the sector's outlook, driving investors towards the safety of the dollar and US Treasuries.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/16/european-sharesretreat-as-ai-doubts-linger-dollar-firms",
+      "source": "The Star",
+      "sourceType": "external",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/16/4265453.jpg",
+      "publishedAt": "2026-12-16T13:01:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "msci",
+        "oil",
+        "dax",
+        "europe",
+        "equity",
+        "ai"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "e39ae4a16c8d5342",
+      "slug": "re-marketing-marketing-cloud-how-salesforce-plans-to-breathe-ai-enabled-life-into-its-ma-70587e",
+      "title": "Re-marketing Marketing Cloud - how Salesforce plans to breathe AI-enabled life into its Marketing play",
+      "dek": "Marketing Cloud has seemed like a somewhat overlooked member of the Salesforce family of late, but that might be about to change in 2027 as the firm turns to a tried-and-tested 'buy in, build' out strategy.",
+      "url": "https://diginomica.com/re-marketing-marketing-cloud-how-salesforce-plans-breathe-ai-enabled-life-its-marketing-play",
+      "source": "Diginomica",
+      "sourceType": "external",
+      "image": "https://diginomica.com/sites/default/files/images/2025-03/graph-752712_640.jpg",
+      "publishedAt": "2026-12-16T13:00:01.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "digital and content marketing",
+        "crm and customer experience",
+        "agentic ai",
+        "sales and revops"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "4330d3cbb324f3dc",
+      "slug": "critical-oracle-security-flaw-threatens-icelandic-infrastructure-d8bfb2",
+      "title": "Critical Oracle security flaw threatens Icelandic infrastructure",
+      "dek": "Cybersecurity company Syndis is urging all companies and institutions operating Oracle databases to update them without delay due to a serious security flaw that has gone undetected in Oracle’s database software for 24 years.",
+      "url": "https://www.mbl.is/english/news/2026/12/16/critical_oracle_security_flaw_threatens_icelandic_i/",
+      "source": "Fréttir Mbl",
+      "sourceType": "external",
+      "image": "https://c.arvakur.is/m2/KI3yy1EWCfaJzPQeNDN0YOHqOuk=/fit-in/1200x1200/frimg/1/22/98/1229878.jpg",
+      "publishedAt": "2026-12-16T12:42:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "iceland monitor"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "4d76dc55f9a6a19f",
+      "slug": "nvidia-down-50-from-peak-507a32",
+      "title": "Nvidia Down 50% From Peak",
+      "dek": "Nvidia shares are down 50% from their peak as Jensen Huang's affairs and congressional probes dent investor confidence.",
+      "url": "https://seekingalpha.com/article/4978223-nvidia-down-50-percent-from-peak",
+      "source": "Seeking Alpha",
+      "sourceType": "external",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2308654906/image_2308654906.jpg?io=getty-c-w1280",
+      "publishedAt": "2026-12-16T12:30:34.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "wall street breakfast"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "e8a00c2e83e9dca2",
+      "slug": "oracle-unveils-cloud-universal-credits-to-simplify-ai-adoption-and-procurement-235746",
+      "title": "Oracle Unveils Cloud Universal Credits to Simplify AI Adoption and Procurement",
+      "dek": "Oracle Cloud Universal Credits simplifies cloud procurement with flexible access to Oracle AI, infrastructure, and applications, helping small businesses accelerate AI adoption.",
+      "url": "https://smallbiztrends.com/oracle-unveils-cloud-universal-credits-to-simplify-ai-adoption-and-procurement/",
+      "source": "Small Business Trends",
+      "sourceType": "external",
+      "image": "https://media.smallbiztrends.com/2026/12/oracle-news-oracle-unveils-cloud-universal-credits-to-simplify-ai-adoption-and-procurement-100x100.jpg",
+      "publishedAt": "2026-12-16T12:19:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "small business news",
+        "oracle news"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "2cfdbc9a66c386cc",
+      "slug": "broadcom-s-truesource-brings-continuous-security-to-the-open-source-data-engines-enterpr-eca57f",
+      "title": "Broadcom's TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production",
+      "dek": "Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software solutions, today announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, D.",
+      "url": "https://investingnews.com/broadcom-s-truesource-brings-continuous-security-to-the-open-source-data-engines-enterprises-run-in-production/",
+      "source": "Investing News Network (inn)",
+      "sourceType": "external",
+      "image": "https://investingnews.com/media-library/image.gif?id=31856534&width=1200",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "nasdaq-avgo",
+        "avgo"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "888eed1ccaf3f8ce",
+      "slug": "ai-investment-nearly-doubled-this-year-investors-are-bracing-for-a-slowdown-in-2027-dba0ac",
+      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027",
+      "dek": "Analysts forecast slower capex growth next year as hyperscalers grapple with political pushback and investor skepticism.",
+      "url": "https://www.morningstar.com/markets/ai-investment-nearly-doubled-this-year-investors-are-bracing-slowdown-2027",
+      "source": "Morningstar",
+      "sourceType": "external",
+      "image": "https://media.morningstar.com/resizer/v2/A55H2URLGFDEHN7RZWXKWGB5HQ.png?auth=b76f3797492abafad436f73bb85938c3b6fde492e57883f3fadd190c7ed0c3d5&smart=true&height=500",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "AI"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "a21a575e93769dbe",
+      "slug": "oracle-simplifies-ai-pricing-in-customer-adoption-drive-5d083d",
+      "title": "Oracle simplifies AI pricing in customer adoption drive",
+      "dek": "The company hopes to simplify pricing and give enterprises a clearer long-term picture of costs",
+      "url": "https://www.itpro.com/it-infrastructure/cloud-services/oracle-simplifies-ai-pricing-in-customer-adoption-drive",
+      "source": "Itpro",
+      "sourceType": "external",
+      "image": "https://cdn.mos.cms.futurecdn.net/8g6KKFY8pBLAecvMqHUmqV-1920-80.jpg",
+      "publishedAt": "2026-12-16T11:55:58.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "cloud platforms",
+        "cloud services",
+        "artificial intelligence",
+        "it infrastructure",
+        "cloud management"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "69f09ba12c7dda7b",
+      "slug": "identity-and-access-management-iam-market-to-grow-at-14-4-cagr-through-2033-zero-trust-s-7a3b71",
+      "title": "Identity and Access Management (IAM) Market to Grow at 14.4% CAGR Through 2033; Zero-Trust Security Adoption, Cloud Migration and AI-Driven Identity Governance Accelerate Market Expansion - Key Players: SailPoint, Ping Identity, Oracle",
+      "dek": "The Global Identity and Access Management (IAM) Market reached US$ 21,280.5 million in 2025 and is projected to reach US$ 62,720.8 million by 2033, growing at a CAGR of 14.4% during 2026-2033. Market growth is driven by increasing cybersecurity threats,",
+      "url": "https://www.openpr.com/news/4717750/identity-and-access-management-iam-market-to-grow-at-14-4-cagr",
+      "source": "Openpr.com",
+      "sourceType": "external",
+      "image": "https://cdn.open-pr.com/L/c/Lc16589210_k.jpg",
+      "publishedAt": "2026-12-16T11:42:07.000Z",
+      "topic": "Security",
+      "tags": [
+        "new media & software",
+        "it"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "7f4df3281a1b313b",
+      "slug": "oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-edd6ee",
+      "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+      "dek": "",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+      "source": "Oracle Investor Relations News",
+      "sourceType": "official",
+      "image": "",
+      "publishedAt": "2026-12-14T21:05:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [],
+      "priority": 42
+    },
+    {
+      "id": "3c9d8b53317a97a0",
+      "slug": "artificial-intelligence-in-construction-market-to-reach-us-36-86-billion-by-2033-procore-98f864",
+      "title": "Artificial Intelligence in Construction Market to Reach US$ 36.86 Billion by 2033; Procore Agrees to Acquire DroneDeploy for Approximately US$ 845 Million to Expand AI-Powered Jobsite Intelligence - Key Players: Procore, NVIDIA, Autodesk",
+      "dek": "The Global Artificial Intelligence (AI) in Construction Market reached US$ 1.43 billion in 2025 and is projected to reach US$ 36.86 billion by 2033, growing at a CAGR of 33.7% during 2026-2033. Market expansion is being driven by increasing investments",
+      "url": "https://www.openpr.com/news/4717618/artificial-intelligence-in-construction-market-to-reach-us",
+      "source": "Openpr.com",
+      "sourceType": "external",
+      "image": "https://cdn.open-pr.com/L/c/Lc16656346_k.jpg",
+      "publishedAt": "2026-12-16T10:13:13.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "advertising",
+        "marketing research",
+        "media consulting"
       ],
       "priority": 41
     },
     {
-      "id": "32f8c277514de550",
-      "slug": "oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-b-b15157",
-      "title": "Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion",
-      "dek": "Oracle shares rose about 11% after the company beat quarterly earnings and revenue estimates and issued strong guidance. Cloud infrastructure revenue more than doubled to $10 billion, while future contracted revenue reached $638 billion.",
-      "url": "https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html",
-      "source": "Livemint",
+      "id": "51769abefa6e6d6c",
+      "slug": "it-security-news-hourly-summary-2026-12-16-11h-gift-card-outages-leave-some-families-una-35deb8",
+      "title": "IT Security News Hourly Summary 2026-12-16 11h : Gift card outages leave some families unable to pay for groceries and 34 more posts",
+      "dek": "35 posts published in the last hour, including: Gift card outages leave some families unable to pay for groceries; Leaving StrongDM? What to Check and How…",
+      "url": "https://www.itsecuritynews.info/it-security-news-hourly-summary-2026-12-16-11h-gift-card-outages-leave-some-families-unable-to-pay-for-groceries-and-34-more-posts/",
+      "source": "It Security News",
       "sourceType": "external",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Oracle_jump_1797352236423_Dwrl_1797352251411_Jpsh_9b7b4984-4e45-43f2-8aaf-e71d5076da97_AjGK.png",
-      "publishedAt": "2026-12-15T16:37:51.000Z",
-      "topic": "Oracle Cloud",
+      "image": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/itsecuritynews-512x512-1.webp",
+      "publishedAt": "2026-12-16T10:00:16.000Z",
+      "topic": "Security",
       "tags": [
-        "Earnings"
+        "predator spyware",
+        "oracle database",
+        "2026-12-16",
+        "vite",
+        "akira ransomware",
+        "hourly summary"
       ],
       "priority": 40
     },
     {
-      "id": "17a4e8dd4b13b957",
-      "slug": "12-stocks-that-will-go-to-the-moon-according-to-reddit-b492ad",
-      "title": "12 Stocks That Will Go to the Moon According to Reddit",
-      "dek": "Retail investors now account for at least 20% of average daily U.S. stock trading volume, roughly double their share before the pandemic, according to the CFA Institute Research and Policy Center. That makes any change in their habits worth watching, and Vanda Research says the habits have changed. ",
-      "url": "https://www.insidermonkey.com/news/12-stocks-that-will-go-to-the-moon-according-to-reddit-1877510/",
-      "source": "Insider Trading",
+      "id": "288d479b73431b34",
+      "slug": "mohammed-bin-rashid-housing-establishment-builds-a-unified-cloud-and-ai-ready-foundation-cdd54c",
+      "title": "Mohammed Bin Rashid Housing Establishment builds a unified cloud and AI-ready foundation for citizen services with Cloud4C, part of Capgemini",
+      "dek": "Mohammed Bin Rashid Housing Establishment builds a unified cloud and AI-ready foundation for citizen services with Cloud4C, part of Capgemini The modernization of MBRHE's ISKAN platform is designed...",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70399250-mohammed-bin-rashid-housing-establishment-builds-a-unified-cloud-and-ai-ready-foundation-for-citizen-services-with-cloud4c-part-of-capgemini-008.htm",
+      "source": "Finanznachrichten.de",
       "sourceType": "external",
-      "image": "https://d2w7kw43nye0pi.cloudfront.net/oKLnZKlQNpyADYXPERitXbEFoa-HO-gWJQOgGzjJtqw/resize:fit:1456:816:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2023/12/15073905/HRZN-insidermonkey-1702643943101.jpg",
-      "publishedAt": "2026-12-15T16:14:45.000Z",
-      "topic": "Business & Earnings",
+      "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=EN20869&Transmission_Id=202612160300PR_NEWS_EURO_ND__EN20869&DateId=20261216",
+      "publishedAt": "2026-12-16T08:06:00.000Z",
+      "topic": "Oracle Ecosystem",
       "tags": [
-        "headline",
-        "hedge funds",
-        "nyse:orcl",
-        "nasdaq:mstr",
-        "nasdaq:spcx",
-        "nasdaq:mu"
+        "part",
+        "capgemini",
+        "ready",
+        "cloud",
+        "rashid",
+        "mohammed"
       ],
       "priority": 39
     },
     {
-      "id": "cdee2df970937ad8",
-      "slug": "oracle-virtualbox-7-2-24-released-with-fix-for-security-issues-eeb96e",
-      "title": "Oracle VirtualBox 7.2.24 Released With Fix for Security Issues",
-      "dek": "Oracle released VirtualBox 7.2.24 on December 15, 2026, as a maintenance update for its desktop virtualization software. The release notes list one change: “Security-related fixes.” Oracle’s official download archive contains the new build and its matching Extension Pack. The short changelog does no",
-      "url": "https://cybersecuritynews.com/virtualbox-7-2-24-update/",
+      "id": "e5b3843339fe1a89",
+      "slug": "24-year-old-oracle-database-flaw-lets-hackers-execute-code-without-logging-in-1acea2",
+      "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Code Without Logging In",
+      "dek": "Oracle has patched a critical Oracle Database flaw that can let a remote attacker run operating system commands without a database username or password. Researchers at Xint named the flaw Oracle24Shell after tracing it to Oracle Database 9.2.0.1, released in 2002. The team demonstrated code executio",
+      "url": "https://cybersecuritynews.com/24-year-old-oracle-database-flaw/",
       "source": "Cybersecuritynews",
       "sourceType": "external",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Oracle-VirtualBox-7.2.24-Fixes-Security-Issues.webp",
-      "publishedAt": "2026-12-15T15:58:30.000Z",
-      "topic": "Security",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/24-Year-Old-Oracle-Database-Flaw-Lets-Hackers-Execute-Code-Without-Logging-In.webp",
+      "publishedAt": "2026-12-16T07:55:08.000Z",
+      "topic": "AI & Database",
       "tags": [
-        "cyber security news",
+        "vulnerability news",
         "cyber security",
         "vulnerability",
-        "vulnerability news"
+        "cyber security news",
+        "oracle"
       ],
       "priority": 39
     },
     {
-      "id": "6c8f9093393dae9b",
-      "slug": "oracle-jumps-as-cloud-growth-funding-ease-ai-worries-36593d",
-      "title": "Oracle jumps as cloud growth, funding ease AI worries",
-      "dek": "Questions linger over its reliance on OpenAI and how quickly its free cash flow recovers.",
-      "url": "https://www.theglobeandmail.com/investing/article-oracle-jumps-as-cloud-growth-funding-ease-ai-worries/",
-      "source": "The Globe and Mail",
+      "id": "9c34cb6d5b71b675",
+      "slug": "24-year-old-oracle24shell-database-flaw-lets-attackers-run-server-commands-without-a-log-a2b9a8",
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "dek": "Swati KhandelwalDec 16, 2026Vulnerability / Database Security A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the…",
+      "url": "https://www.swapupdate.in/24-year-old-oracle24shell-database-flaw-lets-attackers-run-server-commands-without-a-login/",
+      "source": "Swapupdate",
       "sourceType": "external",
-      "image": "https://www.theglobeandmail.com/resizer/v2/U2TBP3BL6RMSRI2EGTECFKDE6A.jpg?auth=014b989d8b022005166a7bb0a147d450c1c53ff1cdbc012dacb3b9f650eb88ae&width=1200&height=800&quality=80&smart=true",
-      "publishedAt": "2026-12-15T15:47:39.000Z",
-      "topic": "Oracle Ecosystem",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1700-nu-rw-lo-l85-e365/oracle24shell.jpg",
+      "publishedAt": "2026-12-16T07:42:14.000Z",
+      "topic": "Security",
       "tags": [
-        "AI"
+        "technology"
       ],
       "priority": 39
     },
     {
-      "id": "f087222ad3a3bfeb",
-      "slug": "texas-health-resources-buys-oracle-s-agentic-ai-for-back-office-work-c07d65",
-      "title": "Texas Health Resources buys Oracle’s agentic AI for back-office work",
-      "dek": "Arlington, Texas-based Texas Health Resources has picked Oracle’s Fusion agentic applications to bring AI into its business operations. Oracle CEO Mike Sicilia disclosed the selection on the company’s Dec. 14 earnings call. The system, which has more than 420 locations, made the move during Oracle’s",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/texas-health-resources-buys-oracles-agentic-ai-for-back-office-work/",
-      "source": "Becker's Hospital Review",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-15T15:32:02.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "health it",
-        "artificial intelligence"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "116b1ae3c8844e7b",
-      "slug": "oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger-8352b7",
-      "title": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
-      "dek": "Shares of Oracle climbed 5.4% in premarket trading on Tuesday as investors focused on an acceleration in its cloud business and clearer funding plans for its AI build-out, shrugging",
-      "url": "https://economictimes.indiatimes.com/tech/technology/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger/articleshow/136764026.cms",
-      "source": "The Economic Times",
-      "sourceType": "external",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1191891,resizemode-75,msid-136764026/tech/technology/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger.jpg",
-      "publishedAt": "2026-12-15T15:21:37.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "AI"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "1bd141a9af6319d5",
-      "slug": "oracle-orcl-q2-2027-earnings-call-transcript-205745",
-      "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript",
-      "dek": "Cloud infrastructure surged as AI demand outpaced supply, but free cash flow turned negative.",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/",
-      "source": "Fool",
-      "sourceType": "external",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg",
-      "publishedAt": "2026-12-15T14:55:52.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "earningscall-transcripts",
-        "orcl",
-        "519872e7-36a6-4e69-8fac-e195e2ab283d"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "a9d4826de8210a43",
-      "slug": "oracle-stock-jumps-8-as-cloud-revenue-soars-80-but-there-s-one-number-worrying-analysts-b7aa75",
-      "title": "Oracle Stock Jumps 8% As Cloud Revenue Soars 80%. But There's One Number Worrying Analysts",
-      "dek": "Shares of Oracle jumped over 8% after Wall Street's opened on Tuesday, Dec. 15 after the multinational IT giantreported better-than-expected earnings and revenue for the fiscal second quarter and issued strong guidance for the current period.",
-      "url": "https://www.ndtvprofit.com/markets/oracle-share-price-jumps-8-as-cloud-revenue-soars-80-but-theres-one-number-worrying-analysts-12468527",
-      "source": "NDTV Profit",
-      "sourceType": "external",
-      "image": "https://c.ndtvimg.com/2026-10/50017r3s_oracle-in-focus_625x300_06_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-15T14:54:26.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "Earnings"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "8d90f007cb9b2a7e",
-      "slug": "hexaware-and-du-tech-come-together-to-provide-uae-customers-access-to-sovereign-cloud-in-294d6b",
-      "title": "Hexaware and du Tech Come Together to Provide UAE Customers Access to Sovereign Cloud Infrastructure and Managed Operations",
-      "dek": "Hexaware Technologies today announced that du Tech, the technology arm and digital services provider of du, has named Hexaware as its partner of choice for managed services and cloud operations. The announcement was made at GITEX GLOBAL 2026, held at the Dubai Exhibition Centre in Expo City Dubai. T",
-      "url": "https://cxotoday.com/media-coverage/hexaware-and-du-tech-come-together-to-provide-uae-customers-access-to-sovereign-cloud-infrastructure-and-managed-operations/",
-      "source": "Cxotoday",
-      "sourceType": "external",
-      "image": "https://cxotoday.com/wp-content/uploads/2026/06/Hexaware-New-Blue-Logo-300x40.jpg",
-      "publishedAt": "2026-12-15T14:20:35.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "hexaware",
-        "media coverage"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "21d15bf25b6571ef",
-      "slug": "oracle-stock-price-target-maintained-at-180-by-td-cowen-on-oci-capacity-beat-9f47e3",
-      "title": "Oracle stock price target maintained at $180 by TD Cowen on OCI capacity beat",
-      "dek": "Oracle stock price target maintained at $180 by TD Cowen on OCI capacity beat",
-      "url": "https://au.investing.com/news/stock-market-news/oracle-stock-price-target-maintained-at-180-by-td-cowen-on-oci-capacity-beat-93CH-4835613",
-      "source": "Investing Australia",
-      "sourceType": "external",
-      "image": "https://content-media.investing.com/news/oracle_3_M_1440048718.jpg",
-      "publishedAt": "2026-12-15T14:16:10.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "OCI"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "889416ded33b93b7",
-      "slug": "retesting-the-correction-lows-67f2f4",
-      "title": "Retesting The Correction Lows",
-      "dek": "The bull case for Oracle: cloud infrastructure revenue surged 146% and topped $10 billion, and its $638 billion backlog supports its AI thesis.",
-      "url": "https://seekingalpha.com/article/4977939-retesting-the-correction-lows",
-      "source": "Seeking Alpha",
-      "sourceType": "external",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1983429914/image_1983429914.jpg?io=getty-c-og",
-      "publishedAt": "2026-12-15T14:05:02.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "AI"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "9ef8e078a03bb0ce",
-      "slug": "how-oracle-became-an-ai-cloud-company-b3bfa9",
-      "title": "How Oracle became an AI cloud company",
-      "dek": "Oracle's AI cloud shift runs through Cerner, an OpenAI deal, new co-CEOs and Stargate data center sites in Michigan and New Mexico",
-      "url": "https://qz.com/how-oracle-became-an-ai-cloud-company",
-      "source": "Quartz",
-      "sourceType": "external",
-      "image": "https://qz.com/cdn-cgi/image/width=600,quality=85,format=auto/https://assets.qz.com/media/Oracle-logo-2-121526.jpg",
-      "publishedAt": "2026-12-15T13:56:34.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "tech & innovation",
-        "cloud computing"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "62be945ae021da40",
-      "slug": "oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoptio-2e3846",
-      "title": "Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption",
-      "dek": "Customers gain more choice across eligible Oracle AI and cloud services with one purchasing contract and pricing agreed up front Oracle has introduced Oracle Cloud Universal Credits, a new purchasing model across its AI and cloud portfolio to help customers accelerate AI adoption, simplify procureme",
-      "url": "https://cioinfluence.com/cloud/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption/",
-      "source": "Cio Influence",
-      "sourceType": "external",
-      "image": "https://cioinfluence.com/wp-content/uploads/2026/12/7xm.xyz357693.jpg",
-      "publishedAt": "2026-12-15T13:32:38.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "cloud",
-        "oracle",
-        "customers accelerate ai adoption",
-        "cloud portfolio",
-        "cio influence news",
-        "oracle cloud universal credits"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "1b52bda28b2f385b",
-      "slug": "new-survey-shows-94-of-it-leaders-call-postgresql-strategic-with-expertise-and-support-k-771ead",
-      "title": "New Survey Shows 94% of IT Leaders Call PostgreSQL Strategic, With Expertise and Support Key to Enterprise Scale | AAP",
-      "dek": "ONLY AVAILABLE IN PAID PLANS",
-      "url": "https://aap.com.au/aapreleases/cision20261215ae20021/",
-      "source": "Australian Associated Press",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-15T13:30:37.000Z",
-      "topic": "AI & Database",
-      "tags": [],
-      "priority": 38
-    },
-    {
-      "id": "cdce5b22e6e10b58",
-      "slug": "here-comes-santa-claus-to-save-the-tech-trade-a1ea50",
-      "title": "Here Comes Santa Claus To Save The Tech Trade",
-      "dek": "The bull case for technology stocks: Oracle's 80% cloud revenue growth may soothe AI funding fears despite negative $24.4 billion quarterly free cash flow.",
-      "url": "https://seekingalpha.com/article/4977921-here-comes-santa-claus-to-save-the-tech-trade",
-      "source": "Seeking Alpha",
-      "sourceType": "external",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2246242811/image_2246242811.jpg?io=getty-c-og",
-      "publishedAt": "2026-12-15T13:16:12.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "AI"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "366980044f357f0a",
-      "slug": "react-native-database-choosing-the-right-database-for-your-react-native-app-d96866",
-      "title": "React Native Database – Choosing the right database for your React Native app",
-      "dek": "Learn how to select the right local Database for your React Native Application. A comparison study of Realm, Core Data, SQLite, Async Storage, and PouchDB.",
-      "url": "https://www.simform.com/blog/react-native-database-selection-guide/",
-      "source": "Simform",
-      "sourceType": "external",
-      "image": "https://www.simform.com/wp-content/uploads/2017/11/reactnative_databases.png",
-      "publishedAt": "2026-12-15T12:33:41.000Z",
-      "topic": "AI & Database",
-      "tags": [],
-      "priority": 37
-    },
-    {
-      "id": "825a3d439bb87792",
-      "slug": "oracle-stock-price-target-cut-to-150-by-baird-on-valuation-reset-644862",
-      "title": "Oracle stock price target cut to $150 by Baird on valuation reset",
-      "dek": "Oracle stock price target cut to $150 by Baird on valuation reset",
-      "url": "https://ph.investing.com/news/stock-market-news/oracle-stock-price-target-cut-to-150-by-baird-on-valuation-reset-93CH-2753859",
-      "source": "Investing Philippines",
-      "sourceType": "external",
-      "image": "https://content-media.investing.com/news/oracle_M_1440048721.jpg",
-      "publishedAt": "2026-12-15T12:24:13.000Z",
-      "topic": "Business & Earnings",
-      "tags": [],
-      "priority": 37
-    },
-    {
-      "id": "c38677ee4b6abe8e",
-      "slug": "the-return-of-supersonic-air-travel-7ee6e3",
-      "title": "The Return Of Supersonic Air Travel",
-      "dek": "Supersonic air travel could return, with flights from New York to Los Angeles taking 3.5 hours and New York to Miami trips under 90 minutes.",
-      "url": "https://seekingalpha.com/article/4977900-the-return-of-supersonic-air-travel",
-      "source": "Seeking Alpha",
-      "sourceType": "external",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1322327043/image_1322327043.jpg?io=getty-c-w1280",
-      "publishedAt": "2026-12-15T11:56:09.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "wall street breakfast"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "e8360b8aee681876",
-      "slug": "soft-uk-jobs-data-pares-boe-hike-odds-449313",
-      "title": "Soft UK jobs data pares BoE hike odds",
-      "dek": "EU mid-market update: Soft UK jobs data pares BOE hike odds; G20 debates Putin video call; Oracle edges up after detailing who's funding $225B revenue goal; Nvidia halts permitted China sales; Wells Fargo sees early-2027 Anthropic ARR jump.",
-      "url": "https://www.fxstreet.com/analysis/soft-uk-jobs-data-pares-boe-hike-odds-202612151103",
-      "source": "Fxstreet",
-      "sourceType": "external",
-      "image": "https://editorial.fxsstatic.com/images/i/BoE2.png",
-      "publishedAt": "2026-12-15T11:03:22.000Z",
-      "topic": "Business & Earnings",
-      "tags": [],
-      "priority": 36
-    },
-    {
-      "id": "31da86f9142e8476",
-      "slug": "dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgres-772058",
+      "id": "683bae47acffceea",
+      "slug": "dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgres-2f8515",
       "title": "dbForge 2026.3 Adds Built-in MCP Servers, Expands AI Capabilities and Introduces PostgreSQL Database Design",
-      "dek": "The release connects external AI clients to existing database workflows and adds AI-powered code completion, query optimization, and visual design tools.",
-      "url": "https://www.einpresswire.com/article/962676888/dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgresql-database-design",
-      "source": "Ein Presswire",
+      "dek": "The release connects external AI clients to existing database workflows and adds AI-powered code completion, query optimization, and visual design tools. Devart has released dbForge 2026.3, the latest update to its unified ecosystem of professional database tools. The new version introduces integrat",
+      "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/dbforge-2026-3-adds-built-in-mcp-servers-expands-ai-capabilities-and-introduces-postgresql-database-design/",
+      "source": "Marketing Technology Series",
       "sourceType": "external",
-      "image": "https://img.einnews.com/ampsize/1275037/dbforge-2026-3.png",
-      "publishedAt": "2026-12-15T10:35:02.000Z",
+      "image": "https://martechseries.com/wp-content/uploads/2026/12/steptodown.com821799.jpg",
+      "publishedAt": "2026-12-16T07:29:01.000Z",
       "topic": "AI & Database",
       "tags": [
-        "worldnews",
-        "united states",
-        "technology",
-        "finance and investment industry",
-        "delaware",
-        "united kingdom"
+        "database",
+        "marketing technology",
+        "ai-powered",
+        "martech technology",
+        "database tools",
+        "devart"
       ],
-      "priority": 36
+      "priority": 39
     },
     {
-      "id": "2d74d90072e6f6ff",
-      "slug": "upsc-current-affairs-15-december-2026-3a80dd",
-      "title": "UPSC CURRENT AFFAIRS – 15 DECEMBER 2026",
-      "dek": "The post UPSC CURRENT AFFAIRS – 15 DECEMBER 2026 appeared first on INSIGHTS IAS - Simplifying UPSC IAS Exam Preparation.",
-      "url": "https://www.insightsonindia.com/2026/12/15/upsc-current-affairs-15-december-2026/",
-      "source": "Insights Ias - Simplifying Upsc Ias Exam Preparati",
+      "id": "e706daa27a9429b8",
+      "slug": "we-have-a-backup-right-893cfe",
+      "title": "We Have a Backup… Right?",
+      "dek": "The system is down, the team has backups—and nobody knows when they last tested a restore. In this special Cloud episode of Oracle Academy Tech Chat, we explore the difference between keeping a copy and recovering a working service. Discover why restore testing, clear ownership, recovery instruction",
+      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/we-have-a-backup-right",
+      "source": "Oracle Academy Tech Chat",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S5E13_master.mp3?dest-id=3949203",
+      "publishedAt": "2026-12-15T21:03:51.000Z",
+      "topic": "Training & Certification",
+      "tags": [],
+      "priority": 39
+    },
+    {
+      "id": "042edf257eeb1178",
+      "slug": "asx-hit-by-cybercrime-and-recession-fears-big-four-banks-retailers-slump-d5d2bb",
+      "title": "ASX hit by cybercrime and recession fears; big four banks, retailers slump",
+      "dek": "The Australian sharemarket suffered a broad sell-off on Wednesday after Wall Street slumped overnight and as a fresh wave of cyberattacks hit local targets.",
+      "url": "https://www.smh.com.au/business/markets/asx-hit-by-cybercrime-and-recession-fears-big-four-banks-retailers-slump-20261216-p61mra.html",
+      "source": "The Sydney Morning Herald",
+      "sourceType": "external",
+      "image": "https://static.ffx.io/images/$zoom_0.2789%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_66%2C$y_0/t_crop_custom/q_86%2Cf_auto/b0113c39752e95c518f279f4e0e7376552c803a9",
+      "publishedAt": "2026-12-16T06:49:01.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "business / markets"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "501b45beec06e856",
+      "slug": "how-is-ai-reshaping-the-bring-your-own-device-market-244593",
+      "title": "How Is AI Reshaping the Bring Your Own Device Market?",
+      "dek": "The global bring your own device (BYOD) market is experiencing strong growth as organizations increasingly adopt flexible workplace policies, remote work arrangements, and digital collaboration [read full press release...]",
+      "url": "https://express-press-release.net/news/2026/12/16/1792979",
+      "source": "Express-press-release",
+      "sourceType": "external",
+      "image": "http://express-press-release.net/news/wp-content/uploads/2015/11/epr-network-big-logo.jpg",
+      "publishedAt": "2026-12-16T06:35:30.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "bring your own device market",
+        "internet & online"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "4f6af031a7207440",
+      "slug": "oracle-nyse-orcl-shares-climb-1-5-after-earnings-beat-20dca5",
+      "title": "Oracle (NYSE:ORCL) Shares Climb 1.5% After Earnings Beat",
+      "dek": "Oracle Corporation (NYSE:ORCL – Get Free Report)’s stock price traded up 1.5% during trading on Monday following a better than expected earnings announcement. The company traded as high as $103.50 and last traded at $98.65. 60,464,916 shares changed hands during trading, an increase of 97% from the ",
+      "url": "https://www.americanbankingnews.com/2026/12/16/oracle-nyseorcl-shares-climb-1-5-after-earnings-beat.html",
+      "source": "Americanbankingnews",
+      "sourceType": "external",
+      "image": "https://www.marketbeat.com/logos/oracle-co-logo-1200x675.png?v=20221020143405",
+      "publishedAt": "2026-12-16T06:20:45.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "market news",
+        "price articles"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "bf9205769b4fde83",
+      "slug": "stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady-79403c",
+      "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+      "dek": "(AP) — Stocks added to their recent losses on Wall Street Tuesday as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates. The S&P 500 fell 1.3%, its second decline in a row. The benchmark index is coming off a two-week slide. The Dow Jon",
+      "url": "https://www.minotdailynews.com/uncategorized/2026/12/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
+      "source": "Minot Daily News",
       "sourceType": "external",
       "image": "",
-      "publishedAt": "2026-12-15T10:13:38.000Z",
-      "topic": "Training & Certification",
+      "publishedAt": "2026-12-16T06:00:51.000Z",
+      "topic": "Business & Earnings",
       "tags": [
-        "cloud computing",
-        "upsc mains",
-        "guru tegh bahadur",
-        "nigeria geography",
-        "current events",
-        "upsc ias current affairs"
+        "uncategorized"
       ],
-      "priority": 36
+      "priority": 38
+    },
+    {
+      "id": "9a8511bb19636eb3",
+      "slug": "cyprus-business-now-christmas-food-housing-shipping-ai-banks-60209c",
+      "title": "Cyprus Business Now: Christmas food, housing, shipping, AI, banks",
+      "dek": "Cyprus had the highest proportion of innovation-active businesses in the European Union in 2024, with almost seven in ten enterprises reporting innovation-related activity, according to the latest figures published by Eurostat. The findings show that 68.9 per cent of Cypriot enterprises were involve",
+      "url": "https://cyprus-mail.com/2026/12/16/cyprus-business-now-712",
+      "source": "Cyprus Mail",
+      "sourceType": "external",
+      "image": "https://cyprus-mail.com/wp-content/uploads/2026/07/cyprus-business-now-tourism-tourist-paphos-pafos-1.jpg",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "cyprus business news",
+        "business"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "a83e5fbbfa7640bd",
+      "slug": "oracle-jumps-10-on-earnings-d698ee",
+      "title": "Oracle Jumps 10% On Earnings",
+      "dek": "The cloud software giant beat on the top and bottom lines and offered a rebuttal for concerns that AI demand has slowed.",
+      "url": "https://seekingalpha.com/article/4978121-oracle-jumps-10-percent-on-earnings",
+      "source": "Seeking Alpha",
+      "sourceType": "external",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1867844462/image_1867844462.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-16T04:30:00.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "Earnings",
+        "AI"
+      ],
+      "priority": 37
+    },
+    {
+      "id": "2469abeddc439745",
+      "slug": "stock-futures-bounce-back-as-dow-slips-into-the-red-for-2026-jim-cramer-says-oracle-coul-c498da",
+      "title": "Stock Futures Bounce Back as Dow Slips Into the Red for 2026: Jim Cramer Says Oracle ‘Could Go Higher’",
+      "dek": "Jim Cramer said Oracle could go higher after strong results, and the stock edged up overnight as U.S. futures rose after Tuesday's sell-off.",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64191972/dow-futures-rise-after-sell-off-erases-gain-jim-cramer-bullish-on-oracle",
+      "source": "Benzinga",
+      "sourceType": "external",
+      "image": "https://cdn.benzinga.com/files/images/story/2026/12/16/New-York-City---October-5-2017-The-Brook.jpg?crop=600:400,smart&optimize=medium",
+      "publishedAt": "2026-12-16T04:06:29.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "oracle",
+        "s&p 500 futures",
+        "jim cramer",
+        "dow futures",
+        "nasdaq 100"
+      ],
+      "priority": 37
     },
     {
       "id": "d3645aa5877ecdbd",
@@ -1949,36 +2004,6 @@
       "tags": [
         "AI"
       ],
-      "priority": 36
-    },
-    {
-      "id": "c949b56fda6ba239",
-      "slug": "best-of-2024-preparing-to-extend-oracle-fusion-apps-using-visual-builder-studio-79fc05",
-      "title": "Best of 2024: Preparing to Extend Oracle Fusion Apps Using Visual Builder Studio",
-      "dek": "What do you need to start customizing the next generation of Oracle Fusion Apps? How do you create new pages for business processes? What level of expertise do you require for this? Join Lois Houston and Nikita Abraham as they get answers to all these questions and more from Senior Principal OCI Ins",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-preparing-to-extend-oracle-fusion-apps-using-visual-builder-studio",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP2.mp3?dest-id=3870039",
-      "publishedAt": "2024-12-03T12:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "OCI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "62f16a917242586a",
-      "slug": "best-of-2024-introduction-to-visual-builder-studio-visual-builder-cloud-service-stand-al-9d327b",
-      "title": "Best of 2024: Introduction to Visual Builder Studio, Visual Builder Cloud Service, Stand-Alone, and JET",
-      "dek": "The next generation of front-end user interfaces for Oracle Fusion Applications is being built using Visual Builder Studio and Oracle JavaScript Extension Toolkit. However, many of the terms associated with these tools can be confusing. In this episode, Lois Houston and Nikita Abraham are joined by ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/best-of-2024-introduction-to-visual-builder-studio-visual-builder-cloud-service-stand-alone-and-jet",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S11_EP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-11-26T12:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [],
       "priority": 36
     }
   ]
