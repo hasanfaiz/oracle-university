@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:46:24.931Z",
+  "generatedAt": "2026-12-19T23:14:38.266Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -39,211 +39,231 @@
       "priority": 46
     },
     {
-      "id": "dc1c71fdb016c4ff",
-      "slug": "green-chile-a-go-enterprise-abandons-tx-sea-port-oil-terminal-data-centers-amid-drought-ae6197",
-      "title": "Green Chile a Go, Enterprise Abandons TX Sea Port Oil Terminal, Data Centers Amid Drought",
-      "dek": "The Friday early morning NewsClips from the twice-daily Texas Energy Report",
-      "url": "https://texasenergyreport.com/p/green-chile-a-go-enterprise-abandons",
-      "source": "The Texas Energy Report",
+      "id": "84b7d2eb88d2716b",
+      "slug": "commvault-says-post-quantum-fixes-can-t-save-traffic-already-intercepted-04a032",
+      "title": "Commvault says post-quantum fixes can’t save traffic already intercepted",
+      "dek": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built into hardware. Shankaran is field CTO and head of the Americas at the data protection company",
+      "url": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview",
+      "source": "Tnw",
       "sourceType": "external",
-      "image": "https://substackcdn.com/image/fetch/$s_!XdEQ!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b2e3251-6f18-4f6e-9b8c-84750f1aa4dc_146x146.png",
-      "publishedAt": "2026-12-18T11:27:29.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [],
-      "priority": 43
-    },
-    {
-      "id": "bc44ac035142d179",
-      "slug": "oracle-patches-24-year-old-database-flaw-which-versions-need-a-fix-bb58da",
-      "title": "Oracle Patches 24-Year-Old Database Flaw: Which Versions Need a Fix?",
-      "dek": "Oracle patched the critical Oracle24Shell database flaw. Check which Oracle Database Server versions are affected and which installations to patch first.",
-      "url": "https://www.itsecuritynews.info/oracle-patches-24-year-old-database-flaw-which-versions-need-a-fix/",
-      "source": "It Security News",
-      "sourceType": "external",
-      "image": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/cropped-cropped-itsecuritynews-512x512-1.webp",
-      "publishedAt": "2026-12-18T11:06:53.000Z",
-      "topic": "AI & Database",
+      "image": "https://media.thenextweb.com/2026/12/vidya-shankaran-commvault-portrait.avif",
+      "publishedAt": "2026-12-19T11:03:45.000Z",
+      "topic": "Security",
       "tags": [
-        "esecurityplanet",
-        "en",
-        "patch & updates"
+        "data and security",
+        "security",
+        "quantum tech",
+        "artificial intelligence",
+        "anthropic"
       ],
       "priority": 43
     },
     {
-      "id": "ed7e3833b8badea9",
-      "slug": "enterprises-eye-postgresql-escape-route-from-oracle-d2762a",
-      "title": "Enterprises eye PostgreSQL escape route from Oracle",
-      "dek": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
-      "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-      "source": "The Register",
+      "id": "6b92b699f00301b0",
+      "slug": "hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links-0a5f91",
+      "title": "HSE urged not to use tech company Oracle products due to Israel links",
+      "dek": "‘They’re very proud of their links to the Israeli government ... to the Israeli military’, protesters claim",
+      "url": "https://www.irishtimes.com/health/2026/12/19/hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links/",
+      "source": "The Irish Times",
       "sourceType": "external",
-      "image": "https://image.theregister.com/252273.webp?width=1200",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "databases"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "e5daa808cc6fc500",
-      "slug": "master-data-management-market-to-reach-us-50-76-billion-by-2035-as-tamr-secures-us-21-mi-3181e0",
-      "title": "Master Data Management Market to Reach US$50.76 Billion by 2035 as Tamr Secures US$21 Million to Accelerate AI-Native Data Management",
-      "dek": "December 18, 2026 - The global Master Data Management (MDM) Market is gaining investment momentum as enterprises prioritize trusted, AI-ready data infrastructure. On October 14, 2026, Tamr secured US$21 million in growth equity financing led by Volition Capital, with participation",
-      "url": "https://www.openpr.com/news/4719943/master-data-management-market-to-reach-us-50-76-billion-by-2035",
-      "source": "Openpr.com",
-      "sourceType": "external",
-      "image": "https://cdn.open-pr.com/L/c/Lc18960604_k.jpg",
-      "publishedAt": "2026-12-18T10:47:18.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "it",
-        "new media & software"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "5940f28b6ba8dc8c",
-      "slug": "virtual-agent-chatbot-market-to-witness-strong-growth-through-2034-driven-by-rising-ai-a-737968",
-      "title": "Virtual Agent Chatbot Market to Witness Strong Growth Through 2034, Driven by Rising AI Adoption, Customer Experience Automation, and Digital Transformation",
-      "dek": "🤖🌏 Asia Pacific Virtual Agent Chatbot Market Study (2025-2032) From Our Industry HTF Market Intelligence The Asia Pacific Virtual Agent Chatbot Market Study provides a comprehensive analysis spanning 140+ pages, covering market scope, AI advancements, conversational automation technologies, indust",
-      "url": "https://www.openpr.com/news/4719940/virtual-agent-chatbot-market-to-witness-strong-growth-through",
-      "source": "Openpr.com",
-      "sourceType": "external",
-      "image": "https://cdn.open-pr.com/L/c/Lc18625868_k.jpg",
-      "publishedAt": "2026-12-18T10:44:48.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "it",
-        "new media & software"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "7b89c41d5c1cb87e",
-      "slug": "bytebridge-appoints-jason-batra-as-vice-president-of-sales-to-scale-its-us-growth-in-ai--f7054f",
-      "title": "ByteBridge Appoints Jason Batra as Vice President of Sales to Scale Its US Growth in AI and Data Center Infrastructure",
-      "dek": "With over 25 years in enterprise technology, Batra will lead ByteBridge’s U.S. sales strategy to drive growth across the hyperscaler and neocloud markets. ByteBridge, a global AI data center infrastructure solutions and services provider, announced the appointment of Jason Batra as Vice President of",
-      "url": "https://cioinfluence.com/datacentre/bytebridge-appoints-jason-batra-as-vice-president-of-sales-to-scale-its-us-growth-in-ai-and-data-center-infrastructure/",
-      "source": "Cio Influence",
-      "sourceType": "external",
-      "image": "https://cioinfluence.com/wp-content/uploads/2026/12/7xm.xyz637577.jpg",
-      "publishedAt": "2026-12-18T10:34:57.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "datacentre",
-        "data",
-        "bytebridge",
-        "data center",
-        "cio influence news",
-        "ai"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "530161bc26ff8fe3",
-      "slug": "ai-transformation-strategies-i-o-5ded84",
-      "title": "\"AI Transformation Strategies\" [I/O]",
-      "dek": "What happens when the ambition to become an AI first company meets the reality of software engineering, why introducing AI can make things worse, where adoption of AI differs from other technologies (and where it doesn't), and how to establish, measure, and iteratively improve objectives. In this \"I",
-      "url": "https://inside.java/podcast/78/",
-      "source": "Inside Java",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/insidejava/ijp-78.mp3?dest-id=2318780",
-      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "image": "https://www.irishtimes.com/resizer/v2/DDZC6CJSIJGZFPYIJ46PXZCFHU.JPG?auth=36fcc2f9ae545e4794ee08e572c3c4f9e0b4337cad8f19b0cf96a29231fe7e65&smart=true&width=630&height=350",
+      "publishedAt": "2026-12-19T11:00:19.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "AI"
+        "health"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "ed5550ecc4d1949d",
+      "slug": "how-a-10bn-us-veterans-health-records-contract-became-27bn-with-oracle-28d7a7",
+      "title": "How a $10bn US veterans health records contract became $27bn with Oracle",
+      "dek": "Oracle co-founder Larry Ellison has defended a $17 billion increase in a contract to modernise the US Department of Veterans Affairs' electronic health records system. Appearing before a House committee, Ellison said Oracle inherited a fundamentally flawed project through its Cerner acquisition that",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/oracle-founder-larry-ellison-told-lawmakers-that-the-company-inherited-flawed-project-for-modernizing-the-veterans-health-records-system-that-required-a-complete-overhaul-the-no-bid-va-ehr-contract-ballooned-from-10-billion-to-27-billion-put-in-hot-seat-the-billionaire-defended-17-billion-contract-increase/articleshow/136873789.cms",
+      "source": "The Times Of India",
+      "sourceType": "external",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136874531/136874531.jpg",
+      "publishedAt": "2026-12-19T10:45:56.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "va electronic health records modernization",
+        "cerner va ehr contract",
+        "va health records modernization cost increase",
+        "u.s. department of veterans affairs",
+        "veterans affairs ehr system cost",
+        "larry ellison va contract increase"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "3c80350e8e5cfb4c",
+      "slug": "top-10-best-web3-cryptocurrencies-in-india-in-2027-548be7",
+      "title": "Top 10 Best Web3 Cryptocurrencies In India In 2027",
+      "dek": "Top 10 Best Web3 Cryptocurrencies in India in 2027 1. Ethereum (ETH) Ethereum is one of the most established blockchain networks supporting the global Web3 ecosystem. Launched in 2015, Ethereum introduced programmable smart contracts that enabled developers to build decentralised applications, finan",
+      "url": "https://www.inventiva.co.in/trends/top-10-best-web3-cryptocurrencies-in-india-in-2027/",
+      "source": "Inventiva",
+      "sourceType": "external",
+      "image": "https://www.inventiva.co.in/wp-content/uploads/2026/12/Inventiva-101.jpg",
+      "publishedAt": "2026-12-19T09:53:53.000Z",
+      "topic": "Java & MySQL",
+      "tags": [
+        "trends"
       ],
       "priority": 42
     },
     {
-      "id": "e17804322fd02d2d",
-      "slug": "oracle-patches-24-year-old-database-flaw-which-versions-need-a-fix-14bb00",
-      "title": "Oracle Patches 24-Year-Old Database Flaw: Which Versions Need a Fix?",
-      "dek": "Oracle patched the critical Oracle24Shell database flaw. Check which Oracle Database Server versions are affected and which installations to patch first.",
-      "url": "https://www.esecurityplanet.com/vulnerabilities/news-oracle24shell-database-patch/",
-      "source": "Esecurity Planet",
+      "id": "0cb581b96a216032",
+      "slug": "globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services-f44c56",
+      "title": "Globant Bets on AI Agents and Outcome-Based Pricing to Transform Services",
+      "dek": "Globant (NYSE:GLOB) outlined an artificial intelligence services model at its Converge 2026 event, with executives arguing that companies need to redesign how work gets done rather than simply add AI tools to existing processes. CEO and co-founder Martín Migoya described the approach as “expertise t",
+      "url": "https://www.themarketsdaily.com/2026/12/19/globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services.html",
+      "source": "Markets Daily",
       "sourceType": "external",
-      "image": "https://cdn.esecurityplanet.com/oracle-database-patch-900.jpg",
-      "publishedAt": "2026-12-18T09:33:51.000Z",
+      "image": "https://www.marketbeat.com/logos/globant-sa-logo-1200x675.png?v=20240202075256",
+      "publishedAt": "2026-12-19T09:12:43.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "stocks",
+        "partner feed articles"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "9197653ed17ccac0",
+      "slug": "one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-0104bc",
+      "title": "One Query, Three Laps: I Ran My 3D Tuning Film in a Real Oracle Lab",
+      "dek": "Hey folks. I made a short 3D film where one SQL query drives three laps of a rainy night circuit. Lap 1 is a full table scan. In the pit the crew gathers stats and adds an index, so lap 2 is an index range scan. At the second stop the table gets split into one partition per day, and lap 3 only reads",
+      "url": "https://dev.to/der_dba/one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-1cik",
+      "source": "Dev Community",
+      "sourceType": "external",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbp0eymaemlbvf94iyrvx.png",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
       "topic": "AI & Database",
       "tags": [
-        "data-security",
-        "vulnerabilities"
+        "database",
+        "sql",
+        "oracle",
+        "performance"
       ],
       "priority": 41
     },
     {
-      "id": "ee42fd66b7c2a324",
-      "slug": "top-10-ai-and-data-analytics-consulting-firms-for-2027-f3a437",
-      "title": "Top 10 AI and Data Analytics Consulting Firms for 2027",
-      "dek": "Most large companies no longer need convincing that AI matters. What they need is a partner that can get it working on their own data, inside their own systems, and keep it working once the launch team has moved on. That is a different skill from writing an AI strategy, and it is why… Read the full ",
-      "url": "https://techbullion.com/top-10-ai-and-data-analytics-consulting-firms-for-2027/",
-      "source": "Techbullion",
+      "id": "ad947720e7449440",
+      "slug": "promising-blockchain-stocks-to-research-december-17th-aeadc0",
+      "title": "Promising Blockchain Stocks To Research – December 17th",
+      "dek": "Core Scientific, Figure Technology Solutions, Nukkleus, Bitdeer Technologies Group, Globant, Mercurity Fintech, and BTQ Technologies are the seven Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies that develop",
+      "url": "https://www.defenseworld.net/2026/12/19/promising-blockchain-stocks-to-research-december-17th.html",
+      "source": "Defenseworld Net",
       "sourceType": "external",
-      "image": "https://techbullion.com/wp-content/uploads/2026/12/images-2026-12-18T011621.727.jpg",
-      "publishedAt": "2026-12-18T09:16:50.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "ai and data analytics consulting firms",
-        "artificial intelligence"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "a8062f3882b4a632",
-      "slug": "oracle-orcl-stock-price-prediction-118-10-tests-upper-bollinger-resistance-after-q2-reve-1c4b34",
-      "title": "Oracle (ORCL) Stock Price Prediction: $118.10 tests upper Bollinger resistance after Q2 revenue beat and analyst cuts",
-      "dek": "Oracle (ORCL) is trading at $118.10 after a 3.13% 24-hour gain, with price pressing against the upper Bollinger Band at $118.23 and immediate resistance at $121.39. The latest Q2 FY27 results beat ... (Read More)",
-      "url": "https://blockchain.news/news/20261218-price-prediction-orcl-11810-tests-upper-bollinger-resistance-after",
-      "source": "Blockchain News",
-      "sourceType": "external",
-      "image": "https://blockchain.news/images/stocks/ORCL-feature.jpg",
-      "publishedAt": "2026-12-18T08:22:01.000Z",
+      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
+      "publishedAt": "2026-12-19T06:14:56.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "orcl price analysis",
-        "orcl price prediction",
-        "news"
+        "companies",
+        "partner feed articles"
       ],
-      "priority": 40
+      "priority": 39
     },
     {
-      "id": "ad14b7faf3f5cd6f",
-      "slug": "why-fuelcell-energy-is-struggling-to-keep-pace-with-bloom-energy-s-ai-boom-806e68",
-      "title": "Why FuelCell Energy Is Struggling to Keep Pace With Bloom Energy's AI Boom",
-      "dek": "FuelCell Energy's post-earnings rally faded as growing backlog and cash reserves contrast with widening losses, dilution, and high short interest near 31% of the float.",
-      "url": "https://www.marketbeat.com/articles/why-fuelcell-energy-is-struggling-to-keep-pace-with-bloom-energys-ai-boom/",
-      "source": "Market Beat",
+      "id": "69791ee442576874",
+      "slug": "can-washington-stop-china-from-accessing-nvidia-chips-through-overseas-data-centres-b448d7",
+      "title": "Can Washington Stop China From Accessing Nvidia Chips Through Overseas Data Centres?",
+      "dek": "Nvidia’s processors power cloud infrastructure, AI laboratories and businesses across the world. But investigations into alleged diversion to China have exposed how difficult it is to track who ultimately accesses the technology, prompting Washington and Nvidia to tighten checks on overseas data cen",
+      "url": "https://www.outlookindia.com/international/nvidia-ai-chips-china-diversion-megaspeed-export-controls",
+      "source": "Outlook",
       "sourceType": "external",
-      "image": "https://www.marketbeat.com/img/logos/articles/20261217160042_image.png?s=large",
-      "publishedAt": "2026-12-18T07:45:00.000Z",
-      "topic": "Business & Earnings",
+      "image": "https://cf-images.assettype.com/outlookindia/2026-12-19/8nluq84k/Explainer-Images-97.png",
+      "publishedAt": "2026-12-19T05:56:57.000Z",
+      "topic": "Oracle Cloud",
       "tags": [
-        "nasdaq:fcel\nnyse:be\nnasdaq:spcx\nnyse:orcl",
-        "nasdaq:fcel"
+        "ai chip export checks",
+        "nvidia ai chip tracking",
+        "donald trump latest news",
+        "who is using nvidia's ai chips?",
+        "nvidia blackwell ai chips",
+        "china ai chip market"
       ],
-      "priority": 40
+      "priority": 39
     },
     {
-      "id": "d7ef9450df106ffe",
-      "slug": "ai-tailwinds-propel-wall-street-to-new-heights-3ad876",
-      "title": "AI Tailwinds Propel Wall Street to New Heights",
-      "dek": "Market Analysis by Davut Karabulut covering: Nasdaq 100, S&P 500, Dow Jones Industrial Average, Intel Corporation. Read Davut Karabulut's Market Analysis on Investing.com",
-      "url": "https://www.investing.com/analysis/ai-tailwinds-propel-wall-street-to-new-heights-200693819",
-      "source": "Investing Us",
+      "id": "2abad8f15434597f",
+      "slug": "microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks--ee56f1",
+      "title": "Microsoft fast-tracks quantum-safe encryption transition to 2027 amid AI security risks: Satya Nadella",
+      "dek": "Because AI can now identify new attacks on the mathematics underlying classical cryptography, organisations face an AI-accelerated threat landscape that demands faster adoption of hybrid cryptography — combining classical and PQC algorithms to ensure resilience and future agility.",
+      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks-satya-nadella-574489-2026-12-19",
+      "source": "Business News India",
       "sourceType": "external",
-      "image": "https://i-invdn-com.investing.com/redesign/images/seo/v2/investingcom_analysis_og.jpg",
-      "publishedAt": "2026-12-18T07:04:00.000Z",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b260c483d8fe-the-security-overhaul-also-comes-at-a-moment-when-microsofts-cloud-and-ai-infrastructure-has-faced-194702878-16x9.jpg?size=1280:720",
+      "publishedAt": "2026-12-19T04:47:10.000Z",
+      "topic": "Security",
+      "tags": [
+        "cybersecurity",
+        "hybrid cryptography",
+        "pqc",
+        "post-quantum cryptography",
+        "cryptographic agility",
+        "microsoft"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "2559c748d0c988e8",
+      "slug": "microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks--163110",
+      "title": "Microsoft fast-tracks quantum-safe encryption rransition to 2027 amid AI security risks: Satya Nadella",
+      "dek": "Because AI can now identify new attacks on the mathematics underlying classical cryptography, organisations face an AI-accelerated threat landscape that demands faster adoption of hybrid cryptography — combining classical and PQC algorithms to ensure resilience and future agility.",
+      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks-satya-nadella-574489-2026-12-19",
+      "source": "Business News India",
+      "sourceType": "external",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b260c483d8fe-the-security-overhaul-also-comes-at-a-moment-when-microsofts-cloud-and-ai-infrastructure-has-faced-194702878-16x9.jpg?size=1280:720",
+      "publishedAt": "2026-12-19T04:47:10.000Z",
+      "topic": "Security",
+      "tags": [
+        "microsoft",
+        "post-quantum cryptography",
+        "mark russinovich",
+        "ai security risks",
+        "quantum safe program",
+        "satya nadella"
+      ],
+      "priority": 38
+    },
+    {
+      "id": "0429e685decdd663",
+      "slug": "best-ai-hr-software-of-2027-80e324",
+      "title": "Best AI HR Software of 2027",
+      "dek": "Transform your workplace with next-gen AI HR software. Explore autonomous tools, pricing iansights, and smart strategies to lead the future.",
+      "url": "https://hackernoon.com/best-ai-hr-software-of-2027",
+      "source": "Hackernoon",
+      "sourceType": "external",
+      "image": "https://cdn.hackernoon.com/images/V0mg4ynf9Adqkc3hZJgM5s9qTjy1-ut03b48.jpeg",
+      "publishedAt": "2026-12-19T04:00:06.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "s&p 500",
-        "dow jones industrial average",
-        "nasdaq 100",
-        "intel corporation"
+        "hr-technology",
+        "hr-talent-management",
+        "good-company",
+        "ai-for-hr",
+        "best-ai-hr-software",
+        "ai-agents-for-hr"
       ],
-      "priority": 40
+      "priority": 38
+    },
+    {
+      "id": "bf66d6cb82fbcc95",
+      "slug": "exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-manag-5759f9",
+      "title": "Exclusive Video Interview with Shailender Kumar, Senior Vice President and Regional Managing Director, India & NetSuite Japan & Asia Pacific, Oracle",
+      "dek": "Scaling AI across India’s public sector requires a foundation built on trust, resilient architecture, and measurable outcomes. In an exclusive interaction with Srikanth RP, Editor, Express Computer, Shailender Kumar, Senior […] The post Exclusive Video Interview with Shailender Kumar, Senior Vice Pr",
+      "url": "https://www.expresscomputer.in/videos/excl-interviews/exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-managing-director-india-netsuite-japan-asia-pacific-oracle/142673/",
+      "source": "Express Computer",
+      "sourceType": "external",
+      "image": "https://cdn1.expresscomputer.in/wp-content/uploads/2026/12/19090227/EC_Excl_Intv_Shailender_Kumar_Oracle_750.jpg",
+      "publishedAt": "2026-12-19T03:35:49.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "videos",
+        "exclusive interviews"
+      ],
+      "priority": 38
     },
     {
       "id": "5d8f0745ea54eb2a",
@@ -259,120 +279,42 @@
       "tags": [
         "Multicloud"
       ],
-      "priority": 40
+      "priority": 37
     },
     {
-      "id": "47f71b19ab4c0cee",
-      "slug": "supply-chain-management-market-competitive-landscape-who-sets-the-pace-edf6c5",
-      "title": "Supply Chain Management Market Competitive Landscape: Who Sets the Pace?",
-      "dek": "The global supply chain management market was valued at USD 25.67 billion in 2024. It is projected to reach USD 48.59 billion by 2030, a [read full press release...]",
-      "url": "https://express-press-release.net/news/2026/12/18/1793304",
-      "source": "Express-press-release",
+      "id": "d0193f504bb540d8",
+      "slug": "the-post-quantum-era-arrived-early-is-your-silicon-ready-0b357f",
+      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+      "dek": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times.",
+      "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+      "source": "Electronic Engineering Times",
       "sourceType": "external",
-      "image": "http://express-press-release.net/news/wp-content/uploads/2015/11/epr-network-big-logo.jpg",
-      "publishedAt": "2026-12-18T06:38:56.000Z",
+      "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2226659198-e1797629194714.jpeg",
+      "publishedAt": "2026-12-19T01:00:00.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "industrial",
-        "supply chain management market",
-        "supply chain management market size",
-        "supply chain management market share",
-        "supply chain management market forecasts",
-        "supply chain management market analysis"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "78ffe3a87d6256a6",
-      "slug": "7-best-enterprise-accounting-software-in-2026-cde95e",
-      "title": "7 Best Enterprise Accounting Software in 2026",
-      "dek": "Compare the 7 best enterprise accounting software for 2026. Review pricing, consolidation, AI, and scalability to find the right platform for your business. The post 7 Best Enterprise Accounting Software in 2026 appeared first on TechRepublic.",
-      "url": "https://www.techrepublic.com/article/enterprise-accounting-software/",
-      "source": "Techrepublic",
-      "sourceType": "external",
-      "image": "https://assets.techrepublic.com/uploads/2022/07/accounting-business-process-automation-rpa-concept-murrstock.jpeg?f=jpeg",
-      "publishedAt": "2026-12-18T06:00:59.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "enterprise accounting software",
-        "software",
-        "accounting",
-        "international",
-        "xero",
-        "accounting software"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "83cc2f1b95455454",
-      "slug": "ai-enterprise-decision-making-software-market-future-scope-demands-and-projected-industr-f12880",
-      "title": "AI Enterprise Decision-Making Software Market Future Scope, Demands and Projected Industry Growths to 2034",
-      "dek": "AI Enterprise Decision-Making Software market size was valued at US$ 232 million in 2025 and is forecast to a readjusted size of US$ 368 million by 2032 with a CAGR of 6.6% during review period. The research report for AI Enterprise Decision-Making Software market serves the need to augment present ",
-      "url": "http://prsync.com/reportsandmarkets/ai-enterprise-decision-making-software-market-future-scope-demands-and-projected-industry-growths-to--5214771/",
-      "source": "Pr Sync",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-18T05:29:55.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "AI"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "caae4fe69e114091",
-      "slug": "amazon-rds-for-oracle-now-supports-the-december-2026-monthly-recommended-patch-c784d9",
-      "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-      "dek": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December Critical Security Patch",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-      "source": "Amazon Web Services",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-18T04:15:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "marketing:marchitecture/databases",
-        "general:products/amazon-rds-for-oracle"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "f6508ba185372ba7",
-      "slug": "google-cloud-details-gemini-agent-setup-for-oracle-databases-bdfe4b",
-      "title": "Google Cloud details Gemini agent setup for Oracle databases",
-      "dek": "Google Cloud published a reference architecture letting Gemini agents query Oracle databases directly, avoiding data migration. The setup uses a coordinator, four subagents, and five configurable connection routes to enable conversational analysis on existing schemas.",
-      "url": "https://completeaitraining.com/news/google-cloud-details-gemini-agent-setup-for-oracle-databases/",
-      "source": "Complete Ai Training",
-      "sourceType": "external",
-      "image": "https://cdn.completeaitraining.com/news_images/google-cloud-details-gemini-agent-setup-for-oracle-databases_2026-12-17.jpg",
-      "publishedAt": "2026-12-18T00:37:55.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "executives and strategy",
-        "operations",
-        "general ai news",
-        "management",
-        "finance",
-        "ai news"
+        "post-quantum cryptography",
+        "blog",
+        "pqc",
+        "advanced notes",
+        "semiconductors",
+        "quantum"
       ],
       "priority": 36
     },
     {
-      "id": "d2eda03beff17a3e",
-      "slug": "one-mistaken-assumption-could-signal-an-opportunity-in-oracle-stock-f38722",
-      "title": "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
-      "dek": "The OpenAI deal is a significant part of Oracle's cloud AI strategy, but how important is it really?",
-      "url": "https://www.fool.com/investing/2026/12/17/one-mistaken-assumption-could-signal-an-opportunity-in-oracle-stock/",
-      "source": "Fool",
-      "sourceType": "external",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/02d00371f7c9a99a3b71495677ecde64e5c4c4d6-1290x860.png",
-      "publishedAt": "2026-12-18T00:19:38.000Z",
-      "topic": "Business & Earnings",
+      "id": "530161bc26ff8fe3",
+      "slug": "ai-transformation-strategies-i-o-5ded84",
+      "title": "\"AI Transformation Strategies\" [I/O]",
+      "dek": "What happens when the ambition to become an AI first company meets the reality of software engineering, why introducing AI can make things worse, where adoption of AI differs from other technologies (and where it doesn't), and how to establish, measure, and iteratively improve objectives. In this \"I",
+      "url": "https://inside.java/podcast/78/",
+      "source": "Inside Java",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/insidejava/ijp-78.mp3?dest-id=2318780",
+      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "topic": "Oracle Ecosystem",
       "tags": [
-        "fd8e8ac6-380a-4276-86b3-cff35a0334b6",
-        "orcl",
-        "technology and telecom",
-        "investing"
+        "AI"
       ],
       "priority": 36
     },
@@ -1984,6 +1926,71 @@
       "topic": "Training & Certification",
       "tags": [
         "AI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "954fb77f408fd5ab",
+      "slug": "time-data-handling-data-storage-91f274",
+      "title": "Time & Data Handling & Data Storage",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham discuss improvements in time and data handling and data storage in Oracle Database 23ai. They are joined by Senior Principal Instructor Serge Moiseev, who explains the benefit of allowing databases to have their own time zones, separate from the",
+      "url": "https://oracleuniversitypodcast.libsyn.com/time-data-handling-data-storage",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP6.mp3?dest-id=3870039",
+      "publishedAt": "2024-09-03T11:00:00.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "Oracle Database"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "a1c4f2cadb715947",
+      "slug": "database-sharding-part-2-5face7",
+      "title": "Database Sharding: Part 2",
+      "dek": "Join hosts Lois Houston and Nikita Abraham in Part 2 of the discussion on database sharding with Ron Soltani, a Senior Principal Database & Security Instructor. They talk about sharding native replication, directory-based sharding, and coordinated backup and restore for sharded databases, explaining",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-2",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP5.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-27T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "43aa5988985c66d9",
+      "slug": "database-sharding-part-1-e6309a",
+      "title": "Database Sharding: Part 1",
+      "dek": "In this two-part episode, hosts Lois Houston and Nikita Abraham are joined by Ron Soltani, a Senior Principal Database & Security Instructor, to discuss the ins and outs of database sharding. In Part 1, they delve into the fundamentals of database sharding, including what it is and how it works, spe",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-1",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP4.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-20T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "119c79ecef58b62d",
+      "slug": "database-security-part-2-ef77d6",
+      "title": "Database Security: Part 2",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham continue their exploration of Oracle Database 23ai's database security capabilities. They are joined once again by Ron Soltani, a Senior Principal Database & Security Instructor, who delves into the intricacies of the new hybrid read-only mode f",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-2",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP3.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-13T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Oracle Database",
+        "Security"
       ],
       "priority": 36
     }
