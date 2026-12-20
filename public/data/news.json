@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:14:38.266Z",
+  "generatedAt": "2026-12-20T23:44:14.845Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -39,231 +39,164 @@
       "priority": 46
     },
     {
-      "id": "84b7d2eb88d2716b",
-      "slug": "commvault-says-post-quantum-fixes-can-t-save-traffic-already-intercepted-04a032",
-      "title": "Commvault says post-quantum fixes can’t save traffic already intercepted",
-      "dek": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built into hardware. Shankaran is field CTO and head of the Americas at the data protection company",
-      "url": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview",
-      "source": "Tnw",
+      "id": "0886be136551656f",
+      "slug": "oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no--57b74e",
+      "title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
+      "dek": "Oracle management says that the demand for GPUs in AI data centers remains robust.",
+      "url": "https://www.fool.com/investing/2026/12/20/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no-brainer-buy/",
+      "source": "Fool",
       "sourceType": "external",
-      "image": "https://media.thenextweb.com/2026/12/vidya-shankaran-commvault-portrait.avif",
-      "publishedAt": "2026-12-19T11:03:45.000Z",
-      "topic": "Security",
+      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/ab5c04d65575c5435fc06bce7a5ff2dff0351d3a-2121x1414.jpg",
+      "publishedAt": "2026-12-20T11:36:01.000Z",
+      "topic": "Oracle Cloud",
       "tags": [
-        "data and security",
-        "security",
-        "quantum tech",
-        "artificial intelligence",
-        "anthropic"
+        "orcl",
+        "nvda",
+        "technology and telecom",
+        "ded75008-22f1-4357-aabd-61591717dd88",
+        "investing"
       ],
       "priority": 43
     },
     {
-      "id": "6b92b699f00301b0",
-      "slug": "hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links-0a5f91",
-      "title": "HSE urged not to use tech company Oracle products due to Israel links",
-      "dek": "‘They’re very proud of their links to the Israeli government ... to the Israeli military’, protesters claim",
-      "url": "https://www.irishtimes.com/health/2026/12/19/hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links/",
-      "source": "The Irish Times",
+      "id": "6923724a4ffb72c1",
+      "slug": "why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers-fd0fd3",
+      "title": "Why Oracle co-developed fault-reporting optics with Credo for its AI data centers",
+      "dek": "Oracle and Credo are co-developing ZeroFlap optics with built-in diagnostics, because one flaky transceiver can stall a costly AI cluster.",
+      "url": "https://www.marketscale.com/industries/software-and-technology/why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers",
+      "source": "Market Scale",
       "sourceType": "external",
-      "image": "https://www.irishtimes.com/resizer/v2/DDZC6CJSIJGZFPYIJ46PXZCFHU.JPG?auth=36fcc2f9ae545e4794ee08e572c3c4f9e0b4337cad8f19b0cf96a29231fe7e65&smart=true&width=630&height=350",
-      "publishedAt": "2026-12-19T11:00:19.000Z",
+      "image": "https://res.cloudinary.com/marketscalecms/image/upload/c_fill,g_auto,ar_16:9,w_1200/f_auto,q_auto/v1/payload/media/news-cover-why-oracle-co-developed-fault-reporting-optics-with-d59d3f32-8952-4021-8aad-b25964b2e765?_a=BAMAABl40",
+      "publishedAt": "2026-12-20T11:12:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "software & technology"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "30eacb4349886988",
+      "slug": "the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check-d41654",
+      "title": "The race to build AI is turning into a race to keep it in check",
+      "dek": "From state fights to guardrail talks, here’s what comes next in 2027.",
+      "url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
+      "source": "Fortune",
+      "sourceType": "external",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305366962-e1797618655171.jpg?w=2048",
+      "publishedAt": "2026-12-20T11:00:00.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "health"
+        "tech",
+        "ai"
       ],
       "priority": 43
     },
     {
-      "id": "ed5550ecc4d1949d",
-      "slug": "how-a-10bn-us-veterans-health-records-contract-became-27bn-with-oracle-28d7a7",
-      "title": "How a $10bn US veterans health records contract became $27bn with Oracle",
-      "dek": "Oracle co-founder Larry Ellison has defended a $17 billion increase in a contract to modernise the US Department of Veterans Affairs' electronic health records system. Appearing before a House committee, Ellison said Oracle inherited a fundamentally flawed project through its Cerner acquisition that",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/oracle-founder-larry-ellison-told-lawmakers-that-the-company-inherited-flawed-project-for-modernizing-the-veterans-health-records-system-that-required-a-complete-overhaul-the-no-bid-va-ehr-contract-ballooned-from-10-billion-to-27-billion-put-in-hot-seat-the-billionaire-defended-17-billion-contract-increase/articleshow/136873789.cms",
-      "source": "The Times Of India",
+      "id": "698e03d715827502",
+      "slug": "the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-1a4c34",
+      "title": "The AI Money-Go-Round: Is Big Tech Spending More Than It Can Earn?",
+      "dek": "Big Tech is pouring billions into AI, but with cash flows under pressure and money circulating within the industry, who's really making a profit?",
+      "url": "https://www.ndtvprofit.com/business/the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-12490128",
+      "source": "Ndtv Profit",
       "sourceType": "external",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136874531/136874531.jpg",
-      "publishedAt": "2026-12-19T10:45:56.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "va electronic health records modernization",
-        "cerner va ehr contract",
-        "va health records modernization cost increase",
-        "u.s. department of veterans affairs",
-        "veterans affairs ehr system cost",
-        "larry ellison va contract increase"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "3c80350e8e5cfb4c",
-      "slug": "top-10-best-web3-cryptocurrencies-in-india-in-2027-548be7",
-      "title": "Top 10 Best Web3 Cryptocurrencies In India In 2027",
-      "dek": "Top 10 Best Web3 Cryptocurrencies in India in 2027 1. Ethereum (ETH) Ethereum is one of the most established blockchain networks supporting the global Web3 ecosystem. Launched in 2015, Ethereum introduced programmable smart contracts that enabled developers to build decentralised applications, finan",
-      "url": "https://www.inventiva.co.in/trends/top-10-best-web3-cryptocurrencies-in-india-in-2027/",
-      "source": "Inventiva",
-      "sourceType": "external",
-      "image": "https://www.inventiva.co.in/wp-content/uploads/2026/12/Inventiva-101.jpg",
-      "publishedAt": "2026-12-19T09:53:53.000Z",
-      "topic": "Java & MySQL",
-      "tags": [
-        "trends"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "0cb581b96a216032",
-      "slug": "globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services-f44c56",
-      "title": "Globant Bets on AI Agents and Outcome-Based Pricing to Transform Services",
-      "dek": "Globant (NYSE:GLOB) outlined an artificial intelligence services model at its Converge 2026 event, with executives arguing that companies need to redesign how work gets done rather than simply add AI tools to existing processes. CEO and co-founder Martín Migoya described the approach as “expertise t",
-      "url": "https://www.themarketsdaily.com/2026/12/19/globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services.html",
-      "source": "Markets Daily",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/globant-sa-logo-1200x675.png?v=20240202075256",
-      "publishedAt": "2026-12-19T09:12:43.000Z",
+      "image": "https://c.ndtvimg.com/2026-06/5ve1gqpo_ai-boom_625x300_27_June_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "publishedAt": "2026-12-20T09:37:09.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "stocks",
-        "partner feed articles"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "9197653ed17ccac0",
-      "slug": "one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-0104bc",
-      "title": "One Query, Three Laps: I Ran My 3D Tuning Film in a Real Oracle Lab",
-      "dek": "Hey folks. I made a short 3D film where one SQL query drives three laps of a rainy night circuit. Lap 1 is a full table scan. In the pit the crew gathers stats and adds an index, so lap 2 is an index range scan. At the second stop the table gets split into one partition per day, and lap 3 only reads",
-      "url": "https://dev.to/der_dba/one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-1cik",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbp0eymaemlbvf94iyrvx.png",
-      "publishedAt": "2026-12-19T09:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "database",
-        "sql",
-        "oracle",
-        "performance"
+        "ndtv profit"
       ],
       "priority": 41
     },
     {
-      "id": "ad947720e7449440",
-      "slug": "promising-blockchain-stocks-to-research-december-17th-aeadc0",
-      "title": "Promising Blockchain Stocks To Research – December 17th",
-      "dek": "Core Scientific, Figure Technology Solutions, Nukkleus, Bitdeer Technologies Group, Globant, Mercurity Fintech, and BTQ Technologies are the seven Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies that develop",
-      "url": "https://www.defenseworld.net/2026/12/19/promising-blockchain-stocks-to-research-december-17th.html",
-      "source": "Defenseworld Net",
+      "id": "dc7e936515124723",
+      "slug": "alphabet-stock-could-rally-82-as-google-scales-ai-chips-c848c3",
+      "title": "Alphabet Stock Could Rally 82% As Google Scales Ai Chips",
+      "dek": "Alphabet is expanding its AI business through custom TPU systems, with one analyst seeing a major new revenue stream beyond Search and Cloud.",
+      "url": "https://www.btin.co.in/alphabet-stock-could-rally-82-as-google-scales-ai-chips-124763",
+      "source": "Business Times India",
       "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
-      "publishedAt": "2026-12-19T06:14:56.000Z",
+      "image": "https://data.btin.co.in/data/images/full/3052/alphabet-google.png",
+      "publishedAt": "2026-12-20T09:27:32.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "companies",
+        "alphabet",
+        "google cloud",
+        "tensor processing units",
+        "gemini",
+        "citizens",
+        "nvidia"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "b3d4dd7bed22a7c7",
+      "slug": "promising-blockchain-stocks-to-research-december-17th-0b7f37",
+      "title": "Promising Blockchain Stocks To Research – December 17th",
+      "dek": "Core Scientific, Figure Technology Solutions, Nukkleus, Bitdeer Technologies Group, Globant, Mercurity Fintech, and BTQ Technologies are the seven Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies that develop",
+      "url": "https://www.americanbankingnews.com/2026/12/20/promising-blockchain-stocks-to-research-december-17th.html",
+      "source": "Americanbankingnews",
+      "sourceType": "external",
+      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
+      "publishedAt": "2026-12-20T09:12:43.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "market news",
         "partner feed articles"
       ],
-      "priority": 39
+      "priority": 41
     },
     {
-      "id": "69791ee442576874",
-      "slug": "can-washington-stop-china-from-accessing-nvidia-chips-through-overseas-data-centres-b448d7",
-      "title": "Can Washington Stop China From Accessing Nvidia Chips Through Overseas Data Centres?",
-      "dek": "Nvidia’s processors power cloud infrastructure, AI laboratories and businesses across the world. But investigations into alleged diversion to China have exposed how difficult it is to track who ultimately accesses the technology, prompting Washington and Nvidia to tighten checks on overseas data cen",
-      "url": "https://www.outlookindia.com/international/nvidia-ai-chips-china-diversion-megaspeed-export-controls",
-      "source": "Outlook",
+      "id": "ca888391bc23c2fc",
+      "slug": "oracle-risk-reward-dynamic-still-favors-the-buyers-dbbf80",
+      "title": "Oracle: Risk-Reward Dynamic Still Favors The Buyers",
+      "dek": "The bull case for Oracle: OCI grew 146%, GPU utilization reached 98%, and 13x forward earnings may underprice growth amid lease risks.",
+      "url": "https://seekingalpha.com/article/4979262-oracle-risk-reward-dynamic-still-favors-the-buyers",
+      "source": "Seeking Alpha",
       "sourceType": "external",
-      "image": "https://cf-images.assettype.com/outlookindia/2026-12-19/8nluq84k/Explainer-Images-97.png",
-      "publishedAt": "2026-12-19T05:56:57.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "ai chip export checks",
-        "nvidia ai chip tracking",
-        "donald trump latest news",
-        "who is using nvidia's ai chips?",
-        "nvidia blackwell ai chips",
-        "china ai chip market"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "2abad8f15434597f",
-      "slug": "microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks--ee56f1",
-      "title": "Microsoft fast-tracks quantum-safe encryption transition to 2027 amid AI security risks: Satya Nadella",
-      "dek": "Because AI can now identify new attacks on the mathematics underlying classical cryptography, organisations face an AI-accelerated threat landscape that demands faster adoption of hybrid cryptography — combining classical and PQC algorithms to ensure resilience and future agility.",
-      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks-satya-nadella-574489-2026-12-19",
-      "source": "Business News India",
-      "sourceType": "external",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b260c483d8fe-the-security-overhaul-also-comes-at-a-moment-when-microsofts-cloud-and-ai-infrastructure-has-faced-194702878-16x9.jpg?size=1280:720",
-      "publishedAt": "2026-12-19T04:47:10.000Z",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1261350454/image_1261350454.jpg?io=getty-c-w1280",
+      "publishedAt": "2026-12-20T09:01:51.000Z",
       "topic": "Security",
       "tags": [
-        "cybersecurity",
-        "hybrid cryptography",
-        "pqc",
-        "post-quantum cryptography",
-        "cryptographic agility",
-        "microsoft"
+        "red wood investments",
+        "orcl"
       ],
-      "priority": 38
+      "priority": 41
     },
     {
-      "id": "2559c748d0c988e8",
-      "slug": "microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks--163110",
-      "title": "Microsoft fast-tracks quantum-safe encryption rransition to 2027 amid AI security risks: Satya Nadella",
-      "dek": "Because AI can now identify new attacks on the mathematics underlying classical cryptography, organisations face an AI-accelerated threat landscape that demands faster adoption of hybrid cryptography — combining classical and PQC algorithms to ensure resilience and future agility.",
-      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks-satya-nadella-574489-2026-12-19",
-      "source": "Business News India",
+      "id": "170730d235206d62",
+      "slug": "new-to-ai-the-big-picture-for-dbas-in-5-minutes-1f0343",
+      "title": "New to AI? The Big Picture for DBAs in 5 Minutes",
+      "dek": "Hi all. This is the first post of a small series called New to AI? Short posts, one topic each, written for DBAs who keep hearing the words and want the picture without a 40-minute talk. I'll link the official docs, so you can check me. Today: the big picture. What a model actually does A large lang",
+      "url": "https://dev.to/der_dba/new-to-ai-the-big-picture-for-dbas-in-5-minutes-3c6a",
+      "source": "Dev Community",
       "sourceType": "external",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b260c483d8fe-the-security-overhaul-also-comes-at-a-moment-when-microsofts-cloud-and-ai-infrastructure-has-faced-194702878-16x9.jpg?size=1280:720",
-      "publishedAt": "2026-12-19T04:47:10.000Z",
-      "topic": "Security",
-      "tags": [
-        "microsoft",
-        "post-quantum cryptography",
-        "mark russinovich",
-        "ai security risks",
-        "quantum safe program",
-        "satya nadella"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "0429e685decdd663",
-      "slug": "best-ai-hr-software-of-2027-80e324",
-      "title": "Best AI HR Software of 2027",
-      "dek": "Transform your workplace with next-gen AI HR software. Explore autonomous tools, pricing iansights, and smart strategies to lead the future.",
-      "url": "https://hackernoon.com/best-ai-hr-software-of-2027",
-      "source": "Hackernoon",
-      "sourceType": "external",
-      "image": "https://cdn.hackernoon.com/images/V0mg4ynf9Adqkc3hZJgM5s9qTjy1-ut03b48.jpeg",
-      "publishedAt": "2026-12-19T04:00:06.000Z",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe69b418j64e1o0mtin9j.png",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "hr-technology",
-        "hr-talent-management",
-        "good-company",
-        "ai-for-hr",
-        "best-ai-hr-software",
-        "ai-agents-for-hr"
+        "tutorial",
+        "ai",
+        "database",
+        "beginners"
       ],
-      "priority": 38
+      "priority": 40
     },
     {
-      "id": "bf66d6cb82fbcc95",
-      "slug": "exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-manag-5759f9",
-      "title": "Exclusive Video Interview with Shailender Kumar, Senior Vice President and Regional Managing Director, India & NetSuite Japan & Asia Pacific, Oracle",
-      "dek": "Scaling AI across India’s public sector requires a foundation built on trust, resilient architecture, and measurable outcomes. In an exclusive interaction with Srikanth RP, Editor, Express Computer, Shailender Kumar, Senior […] The post Exclusive Video Interview with Shailender Kumar, Senior Vice Pr",
-      "url": "https://www.expresscomputer.in/videos/excl-interviews/exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-managing-director-india-netsuite-japan-asia-pacific-oracle/142673/",
-      "source": "Express Computer",
+      "id": "4149d8929a3d93cb",
+      "slug": "mastering-oracle-database-connectivity-with-python-oracledb-91dc37",
+      "title": "Mastering Oracle Database Connectivity with python-oracledb",
+      "dek": "Learn how to connect Python to Oracle DB using python-oracledb. Master Thin/Thick modes, mTLS wallets, and AI-driven SQL execution today! The post Mastering Oracle Database Connectivity with python-oracledb appeared first on SourceTrail.",
+      "url": "https://www.sourcetrail.com/python/mastering-oracle-database-connectivity-with-python-oracledb/",
+      "source": "Sourcetrail",
       "sourceType": "external",
-      "image": "https://cdn1.expresscomputer.in/wp-content/uploads/2026/12/19090227/EC_Excl_Intv_Shailender_Kumar_Oracle_750.jpg",
-      "publishedAt": "2026-12-19T03:35:49.000Z",
-      "topic": "Applications & NetSuite",
+      "image": "https://www.sourcetrail.com/wp-content/uploads/2026/12/Ejecutar-SQL-con-python-oracledb_pex1181359.jpg",
+      "publishedAt": "2026-12-20T02:02:01.000Z",
+      "topic": "AI & Database",
       "tags": [
-        "videos",
-        "exclusive interviews"
+        "python",
+        "sql"
       ],
-      "priority": 38
+      "priority": 36
     },
     {
       "id": "5d8f0745ea54eb2a",
@@ -278,43 +211,6 @@
       "topic": "Training & Certification",
       "tags": [
         "Multicloud"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "d0193f504bb540d8",
-      "slug": "the-post-quantum-era-arrived-early-is-your-silicon-ready-0b357f",
-      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-      "dek": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times.",
-      "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
-      "source": "Electronic Engineering Times",
-      "sourceType": "external",
-      "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_2226659198-e1797629194714.jpeg",
-      "publishedAt": "2026-12-19T01:00:00.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "post-quantum cryptography",
-        "blog",
-        "pqc",
-        "advanced notes",
-        "semiconductors",
-        "quantum"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "530161bc26ff8fe3",
-      "slug": "ai-transformation-strategies-i-o-5ded84",
-      "title": "\"AI Transformation Strategies\" [I/O]",
-      "dek": "What happens when the ambition to become an AI first company meets the reality of software engineering, why introducing AI can make things worse, where adoption of AI differs from other technologies (and where it doesn't), and how to establish, measure, and iteratively improve objectives. In this \"I",
-      "url": "https://inside.java/podcast/78/",
-      "source": "Inside Java",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/insidejava/ijp-78.mp3?dest-id=2318780",
-      "publishedAt": "2026-12-17T09:00:00.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "AI"
       ],
       "priority": 36
     },
@@ -1991,6 +1887,88 @@
       "tags": [
         "Oracle Database",
         "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "ffc09f7346e6f6b5",
+      "slug": "database-security-part-1-b4c13f",
+      "title": "Database Security: Part 1",
+      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they dive into the critical topic of database security. In the first of a two-part series on database security in Oracle Database 23ai, they discuss the importance of protecting dat",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-1",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP2.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-06T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Oracle Database",
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "7c3ad34d1ff092f6",
+      "slug": "blockchain-tables-a4f246",
+      "title": "Blockchain Tables",
+      "dek": "In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham kick off a new season with a deep dive into the latest features of Oracle Database 23ai. Joined by Bill Millar, a Senior Principal Database & MySQL Instructor, they explore the new enhancements to blockchain tabl",
+      "url": "https://oracleuniversitypodcast.libsyn.com/blockchain-tables",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP1.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-30T11:00:00.000Z",
+      "topic": "Training & Certification",
+      "tags": [
+        "Oracle Database",
+        "MySQL",
+        "Oracle University"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "ff92a6749fa996f7",
+      "slug": "database-essentials-027d69",
+      "title": "Database Essentials",
+      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Hope Fisher, Oracle's Product Manager for Database Technologies, as they break down the basics of databases, explore different database management systems, and delve into database development. Whether you're a newcomer or just need a refresher, ",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-essentials",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP1.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-23T14:00:00.000Z",
+      "topic": "AI & Database",
+      "tags": [],
+      "priority": 36
+    },
+    {
+      "id": "f046bd97147c0cf8",
+      "slug": "container-engine-for-kubernetes-security-practices-26ab8f",
+      "title": "Container Engine for Kubernetes: Security Practices",
+      "dek": "In the season's final episode, hosts Lois Houston and Nikita Abraham interview senior OCI instructor Mahendra Mehra about the security practices that are vital for OKE clusters on OCI. Mahendra shares his expert insights on the importance of Kubernetes security, especially in today's digital landsca",
+      "url": "https://oracleuniversitypodcast.libsyn.com/container-engine-for-kubernetes-security-practices",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP7.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-16T14:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "OCI",
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "be8b92279cd0831f",
+      "slug": "working-with-self-managed-nodes-and-managing-kubernetes-deployments-8517e3",
+      "title": "Working with Self-Managed Nodes and Managing Kubernetes Deployments",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham speak with senior OCI instructor Mahendra Mehra about the capabilities of self-managed nodes in Kubernetes, including how they offer complete control over worker nodes in your OCI Container Engine for Kubernetes environment. They also explore th",
+      "url": "https://oracleuniversitypodcast.libsyn.com/working-with-self-managed-nodes-and-managing-kubernetes-deployments",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP6.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-09T14:00:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "OCI"
       ],
       "priority": 36
     }

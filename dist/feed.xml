@@ -6,7 +6,7 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:14:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:44:14 GMT</lastBuildDate>
     
     <item>
       <title>Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement</title>
@@ -27,112 +27,85 @@
       <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-First-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
     </item>
     <item>
-      <title>Commvault says post-quantum fixes can’t save traffic already intercepted</title>
-      <link>https://oracle-university.com/stories/commvault-says-post-quantum-fixes-can-t-save-traffic-already-intercepted-04a032/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/commvault-says-post-quantum-fixes-can-t-save-traffic-already-intercepted-04a032/</guid>
-      <pubDate>Sat, 19 Dec 2026 11:03:45 GMT</pubDate>
-      <category>Security</category>
-      <description>No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built into hardware. Shankaran is field CTO and head of the Americas at the data protection company</description>
-      <source url="https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview">Tnw</source>
+      <title>Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy</title>
+      <link>https://oracle-university.com/stories/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no--57b74e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no--57b74e/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:36:01 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Oracle management says that the demand for GPUs in AI data centers remains robust.</description>
+      <source url="https://www.fool.com/investing/2026/12/20/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no-brainer-buy/">Fool</source>
     </item>
     <item>
-      <title>HSE urged not to use tech company Oracle products due to Israel links</title>
-      <link>https://oracle-university.com/stories/hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links-0a5f91/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links-0a5f91/</guid>
-      <pubDate>Sat, 19 Dec 2026 11:00:19 GMT</pubDate>
+      <title>Why Oracle co-developed fault-reporting optics with Credo for its AI data centers</title>
+      <link>https://oracle-university.com/stories/why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers-fd0fd3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers-fd0fd3/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:12:00 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>Oracle and Credo are co-developing ZeroFlap optics with built-in diagnostics, because one flaky transceiver can stall a costly AI cluster.</description>
+      <source url="https://www.marketscale.com/industries/software-and-technology/why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers">Market Scale</source>
+    </item>
+    <item>
+      <title>The race to build AI is turning into a race to keep it in check</title>
+      <link>https://oracle-university.com/stories/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check-d41654/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check-d41654/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>‘They’re very proud of their links to the Israeli government ... to the Israeli military’, protesters claim</description>
-      <source url="https://www.irishtimes.com/health/2026/12/19/hse-urged-not-to-use-tech-company-oracle-products-due-to-israel-links/">The Irish Times</source>
+      <description>From state fights to guardrail talks, here’s what comes next in 2027.</description>
+      <source url="https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/">Fortune</source>
     </item>
     <item>
-      <title>How a $10bn US veterans health records contract became $27bn with Oracle</title>
-      <link>https://oracle-university.com/stories/how-a-10bn-us-veterans-health-records-contract-became-27bn-with-oracle-28d7a7/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/how-a-10bn-us-veterans-health-records-contract-became-27bn-with-oracle-28d7a7/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:45:56 GMT</pubDate>
+      <title>The AI Money-Go-Round: Is Big Tech Spending More Than It Can Earn?</title>
+      <link>https://oracle-university.com/stories/the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-1a4c34/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-1a4c34/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:37:09 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Big Tech is pouring billions into AI, but with cash flows under pressure and money circulating within the industry, who&#39;s really making a profit?</description>
+      <source url="https://www.ndtvprofit.com/business/the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-12490128">Ndtv Profit</source>
+    </item>
+    <item>
+      <title>Alphabet Stock Could Rally 82% As Google Scales Ai Chips</title>
+      <link>https://oracle-university.com/stories/alphabet-stock-could-rally-82-as-google-scales-ai-chips-c848c3/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/alphabet-stock-could-rally-82-as-google-scales-ai-chips-c848c3/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:27:32 GMT</pubDate>
       <category>Business &amp; Earnings</category>
-      <description>Oracle co-founder Larry Ellison has defended a $17 billion increase in a contract to modernise the US Department of Veterans Affairs&#39; electronic health records system. Appearing before a House committee, Ellison said Oracle inherited a fundamentally flawed project through its Cerner acquisition that</description>
-      <source url="https://timesofindia.indiatimes.com/technology/tech-news/oracle-founder-larry-ellison-told-lawmakers-that-the-company-inherited-flawed-project-for-modernizing-the-veterans-health-records-system-that-required-a-complete-overhaul-the-no-bid-va-ehr-contract-ballooned-from-10-billion-to-27-billion-put-in-hot-seat-the-billionaire-defended-17-billion-contract-increase/articleshow/136873789.cms">The Times Of India</source>
-    </item>
-    <item>
-      <title>Top 10 Best Web3 Cryptocurrencies In India In 2027</title>
-      <link>https://oracle-university.com/stories/top-10-best-web3-cryptocurrencies-in-india-in-2027-548be7/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/top-10-best-web3-cryptocurrencies-in-india-in-2027-548be7/</guid>
-      <pubDate>Sat, 19 Dec 2026 09:53:53 GMT</pubDate>
-      <category>Java &amp; MySQL</category>
-      <description>Top 10 Best Web3 Cryptocurrencies in India in 2027 1. Ethereum (ETH) Ethereum is one of the most established blockchain networks supporting the global Web3 ecosystem. Launched in 2015, Ethereum introduced programmable smart contracts that enabled developers to build decentralised applications, finan</description>
-      <source url="https://www.inventiva.co.in/trends/top-10-best-web3-cryptocurrencies-in-india-in-2027/">Inventiva</source>
-    </item>
-    <item>
-      <title>Globant Bets on AI Agents and Outcome-Based Pricing to Transform Services</title>
-      <link>https://oracle-university.com/stories/globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services-f44c56/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services-f44c56/</guid>
-      <pubDate>Sat, 19 Dec 2026 09:12:43 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>Globant (NYSE:GLOB) outlined an artificial intelligence services model at its Converge 2026 event, with executives arguing that companies need to redesign how work gets done rather than simply add AI tools to existing processes. CEO and co-founder Martín Migoya described the approach as “expertise t</description>
-      <source url="https://www.themarketsdaily.com/2026/12/19/globant-bets-on-ai-agents-and-outcome-based-pricing-to-transform-services.html">Markets Daily</source>
-    </item>
-    <item>
-      <title>One Query, Three Laps: I Ran My 3D Tuning Film in a Real Oracle Lab</title>
-      <link>https://oracle-university.com/stories/one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-0104bc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-0104bc/</guid>
-      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
-      <category>AI &amp; Database</category>
-      <description>Hey folks. I made a short 3D film where one SQL query drives three laps of a rainy night circuit. Lap 1 is a full table scan. In the pit the crew gathers stats and adds an index, so lap 2 is an index range scan. At the second stop the table gets split into one partition per day, and lap 3 only reads</description>
-      <source url="https://dev.to/der_dba/one-query-three-laps-i-ran-my-3d-tuning-film-in-a-real-oracle-lab-1cik">Dev Community</source>
+      <description>Alphabet is expanding its AI business through custom TPU systems, with one analyst seeing a major new revenue stream beyond Search and Cloud.</description>
+      <source url="https://www.btin.co.in/alphabet-stock-could-rally-82-as-google-scales-ai-chips-124763">Business Times India</source>
     </item>
     <item>
       <title>Promising Blockchain Stocks To Research – December 17th</title>
-      <link>https://oracle-university.com/stories/promising-blockchain-stocks-to-research-december-17th-aeadc0/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/promising-blockchain-stocks-to-research-december-17th-aeadc0/</guid>
-      <pubDate>Sat, 19 Dec 2026 06:14:56 GMT</pubDate>
+      <link>https://oracle-university.com/stories/promising-blockchain-stocks-to-research-december-17th-0b7f37/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/promising-blockchain-stocks-to-research-december-17th-0b7f37/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:12:43 GMT</pubDate>
       <category>Business &amp; Earnings</category>
       <description>Core Scientific, Figure Technology Solutions, Nukkleus, Bitdeer Technologies Group, Globant, Mercurity Fintech, and BTQ Technologies are the seven Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies that develop</description>
-      <source url="https://www.defenseworld.net/2026/12/19/promising-blockchain-stocks-to-research-december-17th.html">Defenseworld Net</source>
+      <source url="https://www.americanbankingnews.com/2026/12/20/promising-blockchain-stocks-to-research-december-17th.html">Americanbankingnews</source>
     </item>
     <item>
-      <title>Can Washington Stop China From Accessing Nvidia Chips Through Overseas Data Centres?</title>
-      <link>https://oracle-university.com/stories/can-washington-stop-china-from-accessing-nvidia-chips-through-overseas-data-centres-b448d7/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/can-washington-stop-china-from-accessing-nvidia-chips-through-overseas-data-centres-b448d7/</guid>
-      <pubDate>Sat, 19 Dec 2026 05:56:57 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>Nvidia’s processors power cloud infrastructure, AI laboratories and businesses across the world. But investigations into alleged diversion to China have exposed how difficult it is to track who ultimately accesses the technology, prompting Washington and Nvidia to tighten checks on overseas data cen</description>
-      <source url="https://www.outlookindia.com/international/nvidia-ai-chips-china-diversion-megaspeed-export-controls">Outlook</source>
-    </item>
-    <item>
-      <title>Microsoft fast-tracks quantum-safe encryption transition to 2027 amid AI security risks: Satya Nadella</title>
-      <link>https://oracle-university.com/stories/microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks--ee56f1/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks--ee56f1/</guid>
-      <pubDate>Sat, 19 Dec 2026 04:47:10 GMT</pubDate>
+      <title>Oracle: Risk-Reward Dynamic Still Favors The Buyers</title>
+      <link>https://oracle-university.com/stories/oracle-risk-reward-dynamic-still-favors-the-buyers-dbbf80/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-risk-reward-dynamic-still-favors-the-buyers-dbbf80/</guid>
+      <pubDate>Sun, 20 Dec 2026 09:01:51 GMT</pubDate>
       <category>Security</category>
-      <description>Because AI can now identify new attacks on the mathematics underlying classical cryptography, organisations face an AI-accelerated threat landscape that demands faster adoption of hybrid cryptography — combining classical and PQC algorithms to ensure resilience and future agility.</description>
-      <source url="https://www.businesstoday.in/technology/artificial-intelligence/story/microsoft-fast-tracks-quantum-safe-encryption-transition-to-2027-amid-ai-security-risks-satya-nadella-574489-2026-12-19">Business News India</source>
+      <description>The bull case for Oracle: OCI grew 146%, GPU utilization reached 98%, and 13x forward earnings may underprice growth amid lease risks.</description>
+      <source url="https://seekingalpha.com/article/4979262-oracle-risk-reward-dynamic-still-favors-the-buyers">Seeking Alpha</source>
     </item>
     <item>
-      <title>Microsoft fast-tracks quantum-safe encryption rransition to 2027 amid AI security risks: Satya Nadella</title>
-      <link>https://oracle-university.com/stories/microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks--163110/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks--163110/</guid>
-      <pubDate>Sat, 19 Dec 2026 04:47:10 GMT</pubDate>
-      <category>Security</category>
-      <description>Because AI can now identify new attacks on the mathematics underlying classical cryptography, organisations face an AI-accelerated threat landscape that demands faster adoption of hybrid cryptography — combining classical and PQC algorithms to ensure resilience and future agility.</description>
-      <source url="https://www.businesstoday.in/technology/artificial-intelligence/story/microsoft-fast-tracks-quantum-safe-encryption-rransition-to-2027-amid-ai-security-risks-satya-nadella-574489-2026-12-19">Business News India</source>
-    </item>
-    <item>
-      <title>Best AI HR Software of 2027</title>
-      <link>https://oracle-university.com/stories/best-ai-hr-software-of-2027-80e324/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/best-ai-hr-software-of-2027-80e324/</guid>
-      <pubDate>Sat, 19 Dec 2026 04:00:06 GMT</pubDate>
+      <title>New to AI? The Big Picture for DBAs in 5 Minutes</title>
+      <link>https://oracle-university.com/stories/new-to-ai-the-big-picture-for-dbas-in-5-minutes-1f0343/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/new-to-ai-the-big-picture-for-dbas-in-5-minutes-1f0343/</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>Transform your workplace with next-gen AI HR software. Explore autonomous tools, pricing iansights, and smart strategies to lead the future.</description>
-      <source url="https://hackernoon.com/best-ai-hr-software-of-2027">Hackernoon</source>
+      <description>Hi all. This is the first post of a small series called New to AI? Short posts, one topic each, written for DBAs who keep hearing the words and want the picture without a 40-minute talk. I&#39;ll link the official docs, so you can check me. Today: the big picture. What a model actually does A large lang</description>
+      <source url="https://dev.to/der_dba/new-to-ai-the-big-picture-for-dbas-in-5-minutes-3c6a">Dev Community</source>
     </item>
     <item>
-      <title>Exclusive Video Interview with Shailender Kumar, Senior Vice President and Regional Managing Director, India &amp; NetSuite Japan &amp; Asia Pacific, Oracle</title>
-      <link>https://oracle-university.com/stories/exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-manag-5759f9/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-manag-5759f9/</guid>
-      <pubDate>Sat, 19 Dec 2026 03:35:49 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>Scaling AI across India’s public sector requires a foundation built on trust, resilient architecture, and measurable outcomes. In an exclusive interaction with Srikanth RP, Editor, Express Computer, Shailender Kumar, Senior […] The post Exclusive Video Interview with Shailender Kumar, Senior Vice Pr</description>
-      <source url="https://www.expresscomputer.in/videos/excl-interviews/exclusive-video-interview-with-shailender-kumar-senior-vice-president-and-regional-managing-director-india-netsuite-japan-asia-pacific-oracle/142673/">Express Computer</source>
+      <title>Mastering Oracle Database Connectivity with python-oracledb</title>
+      <link>https://oracle-university.com/stories/mastering-oracle-database-connectivity-with-python-oracledb-91dc37/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/mastering-oracle-database-connectivity-with-python-oracledb-91dc37/</guid>
+      <pubDate>Sun, 20 Dec 2026 02:02:01 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Learn how to connect Python to Oracle DB using python-oracledb. Master Thin/Thick modes, mTLS wallets, and AI-driven SQL execution today! The post Mastering Oracle Database Connectivity with python-oracledb appeared first on SourceTrail.</description>
+      <source url="https://www.sourcetrail.com/python/mastering-oracle-database-connectivity-with-python-oracledb/">Sourcetrail</source>
     </item>
     <item>
       <title>Wait—Which Cloud Are We In?</title>
@@ -142,24 +115,6 @@
       <category>Training &amp; Certification</category>
       <description>The application is private, the infrastructure is public, and the architecture diagram suddenly needs a translator. In this special Cloud episode of Oracle Academy Tech Chat, we untangle public cloud, private cloud, hybrid cloud, and multicloud. Discover why a workload&#39;s location, operating model, a</description>
       <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/waitwhich-cloud-are-we-in">Oracle Academy Tech Chat</source>
-    </item>
-    <item>
-      <title>The Post-Quantum Era Arrived Early. Is Your Silicon Ready?</title>
-      <link>https://oracle-university.com/stories/the-post-quantum-era-arrived-early-is-your-silicon-ready-0b357f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-post-quantum-era-arrived-early-is-your-silicon-ready-0b357f/</guid>
-      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times.</description>
-      <source url="https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/">Electronic Engineering Times</source>
-    </item>
-    <item>
-      <title>&quot;AI Transformation Strategies&quot; [I/O]</title>
-      <link>https://oracle-university.com/stories/ai-transformation-strategies-i-o-5ded84/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/ai-transformation-strategies-i-o-5ded84/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>What happens when the ambition to become an AI first company meets the reality of software engineering, why introducing AI can make things worse, where adoption of AI differs from other technologies (and where it doesn&#39;t), and how to establish, measure, and iteratively improve objectives. In this &quot;I</description>
-      <source url="https://inside.java/podcast/78/">Inside Java</source>
     </item>
     <item>
       <title>Publicly Accessible: A Phrase With Consequences</title>
@@ -457,6 +412,51 @@
       <category>Training &amp; Certification</category>
       <description>In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham dive into Oracle Fusion Cloud Applications and the new courses and certifications on offer. They are joined by Oracle Fusion Apps experts Patrick McBride and Bill Lawson who introduce the concept of Oracle Modern</description>
       <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-oracle-fusion-cloud-applications-foundations-training-certifications">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Best of 2025: Introduction to MySQL</title>
+      <link>https://oracle-university.com/stories/best-of-2025-introduction-to-mysql-2273ef/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/best-of-2025-introduction-to-mysql-2273ef/</guid>
+      <pubDate>Tue, 02 Dec 2025 05:00:00 GMT</pubDate>
+      <category>AI &amp; Database</category>
+      <description>Join hosts Lois Houston and Nikita Abraham as they explore the world of MySQL 8.4. Together with Perside Foster, a MySQL Principal Solution Engineer, they break down the fundamentals of MySQL, its wide range of applications, and why it&#39;s so popular among developers and database administrators. This </description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-introduction-to-mysql">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>The Transformative Power of Low Code Development</title>
+      <link>https://oracle-university.com/stories/the-transformative-power-of-low-code-development-d12adc/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-transformative-power-of-low-code-development-d12adc/</guid>
+      <pubDate>Tue, 25 Nov 2025 13:00:00 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>In this Episode Orlaith Lawton speaks with Oracle ACE Roberto Capancioni about the importance of APEX and why it is the world&#39;s most popular low-code application platform. ------------------------------------------------------ Episode Transcript: 00:00:00:00 - 00:00:35:14 Unknown Welcome to the Orac</description>
+      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-transformative-power-of-low-code-development">Oracle Academy Tech Chat</source>
+    </item>
+    <item>
+      <title>Understanding Security Risks and Threats in the Cloud - Part 1</title>
+      <link>https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/understanding-security-risks-and-threats-in-the-cloud-part-1-82a4a9/</guid>
+      <pubDate>Tue, 18 Nov 2025 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>This week, Lois Houston and Nikita Abraham are joined by Principal OCI Instructor Orlando Gentil to explore what truly keeps data safe, and what puts it at risk. They discuss the CIA triad, dive into hashing and encryption, and shed light on how cyber threats like malware, phishing, and ransomware t</description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/understanding-security-risks-and-threats-in-the-cloud-part-1">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Networking &amp; Security Essentials</title>
+      <link>https://oracle-university.com/stories/networking-security-essentials-113af4/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/networking-security-essentials-113af4/</guid>
+      <pubDate>Tue, 11 Nov 2025 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>How do all your devices connect and stay safe in the cloud? In this episode, Lois Houston and Nikita Abraham talk with OCI instructors Sergio Castro and Orlando Gentil about the basics of how networks work and the simple steps that help protect them. You&#39;ll learn how information gets from one place </description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/networking-security-essentials">Oracle University Podcast</source>
+    </item>
+    <item>
+      <title>Inside Cloud Networking</title>
+      <link>https://oracle-university.com/stories/inside-cloud-networking-90fb7c/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/inside-cloud-networking-90fb7c/</guid>
+      <pubDate>Tue, 04 Nov 2025 12:00:00 GMT</pubDate>
+      <category>Oracle Cloud</category>
+      <description>In this episode, hosts Lois Houston and Nikita Abraham team up with Senior Principal OCI Instructor Sergio Castro to unpack the basics of cloud networking and the Domain Name System (DNS). You&#39;ll learn how local and virtual networks connect devices, and how DNS seamlessly translates familiar names l</description>
+      <source url="https://oracleuniversitypodcast.libsyn.com/inside-cloud-networking">Oracle University Podcast</source>
     </item>
   </channel>
 </rss>
