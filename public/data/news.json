@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:44:14.845Z",
+  "generatedAt": "2026-12-22T02:15:14.950Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -39,139 +39,341 @@
       "priority": 46
     },
     {
-      "id": "0886be136551656f",
-      "slug": "oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no--57b74e",
-      "title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
-      "dek": "Oracle management says that the demand for GPUs in AI data centers remains robust.",
-      "url": "https://www.fool.com/investing/2026/12/20/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no-brainer-buy/",
-      "source": "Fool",
+      "id": "d9e863e83e69c8f7",
+      "slug": "why-is-alphabet-stock-surging-today-1d5ee0",
+      "title": "Why is Alphabet stock surging today?",
+      "dek": "ONLY AVAILABLE IN PAID PLANS",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-surging-today-93CH-5098386",
+      "source": "Investing Us",
       "sourceType": "external",
-      "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/ab5c04d65575c5435fc06bce7a5ff2dff0351d3a-2121x1414.jpg",
-      "publishedAt": "2026-12-20T11:36:01.000Z",
-      "topic": "Oracle Cloud",
+      "image": "https://content-media.investing.com/news/LYNXMPEB3G0RT_M.jpg",
+      "publishedAt": "2026-12-21T14:11:06.000Z",
+      "topic": "Business & Earnings",
+      "tags": [],
+      "priority": 43
+    },
+    {
+      "id": "db21e34f0d515368",
+      "slug": "it-security-news-hourly-summary-2026-12-21-15h-microsoft-warns-untested-drivers-are-reac-e983ec",
+      "title": "IT Security News Hourly Summary 2026-12-21 15h : Microsoft Warns Untested Drivers Are Reaching Windows PCs, Tightens Security Rules and 25 more posts",
+      "dek": "26 posts published in the last hour, including: Microsoft Warns Untested Drivers Are Reaching Windows PCs, Tightens Security Rules; Max-Severity…",
+      "url": "https://www.itsecuritynews.info/it-security-news-hourly-summary-2026-12-21-15h-microsoft-warns-untested-drivers-are-reaching-windows-pcs-tightens-security-rules-and-25-more-posts/",
+      "source": "It Security News",
+      "sourceType": "external",
+      "image": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/itsecuritynews-512x512-1.webp",
+      "publishedAt": "2026-12-21T14:00:13.000Z",
+      "topic": "Security",
       "tags": [
-        "orcl",
-        "nvda",
-        "technology and telecom",
-        "ded75008-22f1-4357-aabd-61591717dd88",
-        "investing"
+        "hourly summary",
+        "apache traffic server",
+        "advancedmd",
+        "nestlé",
+        "2026-12-21",
+        "catdv"
       ],
       "priority": 43
     },
     {
-      "id": "6923724a4ffb72c1",
-      "slug": "why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers-fd0fd3",
-      "title": "Why Oracle co-developed fault-reporting optics with Credo for its AI data centers",
-      "dek": "Oracle and Credo are co-developing ZeroFlap optics with built-in diagnostics, because one flaky transceiver can stall a costly AI cluster.",
-      "url": "https://www.marketscale.com/industries/software-and-technology/why-oracle-co-developed-fault-reporting-optics-with-credo-for-its-ai-data-centers",
-      "source": "Market Scale",
+      "id": "765563a9359941c2",
+      "slug": "no-more-extra-fingers-creative-ai-hit-an-inflection-point-this-year-411f00",
+      "title": "No More Extra Fingers: Creative AI Hit an ‘Inflection Point’ This Year",
+      "dek": "Creative AI models have improved a lot this year, for better or worse. This is where industry experts say it’s headed next.",
+      "url": "https://www.cnet.com/tech/services-and-software/creative-ai-2026-editing-looking-ahead-agents/",
+      "source": "Cnet",
       "sourceType": "external",
-      "image": "https://res.cloudinary.com/marketscalecms/image/upload/c_fill,g_auto,ar_16:9,w_1200/f_auto,q_auto/v1/payload/media/news-cover-why-oracle-co-developed-fault-reporting-optics-with-d59d3f32-8952-4021-8aad-b25964b2e765?_a=BAMAABl40",
-      "publishedAt": "2026-12-20T11:12:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "software & technology"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "30eacb4349886988",
-      "slug": "the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check-d41654",
-      "title": "The race to build AI is turning into a race to keep it in check",
-      "dek": "From state fights to guardrail talks, here’s what comes next in 2027.",
-      "url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
-      "source": "Fortune",
-      "sourceType": "external",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305366962-e1797618655171.jpg?w=2048",
-      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ec8f2552-bac8-4a00-ae94-c3bb74e5d280.png",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "tech",
         "ai"
       ],
       "priority": 43
     },
     {
-      "id": "698e03d715827502",
-      "slug": "the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-1a4c34",
-      "title": "The AI Money-Go-Round: Is Big Tech Spending More Than It Can Earn?",
-      "dek": "Big Tech is pouring billions into AI, but with cash flows under pressure and money circulating within the industry, who's really making a profit?",
-      "url": "https://www.ndtvprofit.com/business/the-ai-money-go-round-is-big-tech-spending-more-than-it-can-earn-12490128",
-      "source": "Ndtv Profit",
+      "id": "7ab880580b74a577",
+      "slug": "flyway-tips-predicted-v-actual-roi-in-flyway-insights-9c2940",
+      "title": "Flyway Tips: Predicted v Actual ROI in Flyway Insights",
+      "dek": "Adopting a new way of managing software code is always a tricky proposition. It requires a bit of a leap of faith that the new method will work well... The post Flyway Tips: Predicted v Actual ROI in Flyway Insights appeared first on SQLServerCentral.",
+      "url": "https://www.sqlservercentral.com/blogs/flyway-tips-predicted-v-actual-roi-in-flyway-insights",
+      "source": "Sql Server Central",
       "sourceType": "external",
-      "image": "https://c.ndtvimg.com/2026-06/5ve1gqpo_ai-boom_625x300_27_June_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-20T09:37:09.000Z",
+      "image": "https://voiceofthedba.com/wp-content/uploads/2026/12/2026-12_0452_thumb.png?w=595&h=304",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "topic": "AI & Database",
+      "tags": [],
+      "priority": 43
+    },
+    {
+      "id": "dd30d81bb786df13",
+      "slug": "oracle-co-ceo-said-500-people-could-run-its-cloud-business-insider-reports-d0c995",
+      "title": "Oracle co-CEO said 500 people could run its cloud, Business Insider reports",
+      "dek": "Oracle co-CEO Clay Magouyrk has told colleagues several times that he could run the company’s cloud business with 500 people or fewer, Business Insider reported on Monday. Two people who heard the remarks told Ashley Stewart, who wrote the report. Some Oracle leaders also want headcount below 100,00",
+      "url": "https://thenextweb.com/news/oracle-ai-push-magouyrk-500-people-war-room-business-insider",
+      "source": "Tnw",
+      "sourceType": "external",
+      "image": "https://media.thenextweb.com/2026/11/oracle-office-dubai-internet-city-3.avif",
+      "publishedAt": "2026-12-21T13:59:38.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "ndtv profit"
+        "oracle",
+        "future of work",
+        "united states",
+        "artificial intelligence",
+        "business"
       ],
-      "priority": 41
+      "priority": 43
     },
     {
-      "id": "dc7e936515124723",
-      "slug": "alphabet-stock-could-rally-82-as-google-scales-ai-chips-c848c3",
-      "title": "Alphabet Stock Could Rally 82% As Google Scales Ai Chips",
-      "dek": "Alphabet is expanding its AI business through custom TPU systems, with one analyst seeing a major new revenue stream beyond Search and Cloud.",
-      "url": "https://www.btin.co.in/alphabet-stock-could-rally-82-as-google-scales-ai-chips-124763",
-      "source": "Business Times India",
-      "sourceType": "external",
-      "image": "https://data.btin.co.in/data/images/full/3052/alphabet-google.png",
-      "publishedAt": "2026-12-20T09:27:32.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "alphabet",
-        "google cloud",
-        "tensor processing units",
-        "gemini",
-        "citizens",
-        "nvidia"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "b3d4dd7bed22a7c7",
-      "slug": "promising-blockchain-stocks-to-research-december-17th-0b7f37",
-      "title": "Promising Blockchain Stocks To Research – December 17th",
-      "dek": "Core Scientific, Figure Technology Solutions, Nukkleus, Bitdeer Technologies Group, Globant, Mercurity Fintech, and BTQ Technologies are the seven Blockchain stocks to watch today, according to MarketBeat’s stock screener tool. “Blockchain stocks” are shares of publicly traded companies that develop",
-      "url": "https://www.americanbankingnews.com/2026/12/20/promising-blockchain-stocks-to-research-december-17th.html",
-      "source": "Americanbankingnews",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/core-scientific-inc-logo-1200x675.jpg?v=20220224081413",
-      "publishedAt": "2026-12-20T09:12:43.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "market news",
-        "partner feed articles"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "ca888391bc23c2fc",
-      "slug": "oracle-risk-reward-dynamic-still-favors-the-buyers-dbbf80",
-      "title": "Oracle: Risk-Reward Dynamic Still Favors The Buyers",
-      "dek": "The bull case for Oracle: OCI grew 146%, GPU utilization reached 98%, and 13x forward earnings may underprice growth amid lease risks.",
-      "url": "https://seekingalpha.com/article/4979262-oracle-risk-reward-dynamic-still-favors-the-buyers",
+      "id": "90c067462f5f4041",
+      "slug": "cognizant-launches-agentic-finance-offering-for-oracle-customers-5fc9e5",
+      "title": "Cognizant launches agentic finance offering for Oracle customers",
+      "dek": "Cognizant's agentic finance offering for Oracle combines Oracle apps, cloud and OpenAI models to advance finance workflows within enterprise controls.",
+      "url": "https://seekingalpha.com/news/4685080-cognizant-launches-agentic-finance-offering-for-oracle-customers?feed_item_type=news",
       "source": "Seeking Alpha",
       "sourceType": "external",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1261350454/image_1261350454.jpg?io=getty-c-w1280",
-      "publishedAt": "2026-12-20T09:01:51.000Z",
+      "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "publishedAt": "2026-12-21T13:56:43.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "ctsh"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "c3b05f64e2070193",
+      "slug": "coforge-expands-evolveops-ai-capabilities-on-microsoft-azure-to-accelerate-autonomous-en-8c11db",
+      "title": "Coforge Expands EvolveOps.AI Capabilities on Microsoft Azure to Accelerate Autonomous Enterprise IT Operations",
+      "dek": "Coforge Limited today announced expanded capabilities for EvolveOps.AI, a key component of the Coforge Nuuron enterprise AI enablement suite. EvolveOps.AI is an agentic cloud platform for autonomous enterprise IT operations built on a Microsoft Azure stack of GPU-enabled Azure Virtual Machines (VMs)",
+      "url": "https://cxotoday.com/media-coverage/coforge-expands-evolveops-ai-capabilities-on-microsoft-azure-to-accelerate-autonomous-enterprise-it-operations/",
+      "source": "Cxotoday",
+      "sourceType": "external",
+      "image": "https://cxotoday.com/wp-content/uploads/2023/05/COFORGE-LOGO-300x257.png",
+      "publishedAt": "2026-12-21T13:46:17.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "media coverage",
+        "coforge"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "da813d53387161e0",
+      "slug": "cognizant-brings-openai-to-enterprise-finance-teams-with-the-launch-of-agentic-finance-t-26ba42",
+      "title": "Cognizant brings OpenAI to enterprise finance teams with the launch of Agentic Finance Transformation for Oracle",
+      "dek": "Cognizant today announced Cognizant Agentic Finance Transformation for Oracle. The new offering is designed to help enterprises extend their existing Oracle finance capabilities with agentic AI. Part of Cognizant’s Frontier Finance Suite, the offering combines Oracle Applications, Oracle Cloud Infra",
+      "url": "https://cxotoday.com/media-coverage/cognizant-brings-openai-to-enterprise-finance-teams-with-the-launch-of-agentic-finance-transformation-for-oracle/",
+      "source": "Cxotoday",
+      "sourceType": "external",
+      "image": "https://cxotoday.com/wp-content/uploads/2026/04/Cognizant-300x90.jpg",
+      "publishedAt": "2026-12-21T13:36:04.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "media coverage",
+        "cognizant",
+        "openai"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "2de29d59560f4b9a",
+      "slug": "cognizant-launches-ai-finance-tool-for-oracle-with-openai-models-801478",
+      "title": "Cognizant launches AI finance tool for Oracle with OpenAI models",
+      "dek": "Cognizant launches AI finance tool for Oracle with OpenAI models",
+      "url": "https://au.investing.com/news/stock-market-news/cognizant-launches-ai-finance-tool-for-oracle-with-openai-models-93CH-4847166",
+      "source": "Investing Australia",
+      "sourceType": "external",
+      "image": "https://content-media.investing.com/news/LYNXMPEA7L0UO_M.jpg",
+      "publishedAt": "2026-12-21T13:14:14.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "AI"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "1c887ebd84950d14",
+      "slug": "chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-to-monday-vote-a4ae9f",
+      "title": "Chip Export Controls: House Adds Senate Bill Curbing China Cloud Rentals to Monday Vote",
+      "dek": "Chip export controls covering cloud rentals are on the House floor list for Monday, Dec. 21, after the Senate passed S.6088 by unanimous consent. The bill would require Commerce to write license rules for certain remote access by entities linked to countries of concern. The Remote Access Security Ac",
+      "url": "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm",
+      "source": "Techtimes",
+      "sourceType": "external",
+      "image": "https://d.techtimes.com/en/full/480173/chip.jpg",
+      "publishedAt": "2026-12-21T12:39:25.000Z",
       "topic": "Security",
       "tags": [
-        "red wood investments",
-        "orcl"
+        "artificial intelligence"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "b28313ba56a2bc6f",
+      "slug": "openclaw-review-what-it-is-what-i-tried-and-what-matters-for-you-4d5575",
+      "title": "OpenClaw Review: What It Is, What I Tried, and What Matters for You",
+      "dek": "Originally published on buildtolaunch.substack.com OpenClaw is an open-source framework for running autonomous AI agents that read, write, post, research, and act on a schedule without human supervision. In 2026, its creator was hired by OpenAI, its GitHub stars surpassed React, and its security vul",
+      "url": "https://dev.to/jennyouyang/openclaw-review-what-it-is-what-i-tried-and-what-matters-for-you-391l",
+      "source": "Dev Community",
+      "sourceType": "external",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21isKa%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6fea5298-e43c-451f-88a6-7a940f3d3205_1536x1024.png",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "security",
+        "ai",
+        "opensource",
+        "agents"
       ],
       "priority": 41
     },
     {
-      "id": "170730d235206d62",
-      "slug": "new-to-ai-the-big-picture-for-dbas-in-5-minutes-1f0343",
-      "title": "New to AI? The Big Picture for DBAs in 5 Minutes",
-      "dek": "Hi all. This is the first post of a small series called New to AI? Short posts, one topic each, written for DBAs who keep hearing the words and want the picture without a 40-minute talk. I'll link the official docs, so you can check me. Today: the big picture. What a model actually does A large lang",
-      "url": "https://dev.to/der_dba/new-to-ai-the-big-picture-for-dbas-in-5-minutes-3c6a",
+      "id": "e3b3d232a2bc8fab",
+      "slug": "nigeria-ranks-45th-as-ireland-tops-digitain-s-global-tech-layoff-ranking-but-africa-s-re-7fd2fa",
+      "title": "Nigeria ranks 45th as Ireland tops Digitain’s global tech layoff ranking, but Africa’s real losses remain hidden",
+      "dek": "Nigeria may have escaped the worst of the global technology layoff wave in 2026, but its position near…",
+      "url": "https://technext24.com/reviews/digitain-tech-layoff-ranking-nigeria/",
+      "source": "Technext24",
+      "sourceType": "external",
+      "image": "https://technext24.com/wp-content/uploads/2023/02/More-layoffs-hit-the-tech-ecosystem.jpeg",
+      "publishedAt": "2026-12-21T11:57:53.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "review"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "2316dad7ed3eebe6",
+      "slug": "how-to-build-the-right-sql-skills-for-an-oracle-database-career-edcc82",
+      "title": "How to Build the Right SQL Skills for an Oracle Database Career",
+      "dek": "Learn essential SQL skills for an Oracle Database career, including SQL queries, PL/SQL programming, database administration, query optimization and performance tuning.",
+      "url": "https://www.analyticsinsight.net/career/how-to-build-the-right-sql-skills-for-an-oracle-database-career",
+      "source": "Analytics And Insight",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-21T11:20:34.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "sql skills for oracle database",
+        "oracle sql and pl/sql training",
+        "oracle database administration",
+        "oracle database career",
+        "sql query optimization and performance tuning"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "2c1e34d2b95edb42",
+      "slug": "100-hour-workweeks-and-a-263-billion-gamble-inside-oracle-s-ai-blitz-2bd6b2",
+      "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz",
+      "dek": "How Clay Magouyrk, Larry Ellison's 40-year-old protégé, is Remaking Oracle.",
+      "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+      "source": "Business Insider",
+      "sourceType": "external",
+      "image": "https://i.insider.com/6b2597d5666adb1ee15a3fe8?format=jpeg",
+      "publishedAt": "2026-12-21T10:36:01.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "bi-illustration",
+        "discourse-feature",
+        "larry-ellison",
+        "oracle",
+        "tyler-le",
+        "tech"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "3a391b3993ceed12",
+      "slug": "why-is-enterprise-data-governance-and-ai-adoption-reshaping-the-data-centric-security-ma-9664ae",
+      "title": "Why Is Enterprise Data Governance and AI Adoption Reshaping the Data-Centric Security Market",
+      "dek": "The global data centric security market size was valued at USD 10.65 billion in 2025 and is projected to reach USD 57.44 billion by 2035, registering a CAGR of 16.80% during the forecast period 2026-2035. The data centric security market",
+      "url": "https://www.openpr.com/news/4721271/why-is-enterprise-data-governance-and-ai-adoption-reshaping",
+      "source": "Openpr.com",
+      "sourceType": "external",
+      "image": "https://cdn.open-pr.com/L/c/Lc21278115_k.jpg",
+      "publishedAt": "2026-12-21T09:55:05.000Z",
+      "topic": "Security",
+      "tags": [
+        "new media & software",
+        "it"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "eed7bd0df35b6d18",
+      "slug": "cubastion-consulting-completes-20-years-in-enterprise-technology-eb33ff",
+      "title": "Cubastion Consulting Completes 20 Years in Enterprise Technology",
+      "dek": "Cubastion Consulting, an enterprise technology consulting company, has completed 20 years of operations, marking a significant milestone in its journey of helping businesses build, modernise and sustain mission-critical technology infrastructure. Founded in 2006 as an Oracle Siebel CRM specialist, t",
+      "url": "https://smestreet.in/technology/cubastion-consulting-completes-20-years-enterprise-technology-12932825",
+      "source": "Smestreet In",
+      "sourceType": "external",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/smstreet/media/media_files/2026/12/21/cubastion-consulting-2026-12-21-14-52-45.png",
+      "publishedAt": "2026-12-21T09:46:37.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [
+        "news",
+        "technology for smes"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "82e02e31704fefc0",
+      "slug": "agentic-ai-certifications-in-2027-which-one-can-a-fresher-actually-take-a48472",
+      "title": "Agentic AI Certifications in 2027: Which One can a Fresher Actually Take?",
+      "dek": "Which agentic AI certifications can freshers take in 2027? Compare free Oracle and Hugging Face options with NVIDIA, Google and AWS exams.",
+      "url": "https://entri.app/blog/agentic-ai-certifications-for-freshers/",
+      "source": "Entri",
+      "sourceType": "external",
+      "image": "https://entri.app/blog/wp-content/uploads/2026/12/agentic-ai-certifications-for-freshers-featured.webp",
+      "publishedAt": "2026-12-21T09:40:43.000Z",
+      "topic": "Training & Certification",
+      "tags": [
+        "AI"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "c0ab38c94b22afb6",
+      "slug": "correcting-and-replacing-skydrive-wins-session-best-paper-award-at-heli-japan-2026-organ-7e370a",
+      "title": "CORRECTING and REPLACING SkyDrive Wins Session Best Paper Award at Heli Japan 2026, Organized by the Japan Vertical Flight Society",
+      "dek": "International Recognition for SD-05 eVTOL Development and Type Certification Approach TOYOTA, Japan--(BUSINESS WIRE)-- Please replace the release issued November 15, 2026, at 10:00 p.m. PT/November 16, 2026, at 1:00 a.m. ET...",
+      "url": "http://www.streetinsider.com/Business+Wire/CORRECTING+and+REPLACING+SkyDrive+Wins+Session+Best+Paper+Award+at+Heli+Japan+2026,+Organized+by+the+Japan+Vertical+Flight+Society/27497968.html",
+      "source": "Street Insider",
+      "sourceType": "external",
+      "image": "http://www.streetinsider.com/images/silogo-new.png",
+      "publishedAt": "2026-12-21T09:16:04.000Z",
+      "topic": "Training & Certification",
+      "tags": [
+        "Certification"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "a635d3d7d857447d",
+      "slug": "sr-electrical-engineer-317b39",
+      "title": "Sr. Electrical Engineer",
+      "dek": "In This Role, Your Responsibilities Will Be: The Electrical Engineer will be the plant’s dedicated electrical/electronic engineering resource, taking full ownership of day-to-day production support, sustaining engineering, and electric actuator testing. The role is part of the Emerson Innovation Cen",
+      "url": "https://www.saurenergy.com/energy-jobs/sr-electrical-engineer-12932808",
+      "source": "Saur Energy",
+      "sourceType": "external",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2025/09/22/emerson-2025-09-22-14-51-29.png",
+      "publishedAt": "2026-12-21T09:11:08.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "all jobs"
+      ],
+      "priority": 39
+    },
+    {
+      "id": "65ef1856a29e229e",
+      "slug": "new-to-ai-how-dbas-actually-use-ai-day-to-day-c505d0",
+      "title": "New to AI? How DBAs Actually Use AI Day to Day",
+      "dek": "Hi all. In part 1 we looked at the big picture. This one is the practical part, and the question I get most: \"Fine, but what do DBAs actually do with it?\" Not the conference version. The everyday version, the jobs where it saves me real time, and the checks I never skip. Short answer: AI is very goo",
+      "url": "https://dev.to/der_dba/new-to-ai-how-dbas-actually-use-ai-day-to-day-1o2k",
       "source": "Dev Community",
       "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe69b418j64e1o0mtin9j.png",
-      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3iyic8afrtkmmktbkuqy.png",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
         "tutorial",
@@ -179,22 +381,52 @@
         "database",
         "beginners"
       ],
-      "priority": 40
+      "priority": 38
     },
     {
-      "id": "4149d8929a3d93cb",
-      "slug": "mastering-oracle-database-connectivity-with-python-oracledb-91dc37",
-      "title": "Mastering Oracle Database Connectivity with python-oracledb",
-      "dek": "Learn how to connect Python to Oracle DB using python-oracledb. Master Thin/Thick modes, mTLS wallets, and AI-driven SQL execution today! The post Mastering Oracle Database Connectivity with python-oracledb appeared first on SourceTrail.",
-      "url": "https://www.sourcetrail.com/python/mastering-oracle-database-connectivity-with-python-oracledb/",
-      "source": "Sourcetrail",
+      "id": "8b9ec77d04ce9b62",
+      "slug": "mastek-completes-oracle-fusion-cloud-go-live-for-eight-dubai-investments-units-7080a5",
+      "title": "Mastek completes Oracle Fusion Cloud go-live for eight Dubai Investments units",
+      "dek": "Mastek completed Oracle Fusion Cloud go-live for eight Dubai Investments Group entities. Unified ERP enables audit-ready reporting and supports IPO-readiness objectives. Scope includes finance, supply chain, procurement, and integration with legacy .NET systems. Project reinforces Mastek’s Middle Ea",
+      "url": "https://scanx.trade/stock-market-news/companies/mastek-completes-oracle-fusion-cloud-rollout-eight-dubai-investments/59375939",
+      "source": "scanx.trade",
       "sourceType": "external",
-      "image": "https://www.sourcetrail.com/wp-content/uploads/2026/12/Ejecutar-SQL-con-python-oracledb_pex1181359.jpg",
-      "publishedAt": "2026-12-20T02:02:01.000Z",
-      "topic": "AI & Database",
+      "image": "https://news-images.dhan.co/mastek-completes-oracle-fusion-cloud-rollout-eight-dubai-investments.jpg",
+      "publishedAt": "2026-12-21T07:56:16.000Z",
+      "topic": "Applications & NetSuite",
+      "tags": [],
+      "priority": 38
+    },
+    {
+      "id": "0221cec0ff6a825a",
+      "slug": "oracle-earnings-summary-stock-rose-24-as-forward-estimate-revision-remain-quiet-881ba0",
+      "title": "Oracle Earnings Summary: Stock Rose +24% as Forward Estimate Revision Remain Quiet",
+      "dek": "Market Analysis by Brian Gilmartin covering: Oracle Corporation. Read Brian Gilmartin's Market Analysis on Investing.com",
+      "url": "https://www.investing.com/analysis/oracle-earnings-summary-stock-rose-24-as-forward-estimate-revision-remain-quiet-200693947",
+      "source": "Investing Us",
+      "sourceType": "external",
+      "image": "https://i-invdn-com.investing.com/redesign/images/seo/v2/investingcom_analysis_og.jpg",
+      "publishedAt": "2026-12-21T04:30:00.000Z",
+      "topic": "Business & Earnings",
       "tags": [
-        "python",
-        "sql"
+        "oracle corporation"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "3db2cf01d476bd95",
+      "slug": "mastek-completes-oracle-fusion-cloud-go-live-across-eight-dubai-investments-group-entiti-fae792",
+      "title": "Mastek Completes Oracle Fusion Cloud Go-Live Across Eight Dubai Investments Group Entities, Strengthening Financial Gove...",
+      "dek": "(MENAFN - AETOSWire) (BUSINESS WIRE ) -- Mastek (NSE: MASTEK; BSE: 523704), a trusted AI-first digital engineering and cloud transformation partner, has successfully completed the go-live of Oracle ...",
+      "url": "https://menafn.com/1112145881/Mastek-Completes-Oracle-Fusion-Cloud-Go-Live-Across-Eight-Dubai-Investments-Group-Entities-Strengthening-Financial-Gove",
+      "source": "Menafn",
+      "sourceType": "external",
+      "image": "https://menafn.com/images/Menafn_SmallLogo.jpg",
+      "publishedAt": "2026-12-21T04:09:57.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "AI",
+        "Partner"
       ],
       "priority": 36
     },
@@ -1739,237 +1971,6 @@
       "publishedAt": "2024-10-01T16:23:48.000Z",
       "topic": "Training & Certification",
       "tags": [],
-      "priority": 36
-    },
-    {
-      "id": "0f1e6d2a0c5ba256",
-      "slug": "unrestricted-parallel-dmls-and-direct-loads-ac305f",
-      "title": "Unrestricted Parallel DMLs and Direct Loads",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham discuss new features in Oracle Database 23ai related to Data Manipulation Language (DML). They are joined by Senior Principal Database & MySQL Instructor, Bill Millar, who explains the concept of unrestricted parallel DMLs and their importance i",
-      "url": "https://oracleuniversitypodcast.libsyn.com/unrestricted-parallel-dmls-and-direct-loads",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP10.mp3?dest-id=3870039",
-      "publishedAt": "2024-10-01T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database",
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "e01703730db0d4b4",
-      "slug": "true-cache-6a960d",
-      "title": "True Cache",
-      "dek": "Hosts Lois Houston and Nikita Abraham are joined by Senior Principal Database & MySQL Instructor Bill Millar who explains Oracle's newest caching solution called True Cache. Available in Oracle Database 23ai, True Cache is an automatically managed, in-memory, read-only cache that improves applicatio",
-      "url": "https://oracleuniversitypodcast.libsyn.com/true-cache",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP9.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-24T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database",
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "6764e4ce38b290ce",
-      "slug": "enhancements-in-sql-plan-management-securefiles-lob-write-performance-and-column-width-a309fc",
-      "title": "Enhancements in SQL Plan Management, SecureFiles LOB Write Performance, and Column Width",
-      "dek": "Join Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they discuss how the new Automatic SQL Plan Management feature in Oracle Database 23ai improves performance consistency and simplifies management. Then, Senior Principal Database & MySQL ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/enhancements-in-sql-plan-management-securefiles-lob-write-performance-and-column-width",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP8.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-17T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Oracle Database",
-        "MySQL",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "7fc0f877b6c48593",
-      "slug": "hybrid-columnar-compression-fast-ingest-a4b392",
-      "title": "Hybrid Columnar Compression & Fast Ingest",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham speak with Senior Principal Database & MySQL Instructor Bill Millar about the enhanced performance of Hybrid Columnar Compression, the different compression levels, and how to achieve the best compression for your tables. Then, they delve into F",
-      "url": "https://oracleuniversitypodcast.libsyn.com/hybrid-columnar-compression-fast-ingest",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP7.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-10T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "MySQL"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "028f55b53f871be3",
-      "slug": "the-ethics-of-ai-in-academia-benefits-and-promise-of-ai-what-should-you-consider-pitfall-f2dc7e",
-      "title": "The ethics of AI in Academia. Benefits and promise of AI. What should you consider? Pitfalls to avoid?",
-      "dek": "In this episode host Oracle Academy manager Tyra Peirce speaks with Mary Olson Industry Executive Director, Education at Oracle. Tyra and Mary speak about the ethics of AI in education and give practical advice on how to best use the technology while avoiding common pitfalls. -----------------------",
-      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-ethics-of-ai-in-academia-benefits-and-promise-of-ai-what-should-you-consider-pitfalls-to-avoid",
-      "source": "Oracle Academy Tech Chat",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S03EP01.mp3?dest-id=3949203",
-      "publishedAt": "2024-09-03T12:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "AI"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "954fb77f408fd5ab",
-      "slug": "time-data-handling-data-storage-91f274",
-      "title": "Time & Data Handling & Data Storage",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham discuss improvements in time and data handling and data storage in Oracle Database 23ai. They are joined by Senior Principal Instructor Serge Moiseev, who explains the benefit of allowing databases to have their own time zones, separate from the",
-      "url": "https://oracleuniversitypodcast.libsyn.com/time-data-handling-data-storage",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP6.mp3?dest-id=3870039",
-      "publishedAt": "2024-09-03T11:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "Oracle Database"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "a1c4f2cadb715947",
-      "slug": "database-sharding-part-2-5face7",
-      "title": "Database Sharding: Part 2",
-      "dek": "Join hosts Lois Houston and Nikita Abraham in Part 2 of the discussion on database sharding with Ron Soltani, a Senior Principal Database & Security Instructor. They talk about sharding native replication, directory-based sharding, and coordinated backup and restore for sharded databases, explaining",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-2",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP5.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-27T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "43aa5988985c66d9",
-      "slug": "database-sharding-part-1-e6309a",
-      "title": "Database Sharding: Part 1",
-      "dek": "In this two-part episode, hosts Lois Houston and Nikita Abraham are joined by Ron Soltani, a Senior Principal Database & Security Instructor, to discuss the ins and outs of database sharding. In Part 1, they delve into the fundamentals of database sharding, including what it is and how it works, spe",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-1",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP4.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-20T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "119c79ecef58b62d",
-      "slug": "database-security-part-2-ef77d6",
-      "title": "Database Security: Part 2",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham continue their exploration of Oracle Database 23ai's database security capabilities. They are joined once again by Ron Soltani, a Senior Principal Database & Security Instructor, who delves into the intricacies of the new hybrid read-only mode f",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-2",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP3.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-13T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Oracle Database",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "ffc09f7346e6f6b5",
-      "slug": "database-security-part-1-b4c13f",
-      "title": "Database Security: Part 1",
-      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they dive into the critical topic of database security. In the first of a two-part series on database security in Oracle Database 23ai, they discuss the importance of protecting dat",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-1",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP2.mp3?dest-id=3870039",
-      "publishedAt": "2024-08-06T11:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "Oracle Database",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "7c3ad34d1ff092f6",
-      "slug": "blockchain-tables-a4f246",
-      "title": "Blockchain Tables",
-      "dek": "In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham kick off a new season with a deep dive into the latest features of Oracle Database 23ai. Joined by Bill Millar, a Senior Principal Database & MySQL Instructor, they explore the new enhancements to blockchain tabl",
-      "url": "https://oracleuniversitypodcast.libsyn.com/blockchain-tables",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-30T11:00:00.000Z",
-      "topic": "Training & Certification",
-      "tags": [
-        "Oracle Database",
-        "MySQL",
-        "Oracle University"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "ff92a6749fa996f7",
-      "slug": "database-essentials-027d69",
-      "title": "Database Essentials",
-      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Hope Fisher, Oracle's Product Manager for Database Technologies, as they break down the basics of databases, explore different database management systems, and delve into database development. Whether you're a newcomer or just need a refresher, ",
-      "url": "https://oracleuniversitypodcast.libsyn.com/database-essentials",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP1.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-23T14:00:00.000Z",
-      "topic": "AI & Database",
-      "tags": [],
-      "priority": 36
-    },
-    {
-      "id": "f046bd97147c0cf8",
-      "slug": "container-engine-for-kubernetes-security-practices-26ab8f",
-      "title": "Container Engine for Kubernetes: Security Practices",
-      "dek": "In the season's final episode, hosts Lois Houston and Nikita Abraham interview senior OCI instructor Mahendra Mehra about the security practices that are vital for OKE clusters on OCI. Mahendra shares his expert insights on the importance of Kubernetes security, especially in today's digital landsca",
-      "url": "https://oracleuniversitypodcast.libsyn.com/container-engine-for-kubernetes-security-practices",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP7.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-16T14:00:00.000Z",
-      "topic": "Security",
-      "tags": [
-        "OCI",
-        "Security"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "be8b92279cd0831f",
-      "slug": "working-with-self-managed-nodes-and-managing-kubernetes-deployments-8517e3",
-      "title": "Working with Self-Managed Nodes and Managing Kubernetes Deployments",
-      "dek": "In this episode, hosts Lois Houston and Nikita Abraham speak with senior OCI instructor Mahendra Mehra about the capabilities of self-managed nodes in Kubernetes, including how they offer complete control over worker nodes in your OCI Container Engine for Kubernetes environment. They also explore th",
-      "url": "https://oracleuniversitypodcast.libsyn.com/working-with-self-managed-nodes-and-managing-kubernetes-deployments",
-      "source": "Oracle University Podcast",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP6.mp3?dest-id=3870039",
-      "publishedAt": "2024-07-09T14:00:00.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "OCI"
-      ],
       "priority": 36
     }
   ]
