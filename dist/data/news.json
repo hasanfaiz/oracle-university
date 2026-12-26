@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:25:54.134Z",
+  "generatedAt": "2026-12-26T00:19:50.815Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -39,277 +39,131 @@
       "priority": 46
     },
     {
-      "id": "9b0e9f5b707c2cb3",
-      "slug": "oracle-weighs-cutting-41-000-more-jobs-to-fund-its-ai-bet-report-232e36",
-      "title": "Oracle Weighs Cutting 41,000 More Jobs To Fund Its AI Bet: Report",
-      "dek": "Oracle could consider cutting more than 41,000 jobs as executives reportedly push to reduce its global workforce below 100,000. The move comes amid rising costs from its aggressive AI infrastructure...",
-      "url": "https://www.ndtvprofit.com/business/oracle-weighs-cutting-41-000-more-jobs-to-fund-its-ai-bet-report-12508755",
-      "source": "Ndtv",
+      "id": "710030e87047f346",
+      "slug": "ai-race-record-investments-security-concerns-shape-global-tech-sector-in-2026-5f4ab4",
+      "title": "AI race, record investments, security concerns shape global tech sector in 2026",
+      "dek": "Next-generation AI models with cybersecurity capabilities, Big Tech’s massive $752B capex, consumer memory price crunch, humanoid robots, back-to-back record IPOs, social media youth bans, and human lunar flyby mark tech world in 2026",
+      "url": "https://www.aa.com.tr/en/science-technology/ai-race-record-investments-security-concerns-shape-global-tech-sector-in-2026/4170970",
+      "source": "Anadolu Agency",
       "sourceType": "external",
-      "image": "https://c.ndtvimg.com/2026-12/2klzf6urb_oracle-weighs-cutting-41000-more-jobs-to-fund-its-ai-bet-report_625x300_24_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-      "publishedAt": "2026-12-24T12:08:36.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "business"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "9c526304efdc4c8d",
-      "slug": "oracle-may-cut-41-000-jobs-97714b",
-      "title": "Oracle may cut 41,000 jobs",
-      "dek": "Oracle is mulling a major workforce reduction as it ramps up investment in artificial intelligence (AI) infrastructure.",
-      "url": "https://www.newsbytesapp.com/news/business/oracle-may-cut-41-000-jobs-amid-massive-ai-spending-push/story",
-      "source": "Newsbytes",
-      "sourceType": "external",
-      "image": "https://i.cdn.newsbytesapp.com/images/l142_11281798112354.jpg",
-      "publishedAt": "2026-12-24T12:04:01.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "AI"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "a6b38cad8b39002e",
-      "slug": "another-round-of-tech-layoffs-oracle-reportedly-plans-40-000-fresh-job-cuts-as-ai-reshap-b8012a",
-      "title": "Another Round of Tech Layoffs! Oracle Reportedly Plans 40,000 Fresh Job Cuts as AI Reshapes Workforce",
-      "dek": "Oracle's reported job cuts come at a time when technology companies are spending heavily on artificial intelligence (AI), cloud infrastructure and data centres. These investments require substantial capital, putting pressure on businesses to manage costs and improve returns.",
-      "url": "https://www.goodreturns.in/news/another-round-of-tech-layoffs-oracle-reportedly-plans-40-000-job-cuts-as-ai-reshapes-workforce-1556355.html",
-      "source": "Goodreturns",
-      "sourceType": "external",
-      "image": "https://images.goodreturns.in/webp/img/2026/12/oracle1-96961798113731.jpg",
-      "publishedAt": "2026-12-24T12:03:12.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "news"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "a827393bf36674cb",
-      "slug": "when-the-dashboard-stays-green-31fd59",
-      "title": "When the Dashboard Stays Green",
-      "dek": "On February 22, 2026, a worker assigned to monitor Bank Jambi's cybersecurity systems noticed an unusual increase in transaction activity. The dashboard was still green. According to court proceedings reported in December, the employee was an outsourced worker with a law degree who had been on the j",
-      "url": "https://dev.to/royphilipxyz/when-the-dashboard-stays-green-n2h",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxhxy6j077yh5wkkte4ek.jpg",
-      "publishedAt": "2026-12-24T11:21:48.000Z",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_b69ba6920c3d118c7365bf5e35ac9510.jpg",
+      "publishedAt": "2026-12-25T12:17:06.000Z",
       "topic": "Security",
       "tags": [
-        "llm",
-        "security",
-        "engineering",
-        "ai"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "1733b3861be8c8dd",
-      "slug": "oracle-mulls-major-job-cuts-as-ai-infrastructure-spending-surges-212ea2",
-      "title": "Oracle mulls major job cuts as AI infrastructure spending surges",
-      "dek": "Oracle mulls major job cuts as AI infrastructure spending surges - US tech giant Oracle plans large workforce reductions to accelerate investments in artificial intelligence infrastructure, with some executives reportedly ... - Latest News. Find Breaking Headlines, Current and Latest technology news",
-      "url": "https://www.lokmattimes.com/technology/oracle-mulls-major-job-cuts-as-ai-infrastructure-spending-surges-a001-w02/",
-      "source": "Lokmat Times",
-      "sourceType": "external",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/686x514/202612244059784_202612.jpg",
-      "publishedAt": "2026-12-24T11:21:09.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
+        "Security",
         "AI"
       ],
+      "priority": 43
+    },
+    {
+      "id": "96c5175d197dd3ae",
+      "slug": "elon-musk-and-jeff-bezos-got-372-billion-richer-in-2026-that-s-about-727-000-every-minut-f18bf1",
+      "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
+      "dek": "An IBT analysis reveals how the fortunes of nine American technology billionaires changed in 2026, with Larry Ellison and Jensen Huang suffering combined losses of nearly $122 billion.",
+      "url": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222",
+      "source": "International Business Times",
+      "sourceType": "external",
+      "image": "https://d.ibtimes.com/en/full/4583933/musk.png?w=1600&h=900&q=88&f=d767bc04ac1d0ce72b015d3fdaa13bb2",
+      "publishedAt": "2026-12-25T12:13:01.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "jeff bezos net worth",
+        "technology billionaires wealth",
+        "larry ellison fortune",
+        "jensen huang net worth",
+        "forbes billionaire estimates",
+        "elon musk wealth 2026"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "3a42a49ce7c23d92",
+      "slug": "divesting-from-israeli-occupation-apartheid-and-genocide-4a44e6",
+      "title": "Divesting from Israeli Occupation, Apartheid, and Genocide",
+      "dek": "New report of more than 100 Canadian institutions reveals over $526-billion invested in complicit companies.",
+      "url": "https://www.justpeaceadvocates.ca/new-report-divesting-from-israeli-occupation-apartheid-and-genocide",
+      "source": "Socialist Project",
+      "sourceType": "external",
+      "image": "https://socialistproject.ca/content/uploads/2024/04/jpa.jpg",
+      "publishedAt": "2026-12-25T11:00:01.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [],
       "priority": 42
     },
     {
-      "id": "ddfeccf2cc54e7ac",
-      "slug": "oracle-mulls-huge-job-cuts-as-ai-infrastructure-spending-surges-report-25d579",
-      "title": "Oracle mulls huge job cuts as AI infrastructure spending surges: Report",
-      "dek": "New Delhi, Dec 24 (IANS) US tech giant Oracle plans large workforce reductions to accelerate investments in artificial intelligence infrastructure, with some executives reportedly seeking to reduce global headcount below 1 lakh, putting over 41,000 jobs at risk. However, the company has neither form",
-      "url": "https://www.thehawk.in/news/economy-and-business/business/oracle-mulls-huge-job-cuts-as-ai-infrastructure-spending-surges-report",
-      "source": "Thehawk",
+      "id": "e0dcc4d35f562ff3",
+      "slug": "ai-data-center-risk-demand-isn-t-the-problem-financing-is-9d17c1",
+      "title": "AI Data Center Risk: Demand Isn’t the Problem, Financing Is",
+      "dek": "Market Analysis by Lance Roberts covering: Oracle Corporation, CoreWeave Inc. Read Lance Roberts's Market Analysis on Investing.com AU.",
+      "url": "https://au.investing.com/analysis/ai-data-center-risk-demand-isnt-the-problem-financing-is-200619172",
+      "source": "Investing Australia",
       "sourceType": "external",
-      "image": "https://media.thehawk.in/2a51d82b-2ca2-440f-8ea0-8edf50fef2ab/oracle-mulls-huge-job-cuts-as-ai-infrastructure-spending-surges-report-b0f8c440-bed2-44f0-901d-5e894031165a.webp",
-      "publishedAt": "2026-12-24T11:16:32.000Z",
+      "image": "https://i-invdn-com.investing.com/redesign/images/seo/v2/investingcom_analysis_og.jpg",
+      "publishedAt": "2026-12-25T10:04:00.000Z",
       "topic": "Security",
       "tags": [
-        "workforce reduction",
-        "data centres",
-        "oracle cloud",
-        "ai investment",
-        "cloud computing",
-        "oracle layoffs"
+        "oracle corporation",
+        "coreweave inc"
       ],
-      "priority": 42
+      "priority": 41
     },
     {
-      "id": "1d2c5b4d72e7376e",
-      "slug": "larry-ellison-loses-86-billion-in-a-year-why-oracle-billionaire-s-fortune-plunged-in-202-40c520",
-      "title": "Larry Ellison loses $86 billion in a year: Why Oracle billionaire’s fortune plunged in 2026",
-      "dek": "Larry Ellison lost an estimated $86 billion in 2026 as Oracle shares plunged 40% amid concerns over AI spending, rising debt and its dependence on OpenAI. His fortune fell from a peak of over $400 billion in 2025 to $159 billion.",
-      "url": "https://www.livemint.com/companies/news/larry-ellison-loses-86-billion-in-a-year-why-oracle-billionaire-s-fortune-plunged-in-2026-11798108658094.html",
-      "source": "Mint",
-      "sourceType": "external",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/oraacleeee_1798109020217_EdGv_1798109024507_DETF_9ec3f07f-0864-4b23-970e-23f0f2e0a1e5_PVZm.png",
-      "publishedAt": "2026-12-24T11:13:35.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "larry ellison net worth",
-        "larry ellison",
-        "oracle stock",
-        "oracle",
-        "$86 billion fortune"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "02abf1b0506c4c02",
-      "slug": "ceo-wants-to-lay-off-almost-93-in-just-one-division-8a8442",
-      "title": "CEO wants to lay off almost 93% in just one division",
-      "dek": "Oracle co-CEO Clay Magouyrk reportedly told leaders its cloud division could operate with 500 employees or fewer, compared with 7,185 in America Cloud Infrastructure—a potential reduction of about 93 per cent. The company has not announced layoffs, though reports suggest it may aim for fewer than 10",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-amid-41000-job-cut-reports-co-ceo-hints-at-slashing-93-of-one-divisions-workforce/articleshow/137012144.cms",
-      "source": "The Economic Times",
-      "sourceType": "external",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-95472,resizemode-75,msid-137012144/news/international/world-news/oracle-layoffs-amid-41000-job-cut-reports-co-ceo-hints-at-slashing-93-of-one-divisions-workforce.jpg",
-      "publishedAt": "2026-12-24T10:48:59.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "AI"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "3655ad8a66df726e",
-      "slug": "new-to-ai-rag-letting-ai-answer-from-your-own-docs-85d736",
-      "title": "New to AI? RAG: Letting AI Answer From Your Own Docs",
-      "dek": "Hi all. Here's where vector search starts paying off. A model on its own only knows what it learned in training, and nothing about your systems. RAG (retrieval-augmented generation) fixes that: before the model answers, you retrieve the right pieces of your own documents and put them in its context ",
-      "url": "https://dev.to/der_dba/new-to-ai-rag-letting-ai-answer-from-your-own-docs-1ojo",
+      "id": "e15ac782c58df4a3",
+      "slug": "new-to-ai-text-to-sql-when-the-sql-is-right-and-when-it-only-looks-right-38c5cc",
+      "title": "New to AI? Text-to-SQL: When the SQL Is Right, and When It Only Looks Right",
+      "dek": "Hi all. Text-to-SQL (you'll also see NL2SQL) is the demo everyone loves: type \"top 5 customers last month\" and get a query, maybe even the result. Sometimes it's brilliant. Sometimes the SQL runs perfectly and answers a different question. This post is about telling those two apart. How it works The",
+      "url": "https://dev.to/der_dba/new-to-ai-text-to-sql-when-the-sql-is-right-and-when-it-only-looks-right-3pi7",
       "source": "Dev Community",
       "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvsnjldtf7euhyw38pddf.png",
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "topic": "Training & Certification",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjxz4t8efujky66jpjgd6.png",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "topic": "AI & Database",
       "tags": [
-        "beginners",
         "ai",
-        "database",
-        "tutorial"
+        "tutorial",
+        "beginners",
+        "database"
       ],
       "priority": 40
     },
     {
-      "id": "cc1ed789974c03e5",
-      "slug": "oracle-s-ai-push-comes-at-a-cost-41-000-jobs-could-be-at-risk-amid-263-billion-bet-aa2d91",
-      "title": "Oracle's AI push comes at a cost: 41,000 jobs could be at risk amid $263 billion bet",
-      "dek": "Oracle reportedly plans to cut its workforce from 1,41,000 to below 100,000 employees as it shifts billions of dollars toward AI data centres.",
-      "url": "https://www.cnbctv18.com/business/companies/oracles-ai-push-comes-at-a-cost-41000-jobs-could-be-at-risk-amid-263-billion-bet-20060197.htm",
-      "source": "Cnbctv18",
+      "id": "8c0cccecb25c6433",
+      "slug": "oracle-startup-fails-with-no-space-left-on-device-ora-27300-ora-27301-ora-27302-65bae1",
+      "title": "Oracle Startup Fails with No Space Left on Device (ORA-27300, ORA-27301, ORA-27302)",
+      "dek": "A customer's Oracle database failed to start with the following errors: ORA-27154: post/wait create failed ORA-27300: OS system dependent operation:semget failed with status: 28 ORA-27301: OS failure message: No space left on device ORA-27302: failure occurred at: sskgpcreates At first, the message ",
+      "url": "https://dev.to/yuandatabase/oracle-startup-fails-with-no-space-left-on-device-ora-27300-ora-27301-ora-27302-1am5",
+      "source": "Dev Community",
       "sourceType": "external",
-      "image": "https://images.cnbctv18.com/uploads/2026/12/oracle-2026-12-41fd0cff4adade129929893a8685411f.jpg",
-      "publishedAt": "2026-12-24T07:40:11.000Z",
-      "topic": "Security",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc01n8t0neyb2ro1gbulk.png",
+      "publishedAt": "2026-12-25T07:20:49.000Z",
+      "topic": "AI & Database",
       "tags": [
-        "latest"
+        "database",
+        "linux",
+        "debugging"
       ],
       "priority": 39
     },
     {
-      "id": "3cabe7835a5d2aa3",
-      "slug": "oracle-weighs-41-000-job-cuts-india-operations-could-face-fresh-impact-e5e327",
-      "title": "Oracle Weighs 41,000 Job Cuts; India Operations Could Face Fresh Impact",
-      "dek": "Bengaluru: Oracle, the US technology company that sells database software and cloud computing services, is considering cutting more than 41,000 jobs. The company aims to cut staff costs and spend more on artificial intelligence infrastructure. People inside Oracle have talked about bringing its glob",
-      "url": "https://odishabytes.com/oracle-weighs-41000-job-cuts-india-operations-could-face-fresh-impact/",
-      "source": "Odisha Bytes News",
+      "id": "ba9af3870150d694",
+      "slug": "aws-previews-database-cluster-groups-for-aurora-mysql-and-postgresql-d72c1a",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "dek": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Ren",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/",
+      "source": "Information Queue",
       "sourceType": "external",
-      "image": "https://assets.odishabytes.com/wp-content/uploads/2026/12/Oracle.png",
-      "publishedAt": "2026-12-24T07:07:49.000Z",
+      "image": "https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg",
+      "publishedAt": "2026-12-25T07:09:00.000Z",
       "topic": "AI & Database",
       "tags": [
-        "world"
+        "sharding",
+        "ml & data engineering",
+        "amazon rds",
+        "aws",
+        "architecture & design",
+        "news"
       ],
       "priority": 39
-    },
-    {
-      "id": "976acf85a8d3e046",
-      "slug": "oracle-layoffs-41000-jobs-at-risk-as-ai-spending-soars-employees-face-100-684948",
-      "title": "Oracle Layoffs: 41000 jobs at risk as AI spending soars, employees face 100",
-      "dek": "Oracle is considering to reduce its global workforce by more than 41,000 employees as it expands its AI infrastructure and cloud computing business. The plan comes amid massive data centre investments, rising capital expenditure, employee dissatisfaction and concerns over demanding work conditions.",
-      "url": "https://www.indiatvnews.com/technology/news/oracle-layoffs-41000-jobs-at-risk-as-ai-spending-soars-employees-face-100-hour-workweeks-2026-12-24-1062710",
-      "source": "India TV News",
-      "sourceType": "external",
-      "image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/oracle-layoff-1798091422.jpg",
-      "publishedAt": "2026-12-24T06:18:34.000Z",
-      "topic": "Security",
-      "tags": [
-        "AI"
-      ],
-      "priority": 39
-    },
-    {
-      "id": "e68892764ca55f96",
-      "slug": "more-than-a-year-after-a-300-billion-deal-from-openai-made-founder-larry-ellison-world-s-9037d9",
-      "title": "More than a year after, a $300 billion deal from OpenAI made founder Larry Ellison world’s richest man, Oracle admits it has a ‘problem’ as the Sam Altman’s company needs to …",
-      "dek": "Oracle shares have been on an upswing since December 14 when the company announced better-than-expected earnings and revenue. The database giant says that it has secured enough capital to fund its massive artificial-intelligence expansion, but getting a return on that investment depends heavily on w",
-      "url": "https://telecomlive.in/web/2026/12/24/more-than-a-year-after-a-300-billion-deal-from-openai-made-founder-larry-ellison-worlds-richest-man-oracle-admits-it-has-a-problem-as-the-sam-altmans-company-needs-to/",
-      "source": "Telecomliveweb",
-      "sourceType": "external",
-      "image": "https://telecomlive.in/wp-content/uploads/default.jpg",
-      "publishedAt": "2026-12-24T05:32:59.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "the times of india",
-        "it",
-        "newspapers"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "d4729a0388f7fc21",
-      "slug": "oracle-s-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-ca-04a997",
-      "title": "Oracle’s $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
-      "dek": "Oracle’s growing artificial intelligence (AI) business is facing fresh investor scrutiny as its massive partnership with OpenAI raises questions about future payments. The US-based database and cloud computing firm has raised capital to fund its AI infrastructure growth through fiscal 2030. Whether ",
-      "url": "https://telecomlive.in/web/2026/12/24/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth/",
-      "source": "Telecomliveweb",
-      "sourceType": "external",
-      "image": "https://telecomlive.in/wp-content/uploads/default.jpg",
-      "publishedAt": "2026-12-24T05:10:43.000Z",
-      "topic": "AI & Database",
-      "tags": [
-        "newspapers",
-        "live mint",
-        "it"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "5264fb4ec5fe8d56",
-      "slug": "global-erp-system-integration-and-consulting-market-size-to-reach-usd-149-00-billion-by--37fb4d",
-      "title": "Global ERP System Integration and Consulting Market Size to Reach USD 149.00 Billion by 2033 at 8.9% CAGR, Driven by Standardized Multi-Unit ERP Rollouts - Verified Market Research®",
-      "dek": "India Morning Times is an online news publication focusing on the India: Your daily news update on India",
-      "url": "https://indiamorningtimes.com/article/964706948-global-erp-system-integration-and-consulting-market-size-to-reach-usd-149-00-billion-by-2033-at-8-9-cagr-driven-by-standardized-multi-unit-erp",
-      "source": "Indiamorningtimes",
-      "sourceType": "external",
-      "image": "",
-      "publishedAt": "2026-12-24T03:30:00.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [],
-      "priority": 37
-    },
-    {
-      "id": "566191204c975d0c",
-      "slug": "oracle-may-cut-41-000-jobs-while-ramping-up-95-billion-dollars-in-ai-spending-report-f25938",
-      "title": "Oracle may cut 41,000 jobs while ramping up 95 billion dollars in AI spending: Report",
-      "dek": "Oracle is reportedly considering reducing its global workforce below 1 lakh employees. The potential cuts come as the company accelerates spending on AI and cloud infrastructure.",
-      "url": "https://www.indiatoday.in/jobs/story/oracle-weighs-over-41000-job-cuts-amid-95-billion-dollars-ai-spending-push-report-educ-3067880-2026-12-24",
-      "source": "India Today",
-      "sourceType": "external",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/oracle-weighs-over-41-000-job-cuts-amid-95-billion-dollars-ai-spending-push-report-ai-generated-im-242630730-16x9_0.png?VersionId=ay2uk5oKawpkHDWswLwIl4rPnKN46uk5",
-      "publishedAt": "2026-12-24T03:28:58.000Z",
-      "topic": "Oracle Cloud",
-      "tags": [
-        "AI"
-      ],
-      "priority": 37
     },
     {
       "id": "5d8f0745ea54eb2a",
@@ -1967,6 +1821,153 @@
       "topic": "Security",
       "tags": [
         "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "43aa5988985c66d9",
+      "slug": "database-sharding-part-1-e6309a",
+      "title": "Database Sharding: Part 1",
+      "dek": "In this two-part episode, hosts Lois Houston and Nikita Abraham are joined by Ron Soltani, a Senior Principal Database & Security Instructor, to discuss the ins and outs of database sharding. In Part 1, they delve into the fundamentals of database sharding, including what it is and how it works, spe",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-1",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP4.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-20T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "119c79ecef58b62d",
+      "slug": "database-security-part-2-ef77d6",
+      "title": "Database Security: Part 2",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham continue their exploration of Oracle Database 23ai's database security capabilities. They are joined once again by Ron Soltani, a Senior Principal Database & Security Instructor, who delves into the intricacies of the new hybrid read-only mode f",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-2",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP3.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-13T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Oracle Database",
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "ffc09f7346e6f6b5",
+      "slug": "database-security-part-1-b4c13f",
+      "title": "Database Security: Part 1",
+      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they dive into the critical topic of database security. In the first of a two-part series on database security in Oracle Database 23ai, they discuss the importance of protecting dat",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-1",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP2.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-06T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Oracle Database",
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "7c3ad34d1ff092f6",
+      "slug": "blockchain-tables-a4f246",
+      "title": "Blockchain Tables",
+      "dek": "In this episode of the Oracle University Podcast, hosts Lois Houston and Nikita Abraham kick off a new season with a deep dive into the latest features of Oracle Database 23ai. Joined by Bill Millar, a Senior Principal Database & MySQL Instructor, they explore the new enhancements to blockchain tabl",
+      "url": "https://oracleuniversitypodcast.libsyn.com/blockchain-tables",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP1.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-30T11:00:00.000Z",
+      "topic": "Training & Certification",
+      "tags": [
+        "Oracle Database",
+        "MySQL",
+        "Oracle University"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "ff92a6749fa996f7",
+      "slug": "database-essentials-027d69",
+      "title": "Database Essentials",
+      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Hope Fisher, Oracle's Product Manager for Database Technologies, as they break down the basics of databases, explore different database management systems, and delve into database development. Whether you're a newcomer or just need a refresher, ",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-essentials",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_SEP1.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-23T14:00:00.000Z",
+      "topic": "AI & Database",
+      "tags": [],
+      "priority": 36
+    },
+    {
+      "id": "f046bd97147c0cf8",
+      "slug": "container-engine-for-kubernetes-security-practices-26ab8f",
+      "title": "Container Engine for Kubernetes: Security Practices",
+      "dek": "In the season's final episode, hosts Lois Houston and Nikita Abraham interview senior OCI instructor Mahendra Mehra about the security practices that are vital for OKE clusters on OCI. Mahendra shares his expert insights on the importance of Kubernetes security, especially in today's digital landsca",
+      "url": "https://oracleuniversitypodcast.libsyn.com/container-engine-for-kubernetes-security-practices",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP7.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-16T14:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "OCI",
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "be8b92279cd0831f",
+      "slug": "working-with-self-managed-nodes-and-managing-kubernetes-deployments-8517e3",
+      "title": "Working with Self-Managed Nodes and Managing Kubernetes Deployments",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham speak with senior OCI instructor Mahendra Mehra about the capabilities of self-managed nodes in Kubernetes, including how they offer complete control over worker nodes in your OCI Container Engine for Kubernetes environment. They also explore th",
+      "url": "https://oracleuniversitypodcast.libsyn.com/working-with-self-managed-nodes-and-managing-kubernetes-deployments",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP6.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-09T14:00:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "OCI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "d38db88cd3fd3cc0",
+      "slug": "working-with-oke-virtual-nodes-f5a370",
+      "title": "Working with OKE Virtual Nodes",
+      "dek": "Want to gain insights into how virtual nodes provide a serverless Kubernetes experience? Join hosts Lois Houston and Nikita Abraham, along with senior OCI instructor Mahendra Mehra, as they compare managed nodes and virtual nodes. Continuing from the previous episode, they explore how virtual nodes ",
+      "url": "https://oracleuniversitypodcast.libsyn.com/working-with-oke-virtual-nodes",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP5.mp3?dest-id=3870039",
+      "publishedAt": "2024-07-02T14:00:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "OCI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "bd401ec004db1755",
+      "slug": "introduction-to-oci-container-engine-for-kubernetes-ba41d7",
+      "title": "Introduction to OCI Container Engine for Kubernetes",
+      "dek": "Curious about how OCI Container Engine for Kubernetes (OKE) can transform the way your development team builds, deploys, and manages cloud-native applications? Listen to hosts Lois Houston and Nikita Abraham explore OKE's key features and benefits with senior OCI instructor Mahendra Mehra. Mahendra ",
+      "url": "https://oracleuniversitypodcast.libsyn.com/introduction-to-oci-container-engine-for-kubernetes",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S09_EP4.mp3?dest-id=3870039",
+      "publishedAt": "2024-06-25T14:00:00.000Z",
+      "topic": "Oracle Cloud",
+      "tags": [
+        "OCI"
       ],
       "priority": 36
     }
