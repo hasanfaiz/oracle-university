@@ -6,7 +6,7 @@
     <atom:link href="https://oracle-university.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>A Flipboard-inspired daily magazine covering Oracle Cloud Infrastructure, Oracle Database, AI Database, Java, MySQL, NetSuite, Fusion Apps, Oracle Health, certifications, security alerts, earnings, and partner ecosystem news.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:05:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:25:06 GMT</lastBuildDate>
     
     <item>
       <title>Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement</title>
@@ -27,139 +27,175 @@
       <source url="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-First-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">Oracle Investor Relations News</source>
     </item>
     <item>
-      <title>Tencent spent $322M on Enflame’s AI chips and services in 11 months</title>
-      <link>https://oracle-university.com/stories/tencent-spent-322m-on-enflame-s-ai-chips-and-services-in-11-months-0a3f2b/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/tencent-spent-322m-on-enflame-s-ai-chips-and-services-in-11-months-0a3f2b/</guid>
-      <pubDate>Mon, 28 Dec 2026 13:52:14 GMT</pubDate>
+      <title>The Price of Growth</title>
+      <link>https://oracle-university.com/stories/the-price-of-growth-e4c8c4/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-price-of-growth-e4c8c4/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:24:00 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>Tencent bought almost 2.17 billion yuan ($322M) of AI chips and services from Enflame, a Chinese chipmaker that it part-owns, in the first 11 months of 2026. That was 86% of Enflame’s sales of products and services, according to a company filing in Shanghai. Enflame expects Tencent to buy more in 20</description>
-      <source url="https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales">Tnw</source>
+      <description>Market Analysis by Zorrays Junaid covering: Nasdaq 100, S&amp;P 500, Dow Jones Industrial Average, US Small Cap 2000. Read Zorrays Junaid&#39;s Market Analysis on Investing.com</description>
+      <source url="https://www.investing.com/analysis/the-price-of-growth-200694390">Investing Us</source>
     </item>
     <item>
-      <title>Nine states passed plug-in balcony solar laws in a breakout 2026 | Clean Energy Briefing — December 28, 2026</title>
-      <link>https://oracle-university.com/stories/nine-states-passed-plug-in-balcony-solar-laws-in-a-breakout-2026-clean-energy-briefing-d-b768c2/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/nine-states-passed-plug-in-balcony-solar-laws-in-a-breakout-2026-clean-energy-briefing-d-b768c2/</guid>
-      <pubDate>Mon, 28 Dec 2026 13:00:01 GMT</pubDate>
+      <title>&quot;String Templates Are Hard&quot; [AtA]</title>
+      <link>https://oracle-university.com/stories/string-templates-are-hard-ata-bf3585/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/string-templates-are-hard-ata-bf3585/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Java &amp; MySQL</category>
+      <description>String templates were a preview feature in Java 21 and 22 before getting removed in 23. While the proposal ticked a number of boxes, internal use showed unexpected limitations that OpenJDK hopes to overcome with a future proposal. But before we get there, we can explore the surprisingly complex requ</description>
+      <source url="https://inside.java/podcast/79/">Inside Java</source>
+    </item>
+    <item>
+      <title>Shrinking your Docker image until using it becomes a nightmare</title>
+      <link>https://oracle-university.com/stories/shrinking-your-docker-image-until-using-it-becomes-a-nightmare-314271/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/shrinking-your-docker-image-until-using-it-becomes-a-nightmare-314271/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>You&#39;re running a simple web app, but your image is 3.79 GB, the CI pipeline takes longer to push it than to actually run the tests and your container registry bill is looking suspiciously plump. You find it weird that every process involving your image feels like it&#39;s carrying a slab of Stonehenge s</description>
+      <source url="https://dev.to/lucastonelli/shriking-your-docker-image-until-using-it-becomes-a-nightmare-3jk5">Dev Community</source>
+    </item>
+    <item>
+      <title>Types of Application Software 2027: List, Examples and Uses</title>
+      <link>https://oracle-university.com/stories/types-of-application-software-2027-list-examples-and-uses-589cbf/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/types-of-application-software-2027-list-examples-and-uses-589cbf/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:15:30 GMT</pubDate>
       <category>Training &amp; Certification</category>
-      <description>TODAY&#39;S LEAD: Nine states passed plug-in balcony solar laws in a breakout 2026. The wave of legislation, covering markets from California to Virginia, sets up a debate over certification rules in 2027, when the first UL 3700–certified kits are expected. Advocacy group Bright Saver predicts that with</description>
-      <source url="https://cleanpowerdaily.com/daily-news/2026-12-28-clean-energy-daily-briefing">Clean Power Daily</source>
+      <description>Types of application software with examples and uses: word processor, spreadsheet, database, browser and more, plus shortcuts and exam questions.</description>
+      <source url="https://entri.app/blog/types-of-application-software/">Entri</source>
     </item>
     <item>
-      <title>How Agentic AI defined shifting work trends and cybersecurity 2026: What to expect in 2027</title>
-      <link>https://oracle-university.com/stories/how-agentic-ai-defined-shifting-work-trends-and-cybersecurity-2026-what-to-expect-in-202-985109/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/how-agentic-ai-defined-shifting-work-trends-and-cybersecurity-2026-what-to-expect-in-202-985109/</guid>
-      <pubDate>Mon, 28 Dec 2026 12:45:26 GMT</pubDate>
+      <title>Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so</title>
+      <link>https://oracle-university.com/stories/could-google-rival-nvidia-in-ai-chip-race-in-2027-beth-kindig-thinks-so-f85a83/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/could-google-rival-nvidia-in-ai-chip-race-in-2027-beth-kindig-thinks-so-f85a83/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:06:03 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Google could match or even surpass Nvidia in AI accelerator shipments next year, as the search giant steps up its efforts to challenge the chipmaker&#39;s dominance, according to technology analyst Beth Kindig. In a post on X on Tuesday, the I/O Fund&#39;s lead technology analyst estimated that Google could</description>
+      <source url="https://invezz.com/news/2026/12/29/could-google-rival-nvidia-in-ai-chip-race-in-2027-beth-kindig-thinks-so/">Invezz</source>
+    </item>
+    <item>
+      <title>datakulture Bizweave Legacy ERP Data</title>
+      <link>https://oracle-university.com/stories/datakulture-bizweave-legacy-erp-data-393a1f/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/datakulture-bizweave-legacy-erp-data-393a1f/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:26 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>datakulture Bizweave Legacy ERP data is the problem behind a new product launch from datakulture, a division of Sedin Technologies. On December 24, 2026, datakulture announced Bizweave, a platform it says gives lean data teams a faster route from legacy and on-premises data to analytics and AI, with</description>
+      <source url="https://appdevelopermagazine.com/datakulture-Bizweave-Legacy-ERP-Data/">App Developer Magazine</source>
+    </item>
+    <item>
+      <title>AI can now book your flights, access your files and help build its own successor. What changed in 2026</title>
+      <link>https://oracle-university.com/stories/ai-can-now-book-your-flights-access-your-files-and-help-build-its-own-successor-what-cha-77669b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-can-now-book-your-flights-access-your-files-and-help-build-its-own-successor-what-cha-77669b/</guid>
+      <pubDate>Tue, 29 Dec 2026 11:07:59 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>AI can now book your flights, access your files and help build its own successor. What changed in 2026</description>
+      <source url="https://timesofindia.indiatimes.com/technology/tech-news/ai-can-now-book-your-flights-access-your-files-and-help-build-its-own-successor-what-changed-in-2026/articleshow/137136825.cms">The Times Of India</source>
+    </item>
+    <item>
+      <title>The Year in Review - the year in enterprise buyer agentic reality in 2026</title>
+      <link>https://oracle-university.com/stories/the-year-in-review-the-year-in-enterprise-buyer-agentic-reality-in-2026-a49a3e/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/the-year-in-review-the-year-in-enterprise-buyer-agentic-reality-in-2026-a49a3e/</guid>
+      <pubDate>Tue, 29 Dec 2026 11:00:01 GMT</pubDate>
+      <category>Applications &amp; NetSuite</category>
+      <description>Agentic AI is no stranger when it comes to marketing hype and enthusiastic hyperbole - but there were a number of customer stories that emerged this year that show how enterprise buyers are actually thinking about agentic adoption. These stories show the reality.</description>
+      <source url="https://diginomica.com/year-review-year-enterprise-buyer-agentic-reality-2026">Diginomica</source>
+    </item>
+    <item>
+      <title>5 Breakthrough AI Companies That Defined 2026—and None of Them Are Anthropic</title>
+      <link>https://oracle-university.com/stories/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic-29d194/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic-29d194/</guid>
+      <pubDate>Tue, 29 Dec 2026 11:00:00 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>Meet the AI assistant people actually love, marketers’ new BFFs for today’s infinite content era, the IRL connector for the AI community, and the private giant solving big business problems.</description>
+      <source url="https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438">Inc</source>
+    </item>
+    <item>
+      <title>Google Adds Gemini Safeguards as AI Raises Encryption Risks</title>
+      <link>https://oracle-university.com/stories/google-adds-gemini-safeguards-as-ai-raises-encryption-risks-f1030b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/google-adds-gemini-safeguards-as-ai-raises-encryption-risks-f1030b/</guid>
+      <pubDate>Tue, 29 Dec 2026 10:47:22 GMT</pubDate>
       <category>Security</category>
-      <description>In 2026, technology firms shifted from chatbots to agents that could complete approved tasks. Agents handled routine steps as employees set goals, checked outcomes and made decisions. EY India found 24 per cent of surveyed business leaders were already deploying agentic AI. Incidents involving Huggi</description>
-      <source url="https://timesofindia.indiatimes.com/technology/tech-news/how-agentic-ai-defined-shifting-work-trends-and-cybersecurity-2026-what-to-expect-in-2027/articleshow/137109608.cms">The Times Of India</source>
+      <description>Google DeepMind has begun rolling out dedicated cryptanalysis safeguards across its latest Gemini models, Carbon and Neon, to prevent their use in breaking or weakening widely deployed cryptographic schemes. In an official announcement on December 27, 2026, DeepMind also said it would update its Gen</description>
+      <source url="https://www.ciol.com/generative-ai/google-adds-gemini-safeguards-as-ai-raises-encryption-risks-12960661">Ciol</source>
     </item>
     <item>
-      <title>US-Gulf ties face key test over chips</title>
-      <link>https://oracle-university.com/stories/us-gulf-ties-face-key-test-over-chips-2d1781/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/us-gulf-ties-face-key-test-over-chips-2d1781/</guid>
-      <pubDate>Mon, 28 Dec 2026 12:12:58 GMT</pubDate>
+      <title>AI in 2026: Sarvam&#39;s rise, Anthropic&#39;s IPO and the year the machines pushed back</title>
+      <link>https://oracle-university.com/stories/ai-in-2026-sarvam-s-rise-anthropic-s-ipo-and-the-year-the-machines-pushed-back-83a141/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-in-2026-sarvam-s-rise-anthropic-s-ipo-and-the-year-the-machines-pushed-back-83a141/</guid>
+      <pubDate>Tue, 29 Dec 2026 10:08:51 GMT</pubDate>
+      <category>Security</category>
+      <description>From record-breaking investments and trillion-dollar valuations to Pentagon confrontations, cybersecurity scares and a bitter Musk-Altman courtroom battle, 2026 was a watershed year for artificial intelligence.</description>
+      <source url="https://www.cnbctv18.com/technology/ai-in-2026-sarvams-rise-anthropics-ipo-and-the-year-the-machines-pushed-back-20058313.htm">Cnbctv18</source>
+    </item>
+    <item>
+      <title>Meta, Oracle layoffs: ‘Today is your last working day’, how employees were fired through 6 AM emails</title>
+      <link>https://oracle-university.com/stories/meta-oracle-layoffs-today-is-your-last-working-day-how-employees-were-fired-through-6-am-1558a7/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/meta-oracle-layoffs-today-is-your-last-working-day-how-employees-were-fired-through-6-am-1558a7/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:34:25 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>Gulf states have tied their AI ambitions to American tech, but looming rules, a Democratic Congress, and cheaper Chinese options are testing the relationship.</description>
-      <source url="https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips">Semafor</source>
+      <description>Meta and Oracle carried out major layoffs in 2026, with employees receiving termination emails in the early hours of the morning.</description>
+      <source url="https://www.thestatesman.com/world/meta-oracle-layoffs-today-is-your-last-working-day-how-employees-were-fired-through-6-am-emails-1503679951.html">The Statesman</source>
     </item>
     <item>
-      <title>Oracle Associate Support Engineer 2026 | IC1 | Freshers &amp; Experienced | Bengaluru</title>
-      <link>https://oracle-university.com/stories/oracle-associate-support-engineer-2026-ic1-freshers-experienced-bengaluru-2abdee/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/oracle-associate-support-engineer-2026-ic1-freshers-experienced-bengaluru-2abdee/</guid>
-      <pubDate>Mon, 28 Dec 2026 12:10:00 GMT</pubDate>
-      <category>Oracle Cloud</category>
-      <description>The post Oracle Associate Support Engineer 2026 | IC1 | Freshers &amp; Experienced | Bengaluru first appeared on Job4freshers.</description>
-      <source url="https://job4freshers.co.in/oracle-associate-support-engineer/">Job4freshers</source>
+      <title>Large Cap Stocks To Watch Now – December 27th</title>
+      <link>https://oracle-university.com/stories/large-cap-stocks-to-watch-now-december-27th-3f45b6/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/large-cap-stocks-to-watch-now-december-27th-3f45b6/</guid>
+      <pubDate>Tue, 29 Dec 2026 07:12:42 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Apple, Taiwan Semiconductor Manufacturing, Eli Lilly and Company, Oracle, and Dell Technologies are the five Large Cap stocks to watch today, according to MarketBeat’s stock screener tool. Large-cap stocks are shares of companies with relatively large market values, typically measured by multiplying</description>
+      <source url="https://www.americanbankingnews.com/2026/12/29/large-cap-stocks-to-watch-now-december-27th.html">Americanbankingnews</source>
     </item>
     <item>
-      <title>IoT and Virtual Hospital Market to Reach US$116.66 Billion by 2033 at 18.6% CAGR; proRITHM and Lord&#39;s Mark Industries Partner to Expand AI-Powered Wireless Patient Monitoring Across Healthcare Settings</title>
-      <link>https://oracle-university.com/stories/iot-and-virtual-hospital-market-to-reach-us-116-66-billion-by-2033-at-18-6-cagr-prorithm-51ced5/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/iot-and-virtual-hospital-market-to-reach-us-116-66-billion-by-2033-at-18-6-cagr-prorithm-51ced5/</guid>
-      <pubDate>Mon, 28 Dec 2026 11:47:02 GMT</pubDate>
+      <title>Cybersecurity Stocks To Watch Now – December 27th</title>
+      <link>https://oracle-university.com/stories/cybersecurity-stocks-to-watch-now-december-27th-bcf191/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/cybersecurity-stocks-to-watch-now-december-27th-bcf191/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:44:42 GMT</pubDate>
+      <category>Security</category>
+      <description>BlackBerry, SentinelOne, Globant, Mobilicom, Intrusion, Veea, and Palo Alto Networks are the seven Cybersecurity stocks to watch today, according to MarketBeat’s stock screener tool. Cybersecurity stocks are shares of publicly traded companies that provide products or services to protect computers, </description>
+      <source url="https://zolmax.com/investing/cybersecurity-stocks-to-watch-now-december-27th/12121068.html">Zolmax</source>
+    </item>
+    <item>
+      <title>Technology Stocks To Consider – December 27th</title>
+      <link>https://oracle-university.com/stories/technology-stocks-to-consider-december-27th-abbf5d/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/technology-stocks-to-consider-december-27th-abbf5d/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:12:50 GMT</pubDate>
+      <category>Business &amp; Earnings</category>
+      <description>Apple, Taiwan Semiconductor Manufacturing, and Oracle are the three Technology stocks to watch today, according to MarketBeat’s stock screener tool. Technology stocks are shares of companies whose main business involves developing or providing technology, such as software, hardware, semiconductors, </description>
+      <source url="https://www.americanbankingnews.com/2026/12/29/technology-stocks-to-consider-december-27th.html">Americanbankingnews</source>
+    </item>
+    <item>
+      <title>AI tools for unit testing with MiniMax Code and a shipping threshold</title>
+      <link>https://oracle-university.com/stories/ai-tools-for-unit-testing-with-minimax-code-and-a-shipping-threshold-7804c4/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/ai-tools-for-unit-testing-with-minimax-code-and-a-shipping-threshold-7804c4/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:56:13 GMT</pubDate>
+      <category>Oracle Ecosystem</category>
+      <description>A test suite that passes proves little if it never fails for the right reason. That tension shapes the choice of AI unit-testing tools, especially when a Python delivery function must charge 5 for a subtotal below 50, charge 0 for a subtotal of 50 or above, and reject negative inputs. MiniMax Code i</description>
+      <source url="https://dev.to/feichangd/ai-tools-for-unit-testing-with-minimax-code-and-a-shipping-threshold-oj2">Dev Community</source>
+    </item>
+    <item>
+      <title>Bulk FHIR Export: How Epic, Oracle and athena Differ</title>
+      <link>https://oracle-university.com/stories/bulk-fhir-export-how-epic-oracle-and-athena-differ-1f7bcd/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/bulk-fhir-export-how-epic-oracle-and-athena-differ-1f7bcd/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:57:47 GMT</pubDate>
       <category>Applications &amp; NetSuite</category>
-      <description>The global IoT and Virtual Hospital Market reached US$26.46 billion in 2025 and is projected to reach US$116.66 billion by 2033, growing at a CAGR of 18.6% during the forecast period 2026-2033. The market includes connected healthcare technologies, remote patient</description>
-      <source url="https://www.openpr.com/news/4724949/iot-and-virtual-hospital-market-to-reach-us-116-66-billion">Openpr.com</source>
+      <description>Population data from the EHR for analytics and AI: what each vendor allows, what to ask for in week one, and when Bulk is the wrong tool. Originally published on Nirmitee.io: Bulk FHIR Export in 2026: How Epic, Oracle Health and athenahealth Handle $export, Groups and Limits If you are building anal</description>
+      <source url="https://dev.to/nirmitee/bulk-fhir-export-how-epic-oracle-and-athena-differ-3b48">Dev Community</source>
     </item>
     <item>
-      <title>The cap limit of the Dax is rising, but a handicap remains</title>
-      <link>https://oracle-university.com/stories/the-cap-limit-of-the-dax-is-rising-but-a-handicap-remains-beebe8/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-cap-limit-of-the-dax-is-rising-but-a-handicap-remains-beebe8/</guid>
-      <pubDate>Mon, 28 Dec 2026 11:45:28 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>The cap limit in the Dax will be raised from 10 to 15% on a second try. However, the fundamental deficit of the German stock market is not thereby eliminated.</description>
-      <source url="https://www.boersen-zeitung.de/english/the-cap-limit-of-the-dax-is-rising-but-a-handicap-remains">Boersen Zeitung</source>
+      <title>Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan</title>
+      <link>https://oracle-university.com/stories/stalled-growth-and-soaring-costs-reportedly-threaten-openai-s-1t-ipo-plan-b7e383/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/stalled-growth-and-soaring-costs-reportedly-threaten-openai-s-1t-ipo-plan-b7e383/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:32:20 GMT</pubDate>
+      <category>Security</category>
+      <description>Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The report suggests that investors worry OpenAI d</description>
+      <source url="https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/">Siliconangle</source>
     </item>
     <item>
-      <title>The Year in Review - the year in cloud ERP</title>
-      <link>https://oracle-university.com/stories/the-year-in-review-the-year-in-cloud-erp-36cd56/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-year-in-review-the-year-in-cloud-erp-36cd56/</guid>
-      <pubDate>Mon, 28 Dec 2026 11:05:01 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>ERP vendors really wanted to share their progress this year in creating AI Platforms, Agentic AI tooling and new no/low-code capabilities for users and integrators to utilize. The progress, year-over-year, was notable with market uptake to likely grow in 2027.</description>
-      <source url="https://diginomica.com/year-review-year-cloud-erp-0">Diginomica</source>
-    </item>
-    <item>
-      <title>Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins</title>
-      <link>https://oracle-university.com/stories/podcast-java-trends-report-2026-discussing-insights-with-holly-cummins-b33d9d/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/podcast-java-trends-report-2026-discussing-insights-with-holly-cummins-b33d9d/</guid>
-      <pubDate>Mon, 28 Dec 2026 11:00:00 GMT</pubDate>
-      <category>Java &amp; MySQL</category>
-      <description>In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum cryptogr</description>
-      <source url="https://www.infoq.com/podcasts/java-trends-report-2026/">Information Queue</source>
-    </item>
-    <item>
-      <title>Technodollar at Davos 2027: AI CapEx, FX volatility and stablecoins</title>
-      <link>https://oracle-university.com/stories/technodollar-at-davos-2027-ai-capex-fx-volatility-and-stablecoins-61238c/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/technodollar-at-davos-2027-ai-capex-fx-volatility-and-stablecoins-61238c/</guid>
-      <pubDate>Mon, 28 Dec 2026 10:59:59 GMT</pubDate>
+      <title>Layoffs in 2026: The year companies put thousands of jobs on the chopping block</title>
+      <link>https://oracle-university.com/stories/layoffs-in-2026-the-year-companies-put-thousands-of-jobs-on-the-chopping-block-457e3b/</link>
+      <guid isPermaLink="true">https://oracle-university.com/stories/layoffs-in-2026-the-year-companies-put-thousands-of-jobs-on-the-chopping-block-457e3b/</guid>
+      <pubDate>Tue, 29 Dec 2026 02:46:34 GMT</pubDate>
       <category>Oracle Ecosystem</category>
-      <description>The AI trade has helped fund the US dollar. Foreign buying of US shares slowed sharply after June, and Davos 2027 puts the link between AI spending and dollar demand on the agenda.</description>
-      <source url="https://www.fxstreet.com/analysis/technodollar-at-davos-2027-ai-capex-fx-volatility-and-stablecoins-202612281059">Fxstreet</source>
-    </item>
-    <item>
-      <title>The one worst thing about seven great programming languages</title>
-      <link>https://oracle-university.com/stories/the-one-worst-thing-about-seven-great-programming-languages-24d615/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/the-one-worst-thing-about-seven-great-programming-languages-24d615/</guid>
-      <pubDate>Mon, 28 Dec 2026 09:01:02 GMT</pubDate>
-      <category>Java &amp; MySQL</category>
-      <description>The world of programming has a pantheon just like everyone else. A few great languages dominate and developers love to sing endless odes of praise to their favorites. But just as no man is a hero to his valet, anyone who has written more than a few hundred lines in any language knows that even the b</description>
-      <source url="https://www.infoworld.com/article/4265131/the-one-worst-thing-about-seven-great-programming-languages.html">Info World</source>
-    </item>
-    <item>
-      <title>Do You Need Multi-Cloud? Try a Second Region First</title>
-      <link>https://oracle-university.com/stories/do-you-need-multi-cloud-try-a-second-region-first-1b36dc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/do-you-need-multi-cloud-try-a-second-region-first-1b36dc/</guid>
-      <pubDate>Mon, 28 Dec 2026 09:00:05 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>At 11:48 PM Pacific on October 19, 2025, the DNS record for DynamoDB in us-east-1 went empty. New EC2 launches failed, load balancers dropped connections, and it took until 2:20 PM the next day for AWS to call it over. That&#39;s about fourteen and a half hours, by AWS&#39;s own write-up. Outages like that </description>
-      <source url="https://dev.to/harundotdev/do-you-need-multi-cloud-try-a-second-region-first-32lj">Dev Community</source>
-    </item>
-    <item>
-      <title>ETtech: Year In Review</title>
-      <link>https://oracle-university.com/stories/ettech-year-in-review-60783a/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/ettech-year-in-review-60783a/</guid>
-      <pubDate>Mon, 28 Dec 2026 08:05:09 GMT</pubDate>
-      <category>Oracle Ecosystem</category>
-      <description>2026 was a time of transformation across the tech and startup world. Companies made sweeping leadership changes, new VC funds burst upon the scene, and tech giants wielded the axe in repeated rounds of layoffs as AI redrew the contours of industry and the world at large.</description>
-      <source url="https://economictimes.indiatimes.com/tech/newsletters/ettech-unwrapped/ettech-year-in-review/articleshow/137111803.cms">The Economic Times</source>
-    </item>
-    <item>
-      <title>Could Oracle Be Wall Street’s Comeback King in 2027?</title>
-      <link>https://oracle-university.com/stories/could-oracle-be-wall-street-s-comeback-king-in-2027-9d6bbe/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/could-oracle-be-wall-street-s-comeback-king-in-2027-9d6bbe/</guid>
-      <pubDate>Mon, 28 Dec 2026 07:45:00 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Oracle stock has fallen over 70% from its 2025 peak amid AI spending and cash-burn worries, yet analysts remain largely bullish as the company bets on cloud backlog growth.</description>
-      <source url="https://www.marketbeat.com/articles/could-oracle-be-wall-streets-comeback-king-in-2027/">Market Beat</source>
-    </item>
-    <item>
-      <title>Technology Stocks To Keep An Eye On – December 26th</title>
-      <link>https://oracle-university.com/stories/technology-stocks-to-keep-an-eye-on-december-26th-0cac40/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/technology-stocks-to-keep-an-eye-on-december-26th-0cac40/</guid>
-      <pubDate>Mon, 28 Dec 2026 06:12:48 GMT</pubDate>
-      <category>Business &amp; Earnings</category>
-      <description>Apple, Taiwan Semiconductor Manufacturing, Oracle, Dell Technologies, Visa, Arista Networks, and Coherent are the seven Technology stocks to watch today, according to MarketBeat’s stock screener tool. Technology stocks are shares of companies whose primary business involves developing or providing t</description>
-      <source url="https://www.americanbankingnews.com/2026/12/28/technology-stocks-to-keep-an-eye-on-december-26th.html">Americanbankingnews</source>
+      <description>Companies across technology, finance, manufacturing and startups announced job cuts in 2026 amid restructuring, cost controls and AI investments. Layoffs.fyi recorded 150,717 technology job cuts worldwide by November, already surpassing its full-year 2025 tally.</description>
+      <source url="https://economictimes.indiatimes.com/news/company/corporate-trends/layoffs-in-2026-amazon-oracle-meta-to-indian-startups-companies-put-thousands-of-jobs-on-the-line/articleshow/137132548.cms">The Economic Times</source>
     </item>
     <item>
       <title>Wait—Which Cloud Are We In?</title>
@@ -421,42 +457,6 @@
       <category>Security</category>
       <description>Security, compliance, and resilience are the cornerstones of trust. In this episode, Lois Houston and Nikita Abraham continue their conversation with David Mills and Tijo Thomas, exploring how Oracle Cloud Infrastructure empowers organizations to protect data, stay compliant, and scale with confiden</description>
       <source url="https://oracleuniversitypodcast.libsyn.com/driving-business-value-with-oci-part-2">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Driving Business Value with OCI–Part 1</title>
-      <link>https://oracle-university.com/stories/driving-business-value-with-oci-part-1-8444fa/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/driving-business-value-with-oci-part-1-8444fa/</guid>
-      <pubDate>Wed, 14 Jan 2026 23:18:23 GMT</pubDate>
-      <category>Security</category>
-      <description>Understanding cloud costs can be challenging, but it&#39;s essential for maximizing value. In this episode, hosts Lois Houston and Nikita Abraham speak with Oracle Cloud experts David Mills and Tijo Thomas about how Oracle Cloud Infrastructure offers predictable pricing, robust security, and high perfor</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/driving-business-value-with-ocipart-1">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Getting to Know Oracle Cloud Infrastructure</title>
-      <link>https://oracle-university.com/stories/getting-to-know-oracle-cloud-infrastructure-b4f7ca/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/getting-to-know-oracle-cloud-infrastructure-b4f7ca/</guid>
-      <pubDate>Tue, 06 Jan 2026 17:15:25 GMT</pubDate>
-      <category>Security</category>
-      <description>Every system depends on reliable infrastructure behind the scenes. Oracle Cloud Infrastructure (OCI) delivers that reliability with speed, flexibility, and built-in security. Join Lois Houston and Nikita Abraham as they speak with Oracle Cloud experts David Mills and Tijo Thomas about what makes OCI</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/getting-to-know-oracle-cloud-infrastructure">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Best of 2025: Unlocking the Power of Oracle APEX and AI</title>
-      <link>https://oracle-university.com/stories/best-of-2025-unlocking-the-power-of-oracle-apex-and-ai-6aff1f/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/best-of-2025-unlocking-the-power-of-oracle-apex-and-ai-6aff1f/</guid>
-      <pubDate>Tue, 23 Dec 2025 12:00:00 GMT</pubDate>
-      <category>Applications &amp; NetSuite</category>
-      <description>Lois Houston and Nikita Abraham explore how Oracle APEX integrates with AI to build smarter low-code applications. They are joined by Chaitanya Koratamaddi, Director of Product Management at Oracle, who explains the basics of Oracle APEX, its global adoption, and the challenges it addresses for busi</description>
-      <source url="https://oracleuniversitypodcast.libsyn.com/best-of-2025-unlocking-the-power-of-oracle-apex-and-ai">Oracle University Podcast</source>
-    </item>
-    <item>
-      <title>Bringing the Cloud to You: Security and Control with Exadata</title>
-      <link>https://oracle-university.com/stories/bringing-the-cloud-to-you-security-and-control-with-exadata-e7accc/</link>
-      <guid isPermaLink="true">https://oracle-university.com/stories/bringing-the-cloud-to-you-security-and-control-with-exadata-e7accc/</guid>
-      <pubDate>Tue, 16 Dec 2025 13:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>In this episode, we&#39;ll talk about Security and Control with Exadata We&#39;ll explore how organizations can benefit from cloud innovation while keeping full control over their data — a critical challenge in today&#39;s digital world. ---------------------------------------------------- Episode Transcript: 0</description>
-      <source url="https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/bringing-the-cloud-to-you-security-and-control-with-exadata">Oracle Academy Tech Chat</source>
     </item>
   </channel>
 </rss>
