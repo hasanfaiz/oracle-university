@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:25:06.942Z",
+  "generatedAt": "2026-12-31T01:10:14.051Z",
   "provider": "auto",
   "site": {
     "brandName": "Oracle University Daily",
@@ -39,346 +39,241 @@
       "priority": 46
     },
     {
-      "id": "e21ee60f633b458b",
-      "slug": "the-price-of-growth-e4c8c4",
-      "title": "The Price of Growth",
-      "dek": "Market Analysis by Zorrays Junaid covering: Nasdaq 100, S&P 500, Dow Jones Industrial Average, US Small Cap 2000. Read Zorrays Junaid's Market Analysis on Investing.com",
-      "url": "https://www.investing.com/analysis/the-price-of-growth-200694390",
-      "source": "Investing Us",
-      "sourceType": "external",
-      "image": "https://i-invdn-com.investing.com/redesign/images/seo/v2/investingcom_analysis_og.jpg",
-      "publishedAt": "2026-12-29T13:24:00.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "nasdaq 100",
-        "us small cap 2000",
-        "s&p 500",
-        "dow jones industrial average"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "a05de19b438691db",
-      "slug": "string-templates-are-hard-ata-bf3585",
-      "title": "\"String Templates Are Hard\" [AtA]",
-      "dek": "String templates were a preview feature in Java 21 and 22 before getting removed in 23. While the proposal ticked a number of boxes, internal use showed unexpected limitations that OpenJDK hopes to overcome with a future proposal. But before we get there, we can explore the surprisingly complex requ",
-      "url": "https://inside.java/podcast/79/",
-      "source": "Inside Java",
-      "sourceType": "podcast",
-      "image": "https://traffic.libsyn.com/secure/insidejava/ijp-79.mp3?dest-id=2318780",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "topic": "Java & MySQL",
-      "tags": [
-        "Java",
-        "OpenJDK"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "aefb421f15a687ba",
-      "slug": "shrinking-your-docker-image-until-using-it-becomes-a-nightmare-314271",
-      "title": "Shrinking your Docker image until using it becomes a nightmare",
-      "dek": "You're running a simple web app, but your image is 3.79 GB, the CI pipeline takes longer to push it than to actually run the tests and your container registry bill is looking suspiciously plump. You find it weird that every process involving your image feels like it's carrying a slab of Stonehenge s",
-      "url": "https://dev.to/lucastonelli/shriking-your-docker-image-until-using-it-becomes-a-nightmare-3jk5",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvaqzxlnx0mvynxbv5blr.webp",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "webdev",
-        "docker",
-        "containers",
-        "devops"
-      ],
-      "priority": 43
-    },
-    {
-      "id": "5b2bccd580e879f3",
-      "slug": "types-of-application-software-2027-list-examples-and-uses-589cbf",
-      "title": "Types of Application Software 2027: List, Examples and Uses",
-      "dek": "Types of application software with examples and uses: word processor, spreadsheet, database, browser and more, plus shortcuts and exam questions.",
-      "url": "https://entri.app/blog/types-of-application-software/",
-      "source": "Entri",
-      "sourceType": "external",
-      "image": "https://entri.app/blog/wp-content/uploads/2021/07/types-of-application-software.webp",
-      "publishedAt": "2026-12-29T12:15:30.000Z",
-      "topic": "Training & Certification",
-      "tags": [],
-      "priority": 42
-    },
-    {
-      "id": "184d2d678e22b4ff",
-      "slug": "could-google-rival-nvidia-in-ai-chip-race-in-2027-beth-kindig-thinks-so-f85a83",
-      "title": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so",
-      "dek": "Google could match or even surpass Nvidia in AI accelerator shipments next year, as the search giant steps up its efforts to challenge the chipmaker's dominance, according to technology analyst Beth Kindig. In a post on X on Tuesday, the I/O Fund's lead technology analyst estimated that Google could",
-      "url": "https://invezz.com/news/2026/12/29/could-google-rival-nvidia-in-ai-chip-race-in-2027-beth-kindig-thinks-so/",
-      "source": "Invezz",
-      "sourceType": "external",
-      "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/A-35.png",
-      "publishedAt": "2026-12-29T12:06:03.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "artificial intelligence"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "cff70c89a0efda8e",
-      "slug": "datakulture-bizweave-legacy-erp-data-393a1f",
-      "title": "datakulture Bizweave Legacy ERP Data",
-      "dek": "datakulture Bizweave Legacy ERP data is the problem behind a new product launch from datakulture, a division of Sedin Technologies. On December 24, 2026, datakulture announced Bizweave, a platform it says gives lean data teams a faster route from legacy and on-premises data to analytics and AI, with",
-      "url": "https://appdevelopermagazine.com/datakulture-Bizweave-Legacy-ERP-Data/",
-      "source": "App Developer Magazine",
-      "sourceType": "external",
-      "image": "https://news-cdn.moonbeam.co/datakulture-bizweave-legacy-erp-data-governed-foundation-photo_d88qirk1.jpg",
-      "publishedAt": "2026-12-29T12:00:26.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "bizweave",
-        "sapbusinessone",
-        "powerbi",
-        "sedintechnologies",
-        "datalineage",
-        "sapecc"
-      ],
-      "priority": 42
-    },
-    {
-      "id": "00ced4d24670d897",
-      "slug": "ai-can-now-book-your-flights-access-your-files-and-help-build-its-own-successor-what-cha-77669b",
-      "title": "AI can now book your flights, access your files and help build its own successor. What changed in 2026",
-      "dek": "AI can now book your flights, access your files and help build its own successor. What changed in 2026",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-can-now-book-your-flights-access-your-files-and-help-build-its-own-successor-what-changed-in-2026/articleshow/137136825.cms",
+      "id": "800f8756ad87a120",
+      "slug": "oracle-cfo-hilary-maxson-told-investors-the-company-won-t-raise-more-money-for-ai-data-c-fd87b4",
+      "title": "Oracle CFO Hilary Maxson told investors the company won't raise more money for AI data centres till 2030; now it is borrowing $15.7 billion from Broadcom to buy OpenAI chips, and if it fails to repay, Broadcom will...",
+      "dek": "Oracle is set to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips, according to a report. The loan comes to light weeks after Oracle CFO Hilary Maxson told investors that the company's AI data centre buildout was fully funded through fiscal 2030. Oracle could lease t",
+      "url": "https://timesofindia.indiatimes.com/technology/technology-news/oracle-cfo-hilary-maxson-told-investors-the-company-wont-raise-more-money-for-ai-data-centres-till-2030-now-it-is-borrowing-15-7-billion-from-broadcom-to-buy-openai-chips-and-if-it-fails-to-repay-broadcom-will-/articleshow/137170923.cms",
       "source": "The Times Of India",
       "sourceType": "external",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137137967/137137967.jpg",
-      "publishedAt": "2026-12-29T11:07:59.000Z",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137171026/137171026.jpg",
+      "publishedAt": "2026-12-30T12:34:22.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "hilary maxson oracle investor call",
+        "oracle ai data center financing",
+        "oracle broadcom $15.7 billion loan",
+        "oracle",
+        "openai jalapeño custom ai chips",
+        "broadcom loan secured by ai chips"
+      ],
+      "priority": 43
+    },
+    {
+      "id": "65dd6238e8751331",
+      "slug": "mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable-7f1897",
+      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+      "dek": "Open source database community takes cues from PostgreSQL as it courts developers",
+      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "source": "The Register",
+      "sourceType": "external",
+      "image": "",
+      "publishedAt": "2026-12-30T11:59:00.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "databases"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "21f82a5532a63f34",
+      "slug": "oracle-borrows-15-7-billion-from-broadcom-for-openai-chip-2e4b85",
+      "title": "Oracle borrows 15.7 billion from Broadcom for OpenAI chip",
+      "dek": "Jalapeño, the AI chip developed by OpenAI and Broadcom, is in high demand at Oracle. The cloud company intends to provide a large portion of OpenAI’s computing capacity, but will do so through a $15.7 billion loan from Broadcom, according to The Information. Oracle and Broadcom announced the move in",
+      "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/",
+      "source": "Techzine Europe",
+      "sourceType": "external",
+      "image": "https://www.techzine.com/wp-content/uploads/2026/09/OracleLogoRigaLatvia-scaled-1.jpg",
+      "publishedAt": "2026-12-30T11:55:26.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "ai agents in 2026",
-        "ai agents in business workflows",
-        "ai automation and personal assistants",
-        "agentic ai cybersecurity risks",
-        "ai smart glasses privacy risks"
+        "nvidia",
+        "broadcom",
+        "infrastructure",
+        "data centers",
+        "jalapeño",
+        "openai"
+      ],
+      "priority": 42
+    },
+    {
+      "id": "f890f13895ad648d",
+      "slug": "remembering-the-celebrities-we-lost-in-2026-58c46d",
+      "title": "Remembering the celebrities we lost in 2026",
+      "dek": "From movie and television stars to musicians and other notable personalities, we said goodbye to a lot of beloved faces this year.",
+      "url": "https://globalnews.ca/news/12206875/celebrities-movie-tv-stars-deaths-2026/",
+      "source": "Global News",
+      "sourceType": "external",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/celebrities-we-lost-2026.jpg?quality=65&strip=all",
+      "publishedAt": "2026-12-30T11:00:19.000Z",
+      "topic": "Oracle Ecosystem",
+      "tags": [
+        "entertainment",
+        "celebrity deaths 2026",
+        "world",
+        "celebrity deaths",
+        "trending"
       ],
       "priority": 41
     },
     {
-      "id": "89a175ecb6ed473a",
-      "slug": "the-year-in-review-the-year-in-enterprise-buyer-agentic-reality-in-2026-a49a3e",
-      "title": "The Year in Review - the year in enterprise buyer agentic reality in 2026",
-      "dek": "Agentic AI is no stranger when it comes to marketing hype and enthusiastic hyperbole - but there were a number of customer stories that emerged this year that show how enterprise buyers are actually thinking about agentic adoption. These stories show the reality.",
-      "url": "https://diginomica.com/year-review-year-enterprise-buyer-agentic-reality-2026",
-      "source": "Diginomica",
+      "id": "fb739c06363d8486",
+      "slug": "broadcom-emerges-as-oracle-s-15-7b-lender-ahead-of-fed-minutes-282c19",
+      "title": "Broadcom emerges as Oracle’s $15.7B lender ahead of Fed minutes",
+      "dek": "EU Mid-Market Update: FBI investigates theft of Gemini code; Microsoft AI chief expects US and China to agree to an AI pause in 2027; Broadcom emerges as Oracle’s $15.7B lender ahead of Fed minutes.",
+      "url": "https://www.fxstreet.com/analysis/broadcom-emerges-as-oracles-157b-lender-ahead-of-fed-minutes-202612301051",
+      "source": "Fxstreet",
       "sourceType": "external",
-      "image": "https://diginomica.com/sites/default/files/images/2026-12/Screenshot%202026-12-27%20at%2013.40.06.png",
-      "publishedAt": "2026-12-29T11:00:01.000Z",
-      "topic": "Applications & NetSuite",
+      "image": "https://editorial.fxsstatic.com/images/i/discover-72.png",
+      "publishedAt": "2026-12-30T10:51:43.000Z",
+      "topic": "Oracle Ecosystem",
       "tags": [
-        "agentic ai",
-        "use cases"
+        "AI"
       ],
       "priority": 41
     },
     {
-      "id": "c35593dc4ae5b10d",
-      "slug": "5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic-29d194",
-      "title": "5 Breakthrough AI Companies That Defined 2026—and None of Them Are Anthropic",
-      "dek": "Meet the AI assistant people actually love, marketers’ new BFFs for today’s infinite content era, the IRL connector for the AI community, and the private giant solving big business problems.",
-      "url": "https://www.inc.com/david-lidsky/5-breakthrough-ai-companies-that-defined-2026-and-none-of-them-are-anthropic/91449438",
-      "source": "Inc",
+      "id": "a31f1d25b291b6bc",
+      "slug": "mastering-ai-cloud-integration-use-cases-benefits-af47ae",
+      "title": "Mastering AI-Cloud Integration: Use Cases & Benefits",
+      "dek": "Explore top AI-cloud use cases: AIOps, automated DevOps, and real-time data processing. See how Sphinx Solutions scales businesses with AI-Cloud.",
+      "url": "https://www.sphinx-solution.com/blog/ai-in-cloud-computing/",
+      "source": "Sphinx Solution",
       "sourceType": "external",
-      "image": "https://img-cdn.inc.com/image/upload/f_webp,q_auto,c_fit/vip/2026/12/inc-premium-2026-eoy-ai-company.jpg",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "image": "https://www.sphinx-solution.com/blog/wp-content/uploads/2025/11/How-Does-AI-in-Cloud-Computing-Companies-Change-the-Game_.webp",
+      "publishedAt": "2026-12-30T10:37:53.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
+        "AI"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "6acbe10548395684",
+      "slug": "how-ai-driven-cyberattacks-could-force-businesses-to-finally-update-aging-tech-5b2b46",
+      "title": "How AI-driven cyberattacks could force businesses to finally update aging tech",
+      "dek": "Cyber Centre has urged Canadian governments and organizations to treat technical debt as a security risk",
+      "url": "https://www.theglobeandmail.com/business/technology/article-ai-driven-cyberattacks-security-aging-tech/",
+      "source": "Theglobeandmail",
+      "sourceType": "external",
+      "image": "https://www.theglobeandmail.com/resizer/v2/FMUXTBN3JNEZ7DXOY66P2LN4AY.JPG?auth=b69936b0fa1a4a0f98420b1ebd2f55de816bc735f68e200944fecf89a01db69a&smart=true&width=8192&height=5464",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "accel-ai",
+        "finance",
+        "& economics",
+        "business",
         "technology"
       ],
       "priority": 41
     },
     {
-      "id": "4afe9c6a5e9285f2",
-      "slug": "google-adds-gemini-safeguards-as-ai-raises-encryption-risks-f1030b",
-      "title": "Google Adds Gemini Safeguards as AI Raises Encryption Risks",
-      "dek": "Google DeepMind has begun rolling out dedicated cryptanalysis safeguards across its latest Gemini models, Carbon and Neon, to prevent their use in breaking or weakening widely deployed cryptographic schemes. In an official announcement on December 27, 2026, DeepMind also said it would update its Gen",
-      "url": "https://www.ciol.com/generative-ai/google-adds-gemini-safeguards-as-ai-raises-encryption-risks-12960661",
-      "source": "Ciol",
+      "id": "2d68f7d098ede348",
+      "slug": "oracle-secures-16bn-broadcom-loan-for-openai-chips-6993c4",
+      "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
+      "dek": "Under the terms, Oracle could take full ownership of the chips and lease them back to OpenAI. The post Oracle secures $16bn Broadcom loan for OpenAI chips appeared first on Verdict.",
+      "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
+      "source": "Verdict",
       "sourceType": "external",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/ciol/media/media_files/2026/12/29/89f9f5ca-9f68-401c-b156-48520187cd42-2026-12-29-17-12-30.png",
-      "publishedAt": "2026-12-29T10:47:22.000Z",
-      "topic": "Security",
-      "tags": [
-        "generative ai"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "848fd23372d5cffe",
-      "slug": "ai-in-2026-sarvam-s-rise-anthropic-s-ipo-and-the-year-the-machines-pushed-back-83a141",
-      "title": "AI in 2026: Sarvam's rise, Anthropic's IPO and the year the machines pushed back",
-      "dek": "From record-breaking investments and trillion-dollar valuations to Pentagon confrontations, cybersecurity scares and a bitter Musk-Altman courtroom battle, 2026 was a watershed year for artificial intelligence.",
-      "url": "https://www.cnbctv18.com/technology/ai-in-2026-sarvams-rise-anthropics-ipo-and-the-year-the-machines-pushed-back-20058313.htm",
-      "source": "Cnbctv18",
-      "sourceType": "external",
-      "image": "https://images.cnbctv18.com/uploads/2026/12/hong-kong-ai-models-2026-12-f2eb8f88e14680646f556a4dd19a9648.jpg",
-      "publishedAt": "2026-12-29T10:08:51.000Z",
-      "topic": "Security",
-      "tags": [
-        "latest"
-      ],
-      "priority": 41
-    },
-    {
-      "id": "4ed3c88781e09ab9",
-      "slug": "meta-oracle-layoffs-today-is-your-last-working-day-how-employees-were-fired-through-6-am-1558a7",
-      "title": "Meta, Oracle layoffs: ‘Today is your last working day’, how employees were fired through 6 AM emails",
-      "dek": "Meta and Oracle carried out major layoffs in 2026, with employees receiving termination emails in the early hours of the morning.",
-      "url": "https://www.thestatesman.com/world/meta-oracle-layoffs-today-is-your-last-working-day-how-employees-were-fired-through-6-am-emails-1503679951.html",
-      "source": "The Statesman",
-      "sourceType": "external",
-      "image": "https://www.thestatesman.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-29T145746.428.webp",
-      "publishedAt": "2026-12-29T09:34:25.000Z",
+      "image": "https://www.verdict.co.uk/wp-content/uploads/2026/12/Tech-30-12-2026-shutterstock_1130221097.jpg",
+      "publishedAt": "2026-12-30T09:58:44.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "meta and oracle layoff email",
-        "layoff email",
-        "oracle",
-        "ai",
-        "meta"
+        "news"
+      ],
+      "priority": 41
+    },
+    {
+      "id": "d36c30da1310116b",
+      "slug": "technology-stocks-to-consider-december-27th-dd04ae",
+      "title": "Technology Stocks To Consider – December 27th",
+      "dek": "Apple, Taiwan Semiconductor Manufacturing, and Oracle are the three Technology stocks to watch today, according to MarketBeat’s stock screener tool. Technology stocks are shares of companies whose main business involves developing or providing technology, such as software, hardware, semiconductors, ",
+      "url": "https://www.themarketsdaily.com/2026/12/30/technology-stocks-to-consider-december-27th.html",
+      "source": "Markets Daily",
+      "sourceType": "external",
+      "image": "https://www.marketbeat.com/logos/apple-inc-logo-1200x675.png",
+      "publishedAt": "2026-12-30T09:12:42.000Z",
+      "topic": "Business & Earnings",
+      "tags": [
+        "partner feed articles",
+        "stocks"
       ],
       "priority": 40
     },
     {
-      "id": "5b540903c8abf1e9",
-      "slug": "large-cap-stocks-to-watch-now-december-27th-3f45b6",
+      "id": "4a7e23737d778222",
+      "slug": "large-cap-stocks-to-watch-now-december-27th-b25f35",
       "title": "Large Cap Stocks To Watch Now – December 27th",
       "dek": "Apple, Taiwan Semiconductor Manufacturing, Eli Lilly and Company, Oracle, and Dell Technologies are the five Large Cap stocks to watch today, according to MarketBeat’s stock screener tool. Large-cap stocks are shares of companies with relatively large market values, typically measured by multiplying",
-      "url": "https://www.americanbankingnews.com/2026/12/29/large-cap-stocks-to-watch-now-december-27th.html",
-      "source": "Americanbankingnews",
+      "url": "https://www.watchlistnews.com/large-cap-stocks-to-watch-now-december-27th/11353187.html",
+      "source": "Watch List News",
       "sourceType": "external",
       "image": "https://www.marketbeat.com/logos/apple-inc-logo-1200x675.png",
-      "publishedAt": "2026-12-29T07:12:42.000Z",
+      "publishedAt": "2026-12-30T09:12:42.000Z",
       "topic": "Business & Earnings",
       "tags": [
-        "market news",
+        "investing",
         "partner feed articles"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "e8ffe9502da98713",
+      "slug": "i-asked-ai-which-session-uses-the-most-cpu-it-was-wrong-c05642",
+      "title": "I Asked AI Which Session Uses the Most CPU. It Was Wrong.",
+      "dek": "Hey folks. I asked my AI assistant one short question: which sessions are using the most CPU right now? It said none. Nobody is using CPU. My lab was running thirteen busy sessions at that moment, and the answer sounded completely sure of itself. This is the lab recap: how I built a database that's ",
+      "url": "https://dev.to/der_dba/i-asked-ai-which-session-uses-the-most-cpu-it-was-wrong-2c0",
+      "source": "Dev Community",
+      "sourceType": "external",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faj1oi9e5oqbv8z4osl5z.png",
+      "publishedAt": "2026-12-30T09:00:00.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "database",
+        "ai",
+        "oracle",
+        "performance"
+      ],
+      "priority": 40
+    },
+    {
+      "id": "d6d3508143349e63",
+      "slug": "encryption-software-market-growth-driven-by-quantum-resistant-security-31b5f5",
+      "title": "Encryption Software Market Growth Driven by Quantum-Resistant Security",
+      "dek": "The global encryption software market was valued at USD 17.0 billion in 2025 and is projected to grow from USD 19.5 billion in 2026 to [read full press release...]",
+      "url": "https://express-press-release.net/news/2026/12/30/1795614",
+      "source": "Express-press-release",
+      "sourceType": "external",
+      "image": "http://express-press-release.net/news/wp-content/uploads/2015/11/epr-network-big-logo.jpg",
+      "publishedAt": "2026-12-30T07:49:48.000Z",
+      "topic": "Security",
+      "tags": [
+        "encryption software market",
+        "internet & online"
       ],
       "priority": 39
     },
     {
-      "id": "1b4ca8f2e9a641e6",
-      "slug": "cybersecurity-stocks-to-watch-now-december-27th-bcf191",
-      "title": "Cybersecurity Stocks To Watch Now – December 27th",
-      "dek": "BlackBerry, SentinelOne, Globant, Mobilicom, Intrusion, Veea, and Palo Alto Networks are the seven Cybersecurity stocks to watch today, according to MarketBeat’s stock screener tool. Cybersecurity stocks are shares of publicly traded companies that provide products or services to protect computers, ",
-      "url": "https://zolmax.com/investing/cybersecurity-stocks-to-watch-now-december-27th/12121068.html",
-      "source": "Zolmax",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/blackberry-limited-logo-1200x675.jpg?v=20240611100846",
-      "publishedAt": "2026-12-29T06:44:42.000Z",
-      "topic": "Security",
-      "tags": [
-        "partner feed articles",
-        "investing"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "2cf878d7b50937e4",
-      "slug": "technology-stocks-to-consider-december-27th-abbf5d",
-      "title": "Technology Stocks To Consider – December 27th",
-      "dek": "Apple, Taiwan Semiconductor Manufacturing, and Oracle are the three Technology stocks to watch today, according to MarketBeat’s stock screener tool. Technology stocks are shares of companies whose main business involves developing or providing technology, such as software, hardware, semiconductors, ",
-      "url": "https://www.americanbankingnews.com/2026/12/29/technology-stocks-to-consider-december-27th.html",
-      "source": "Americanbankingnews",
-      "sourceType": "external",
-      "image": "https://www.marketbeat.com/logos/apple-inc-logo-1200x675.png",
-      "publishedAt": "2026-12-29T06:12:50.000Z",
-      "topic": "Business & Earnings",
-      "tags": [
-        "partner feed articles",
-        "market news"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "b1b0add3f4ac7e9e",
-      "slug": "ai-tools-for-unit-testing-with-minimax-code-and-a-shipping-threshold-7804c4",
-      "title": "AI tools for unit testing with MiniMax Code and a shipping threshold",
-      "dek": "A test suite that passes proves little if it never fails for the right reason. That tension shapes the choice of AI unit-testing tools, especially when a Python delivery function must charge 5 for a subtotal below 50, charge 0 for a subtotal of 50 or above, and reject negative inputs. MiniMax Code i",
-      "url": "https://dev.to/feichangd/ai-tools-for-unit-testing-with-minimax-code-and-a-shipping-threshold-oj2",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ugvzwwh8fkdy9n7g3ba.png",
-      "publishedAt": "2026-12-29T05:56:13.000Z",
-      "topic": "Oracle Ecosystem",
-      "tags": [
-        "ai",
-        "productivity",
-        "development",
-        "programming"
-      ],
-      "priority": 38
-    },
-    {
-      "id": "cf0b281070d7e745",
-      "slug": "bulk-fhir-export-how-epic-oracle-and-athena-differ-1f7bcd",
-      "title": "Bulk FHIR Export: How Epic, Oracle and athena Differ",
-      "dek": "Population data from the EHR for analytics and AI: what each vendor allows, what to ask for in week one, and when Bulk is the wrong tool. Originally published on Nirmitee.io: Bulk FHIR Export in 2026: How Epic, Oracle Health and athenahealth Handle $export, Groups and Limits If you are building anal",
-      "url": "https://dev.to/nirmitee/bulk-fhir-export-how-epic-oracle-and-athena-differ-3b48",
-      "source": "Dev Community",
-      "sourceType": "external",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1400%2F1%2A1t2W2US7ld6PKExZoiSTzw.png",
-      "publishedAt": "2026-12-29T04:57:47.000Z",
-      "topic": "Applications & NetSuite",
-      "tags": [
-        "healthcare",
-        "interoperability",
-        "fhir",
-        "dataengineering"
-      ],
-      "priority": 37
-    },
-    {
-      "id": "ced8d4ef5dbfeeff",
-      "slug": "stalled-growth-and-soaring-costs-reportedly-threaten-openai-s-1t-ipo-plan-b7e383",
-      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
-      "dek": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The report suggests that investors worry OpenAI d",
-      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
-      "source": "Siliconangle",
-      "sourceType": "external",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-2-1.png",
-      "publishedAt": "2026-12-29T03:32:20.000Z",
-      "topic": "Security",
-      "tags": [
-        "anthropic",
-        "news",
-        "ai valuation",
-        "ai",
-        "sam altman",
-        "openai"
-      ],
-      "priority": 36
-    },
-    {
-      "id": "0840eed27b67fea9",
-      "slug": "layoffs-in-2026-the-year-companies-put-thousands-of-jobs-on-the-chopping-block-457e3b",
-      "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
-      "dek": "Companies across technology, finance, manufacturing and startups announced job cuts in 2026 amid restructuring, cost controls and AI investments. Layoffs.fyi recorded 150,717 technology job cuts worldwide by November, already surpassing its full-year 2025 tally.",
-      "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/layoffs-in-2026-amazon-oracle-meta-to-indian-startups-companies-put-thousands-of-jobs-on-the-line/articleshow/137132548.cms",
+      "id": "4d0f0bb1b8b5ad20",
+      "slug": "ex-oracle-techie-s-telugu-film-enters-netflix-global-top-3-meet-aakasamlo-oka-tara-actre-642bef",
+      "title": "Ex-Oracle techie's Telugu film enters Netflix Global Top 3: Meet Aakasamlo Oka Tara actress Satvika Veeravalli, whose one Instagram post changed her life",
+      "dek": "The first movie received broad praise from critics and later became a box office hit. After winning over critics and audiences alike, Aakasamlo Oka Tara is also making waves on the OTT platform now. The Dulquer Salmaan-led film has claimed third place on Netflix’s global Top 10 non-English films cha",
+      "url": "https://economictimes.indiatimes.com/entertainment/bollywood/ex-oracle-techies-telugu-film-enters-netflix-global-top-3-meet-aakasamlo-oka-tara-actress-satvika-veeravalli-whose-one-instagram-post-changed-her-life/articleshow/137168665.cms",
       "source": "The Economic Times",
       "sourceType": "external",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-181320,resizemode-75,msid-137132548/news/company/corporate-trends/layoffs-in-2026-amazon-oracle-meta-to-indian-startups-companies-put-thousands-of-jobs-on-the-line.jpg",
-      "publishedAt": "2026-12-29T02:46:34.000Z",
+      "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-29526,resizemode-75,msid-137168665/entertainment/bollywood/ex-oracle-techies-telugu-film-enters-netflix-global-top-3-meet-aakasamlo-oka-tara-actress-satvika-veeravalli-whose-one-instagram-post-changed-her-life.jpg",
+      "publishedAt": "2026-12-30T06:06:51.000Z",
       "topic": "Oracle Ecosystem",
       "tags": [
-        "meta layoffs 2026",
-        "swiggy",
-        "india startup layoffs 2026",
-        "companies laying off employees in 2026",
-        "oracle layoffs 2026",
-        "amazon"
+        "satvika veeravalli debut film",
+        "satvika veeravalli",
+        "aakasamlo oka tara netflix release",
+        "satvika veeravalli engineer at oracle",
+        "oracle cerner",
+        "aakasamlo oka tara box office collection"
       ],
-      "priority": 36
+      "priority": 38
     },
     {
       "id": "5d8f0745ea54eb2a",
@@ -1988,6 +1883,104 @@
       "topic": "AI & Database",
       "tags": [
         "MySQL"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "028f55b53f871be3",
+      "slug": "the-ethics-of-ai-in-academia-benefits-and-promise-of-ai-what-should-you-consider-pitfall-f2dc7e",
+      "title": "The ethics of AI in Academia. Benefits and promise of AI. What should you consider? Pitfalls to avoid?",
+      "dek": "In this episode host Oracle Academy manager Tyra Peirce speaks with Mary Olson Industry Executive Director, Education at Oracle. Tyra and Mary speak about the ethics of AI in education and give practical advice on how to best use the technology while avoiding common pitfalls. -----------------------",
+      "url": "https://9074a185-eadc-4a2c-bdf2-3d47f0ddb696.libsyn.com/the-ethics-of-ai-in-academia-benefits-and-promise-of-ai-what-should-you-consider-pitfalls-to-avoid",
+      "source": "Oracle Academy Tech Chat",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/9074a185-eadc-4a2c-bdf2-3d47f0ddb696/Oracle_Academy_Tech_Chat_S03EP01.mp3?dest-id=3949203",
+      "publishedAt": "2024-09-03T12:00:00.000Z",
+      "topic": "Training & Certification",
+      "tags": [
+        "AI"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "954fb77f408fd5ab",
+      "slug": "time-data-handling-data-storage-91f274",
+      "title": "Time & Data Handling & Data Storage",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham discuss improvements in time and data handling and data storage in Oracle Database 23ai. They are joined by Senior Principal Instructor Serge Moiseev, who explains the benefit of allowing databases to have their own time zones, separate from the",
+      "url": "https://oracleuniversitypodcast.libsyn.com/time-data-handling-data-storage",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP6.mp3?dest-id=3870039",
+      "publishedAt": "2024-09-03T11:00:00.000Z",
+      "topic": "AI & Database",
+      "tags": [
+        "Oracle Database"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "a1c4f2cadb715947",
+      "slug": "database-sharding-part-2-5face7",
+      "title": "Database Sharding: Part 2",
+      "dek": "Join hosts Lois Houston and Nikita Abraham in Part 2 of the discussion on database sharding with Ron Soltani, a Senior Principal Database & Security Instructor. They talk about sharding native replication, directory-based sharding, and coordinated backup and restore for sharded databases, explaining",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-2",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP5.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-27T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "43aa5988985c66d9",
+      "slug": "database-sharding-part-1-e6309a",
+      "title": "Database Sharding: Part 1",
+      "dek": "In this two-part episode, hosts Lois Houston and Nikita Abraham are joined by Ron Soltani, a Senior Principal Database & Security Instructor, to discuss the ins and outs of database sharding. In Part 1, they delve into the fundamentals of database sharding, including what it is and how it works, spe",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-sharding-part-1",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP4.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-20T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "119c79ecef58b62d",
+      "slug": "database-security-part-2-ef77d6",
+      "title": "Database Security: Part 2",
+      "dek": "In this episode, hosts Lois Houston and Nikita Abraham continue their exploration of Oracle Database 23ai's database security capabilities. They are joined once again by Ron Soltani, a Senior Principal Database & Security Instructor, who delves into the intricacies of the new hybrid read-only mode f",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-2",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP3.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-13T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Oracle Database",
+        "Security"
+      ],
+      "priority": 36
+    },
+    {
+      "id": "ffc09f7346e6f6b5",
+      "slug": "database-security-part-1-b4c13f",
+      "title": "Database Security: Part 1",
+      "dek": "Join hosts Lois Houston and Nikita Abraham, along with Senior Principal Database & Security Instructor Ron Soltani, as they dive into the critical topic of database security. In the first of a two-part series on database security in Oracle Database 23ai, they discuss the importance of protecting dat",
+      "url": "https://oracleuniversitypodcast.libsyn.com/database-security-part-1",
+      "source": "Oracle University Podcast",
+      "sourceType": "podcast",
+      "image": "https://traffic.libsyn.com/secure/oracleuniversitypodcast/Oracle_University_Podcast_S10_EP2.mp3?dest-id=3870039",
+      "publishedAt": "2024-08-06T11:00:00.000Z",
+      "topic": "Security",
+      "tags": [
+        "Oracle Database",
+        "Security"
       ],
       "priority": 36
     }
